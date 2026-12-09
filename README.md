@@ -100,7 +100,8 @@ make MSYS2=1 TILES=1 SOUND=1 RELEASE=1 LOCALIZE=0 LANGUAGES=zh_CN \
   LD='g++ -fuse-ld=lld' -j16
 ```
 
-产物为 `cataclysm-tiles.exe`。通用编译说明见上游 `doc/c++/COMPILING*.md`。
+产物为 `cataclysm-tiles.exe`。通用编译说明见上游仓库的
+[doc/c++](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc)；本仓库不再复制上游文档。
 
 ## 5. 运行
 
@@ -118,8 +119,6 @@ msgfmt /tmp/merged.po -o lang/mo/zh_CN/LC_MESSAGES/cataclysm-dda.mo
 
 ## 6. 已知限制
 
-- 0.I-1 给 LIXA 地形加了 `NO_ROTATE`；0.I 旧存档里的 `LIXA_device_unfolded_*_east` 等
-  旋转变体在 0.I-1 下无效。旧存档不作为兼容目标；新世界正常。
 - 源码是**补丁后**的 0.I-1，不提供 `patch_src.py` 重放。后续 UI 改动直接改 `src/`，
   或从 Cataslysm 仓库同步 UI 源文件；升级 0.I-1 基线时整体替换源码与 data。
 - 不含全量资源，不能只靠本仓库直接启动。
