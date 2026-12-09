@@ -318,31 +318,45 @@ void reset_layout()
 {
     init_registry();
     const ImVec2 d = ImGui::GetIO().DisplaySize;
-    const float s = S();
-    g_modules["body"] = { ImVec2( 12, 12 ), ImVec2( 11 * s, 9.5f * s ) };
-    g_modules["minimap"] = { ImVec2( d.x - 10.5f * s - 12, 12 ),
-        ImVec2( 10.5f * s, 12.0f * s )
+    // 参照分辨率取 1960x1118（用户手动调整后的默认布局），按屏幕比例缩放。
+    // 位置/尺寸保留用户当时拖出的紧凑排法：左上人物贴角、右上小地图、左侧
+    // 近底资源条与战斗窗、右下载具、右侧日志；日志与 widget 的缩放也一并保留。
+    const float sx = d.x / 1960.0f;
+    const float sy = d.y / 1118.0f;
+    g_modules["body"] = { ImVec2( 0.0f, 0.0f ),
+        ImVec2( 130.0f * sx, 247.0f * sy )
     };
+    g_modules["body"].bg_alpha = 0.20f;
+    g_modules["minimap"] = { ImVec2( 1687.0f * sx, 0.0f ),
+        ImVec2( 273.0f * sx, 312.0f * sy )
+    };
+    g_modules["minimap"].bg_alpha = 0.40f;
     // 高度只是起点：draw_needs 会按内容（资源条数）向上长，底边不动。
-    g_modules["needs"] = { ImVec2( 12, d.y - 10.5f * s - 12 ),
-        ImVec2( 12 * s, 10.5f * s )
+    g_modules["needs"] = { ImVec2( 0.0f, 804.18f * sy ),
+        ImVec2( 315.0f * sx, 313.82f * sy )
     };
+    g_modules["needs"].bg_alpha = 0.50f;
     // 高度同样按内容在 draw_combat 里长；这里只是起点。
-    g_modules["combat"] = { ImVec2( 12, d.y * 0.40f ), ImVec2( 16.0f * s, 6.5f * s ) };
-    g_modules["widget"] = { ImVec2( d.x - 12.0f * s - 12, d.y - 6.5f * s - 12 ),
-        ImVec2( 12.0f * s, 6.5f * s )
+    g_modules["combat"] = { ImVec2( 0.0f, 497.2f * sy ),
+        ImVec2( 276.0f * sx, 305.7f * sy )
     };
-    g_modules["log"] = { ImVec2( d.x - 18.0f * s - 12, d.y * 0.36f ),
-        ImVec2( 18.0f * s, 9.0f * s )
+    g_modules["combat"].bg_alpha = 0.50f;
+    g_modules["widget"] = { ImVec2( 1636.0f * sx, 937.0f * sy ),
+        ImVec2( 312.0f * sx, 169.0f * sy )
     };
+    g_modules["widget"].bg_alpha = 0.78f;
+    g_modules["log"] = { ImVec2( 1633.0f * sx, 779.48f * sy ),
+        ImVec2( 327.0f * sx, 234.0f * sy )
+    };
+    g_modules["log"].bg_alpha = 0.20f;
+    g_modules["log"].scale = 0.60f;
     // 右下角；高度按 3 行算，draw_vehicle 会按内容与透镜往上长。
-    g_modules["vehicle"] = { ImVec2( d.x - 10.0f * s - 12, d.y - 4.0f * s - 12 ),
-        ImVec2( 10.0f * s, 4.0f * s )
+    g_modules["vehicle"] = { ImVec2( 1700.0f * sx, 1014.0f * sy ),
+        ImVec2( 260.0f * sx, 104.0f * sy )
     };
+    g_modules["vehicle"].bg_alpha = 0.75f;
     // widget 是兜底模块（渲染未归类的 mod widget），默认不占布局位置。
     g_visible["widget"] = false;
-    g_modules["minimap"].bg_alpha = 0.67f;
-    g_modules["log"].bg_alpha = 0.55f;
     for( auto &it : g_modules ) {
         clamp_module( it.second, d );
     }
@@ -366,6 +380,16 @@ struct tooltip_prefs {
 };
 
 tooltip_prefs g_tooltip;
+
+// 屏幕边缘目标箭头（F9 → Arrows 页）。默认开启，透明度/缩放可调；只指示
+// 玩家看得见、但当前位置已经出屏的生物。存 hud_probe.json。
+struct screen_edge_arrow_prefs {
+    bool enabled = true;
+    float alpha = 0.85f;
+    float scale = 1.0f;
+};
+
+screen_edge_arrow_prefs g_screen_edge_arrows;
 
 struct shot_prefs {
     ImVec4 col_normal = ImVec4( 0.84f, 0.27f, 0.27f, 0.92f );
@@ -491,6 +515,12 @@ void save_layout()
         j.member( "height_lens", g_tooltip.height_lens );
         j.member( "blocks_per_column", g_tooltip.blocks_per_column );
         j.end_object();
+        j.member( "offscreen_arrows" );
+        j.start_object();
+        j.member( "enabled", g_screen_edge_arrows.enabled );
+        j.member( "alpha", g_screen_edge_arrows.alpha );
+        j.member( "scale", g_screen_edge_arrows.scale );
+        j.end_object();
         j.member( "shot" );
         j.start_object();
         j.member( "col_normal" );
@@ -615,6 +645,14 @@ void load_layout()
                                               static_cast<float>( tip.get_float( "height_lens", g_tooltip.height_lens ) ) ) );
             g_tooltip.blocks_per_column = std::max( 1, std::min( 4,
                                            tip.get_int( "blocks_per_column", g_tooltip.blocks_per_column ) ) );
+        }
+        if( jo.has_object( "offscreen_arrows" ) ) {
+            JsonObject arrows = jo.get_object( "offscreen_arrows" );
+            g_screen_edge_arrows.enabled = arrows.get_bool( "enabled", g_screen_edge_arrows.enabled );
+            g_screen_edge_arrows.alpha = std::max( 0.2f, std::min( 1.0f,
+                                            static_cast<float>( arrows.get_float( "alpha", g_screen_edge_arrows.alpha ) ) ) );
+            g_screen_edge_arrows.scale = std::max( 0.5f, std::min( 2.0f,
+                                            static_cast<float>( arrows.get_float( "scale", g_screen_edge_arrows.scale ) ) ) );
         }
         if( jo.has_array( "tooltip_order" ) ) {
             std::vector<tile_info_block> order;
@@ -3706,6 +3744,15 @@ void draw_tooltip_tab()
         ImGui::PopID();
     }
 }
+void draw_screen_edge_arrow_tab()
+{
+    ImGui::TextWrapped( "%s", t( "Visible creatures outside the view get a coloured arrow at the screen edge." ) );
+    g_hud_dirty |= ImGui::Checkbox( t( "Show screen-edge arrows" ), &g_screen_edge_arrows.enabled );
+    ImGui::SliderFloat( t( "Opacity" ), &g_screen_edge_arrows.alpha, 0.2f, 1.0f, "%.2f" );
+    ImGui::SliderFloat( t( "Scale" ), &g_screen_edge_arrows.scale, 0.5f, 2.0f, "%.2f" );
+    ImGui::TextWrapped( "%s", t( "White: neutral, red: hostile, green: friendly." ) );
+}
+
 void draw_edit_window()
 {
     if( !g_edit ) {
@@ -3756,6 +3803,12 @@ void draw_edit_window()
         if( ImGui::BeginTabItem( t( "Tooltip" ) ) ) {
             ImGui::BeginChild( "##tooltip_tab", ImVec2( 0.0f, 0.0f ), false );
             draw_tooltip_tab();
+            ImGui::EndChild();
+            ImGui::EndTabItem();
+        }
+        if( ImGui::BeginTabItem( t( "Arrows" ) ) ) {
+            ImGui::BeginChild( "##arrows_tab", ImVec2( 0.0f, 0.0f ), false );
+            draw_screen_edge_arrow_tab();
             ImGui::EndChild();
             ImGui::EndTabItem();
         }
@@ -4778,6 +4831,89 @@ void draw_shot_page()
         ImGui::PopStyleColor( 2 );
     }
 }
+void draw_screen_edge_arrows()
+{
+    if( !g_screen_edge_arrows.enabled || g_edit || !g_game_started ||
+        tilecontext == nullptr || !tilecontext->is_valid() ) {
+        return;
+    }
+    const ImVec2 d = ImGui::GetIO().DisplaySize;
+    if( d.x <= 0.0f || d.y <= 0.0f ) {
+        return;
+    }
+    const float tw = static_cast<float>( std::max( 1, tilecontext->get_tile_width() ) );
+    const float th = static_cast<float>( std::max( 1, tilecontext->get_tile_height() ) );
+    const float scale = std::clamp( g_screen_edge_arrows.scale, 0.5f, 2.0f );
+    const int alpha = std::clamp( static_cast<int>( g_screen_edge_arrows.alpha * 255.0f ), 0, 255 );
+    const float edge = std::max( 6.0f, 16.0f * scale );
+    const float cx = d.x * 0.5f;
+    const float cy = d.y * 0.5f;
+    const float size = 14.0f * scale;
+    const float half = 6.0f * scale;
+    const float eps = 0.001f;
+    avatar &u = get_avatar();
+    // 画在最前层：屏幕边缘往往正是 HUD 模块所在，画在背景层会被模块吃掉。
+    ImDrawList *dl = ImGui::GetForegroundDrawList();
+    for( Creature &critter : g->all_creatures() ) {
+        if( &critter == &u || critter.is_dead_state() ||
+            !u.sees( get_map(), critter ) ) {
+            continue;
+        }
+        const point p = tilecontext->player_to_screen( critter.pos_bub().xy() );
+        const bool on_screen = p.x + tw > 0.0f && p.x < d.x &&
+                               p.y + th > 0.0f && p.y < d.y;
+        if( on_screen ) {
+            continue;
+        }
+        const float tx = static_cast<float>( p.x ) + tw * 0.5f;
+        const float ty = static_cast<float>( p.y ) + th * 0.5f;
+        const float vx = tx - cx;
+        const float vy = ty - cy;
+        if( std::fabs( vx ) < eps && std::fabs( vy ) < eps ) {
+            continue;
+        }
+        // 从屏幕中心向目标连线，取它与内缩屏幕边框的交点作为箭尖。
+        float t = 1.0e9f;
+        if( vx > eps ) {
+            t = std::min( t, ( d.x - edge - cx ) / vx );
+        } else if( vx < -eps ) {
+            t = std::min( t, ( edge - cx ) / vx );
+        }
+        if( vy > eps ) {
+            t = std::min( t, ( d.y - edge - cy ) / vy );
+        } else if( vy < -eps ) {
+            t = std::min( t, ( edge - cy ) / vy );
+        }
+        if( t <= 0.0f || t >= 1.0e8f || t > 1.0f ) {
+            continue;
+        }
+        const float ex = cx + vx * t;
+        const float ey = cy + vy * t;
+        const float len = std::sqrt( vx * vx + vy * vy );
+        const float ux = vx / len;
+        const float uy = vy / len;
+        const ImVec2 tip( ex, ey );
+        const ImVec2 base( ex - ux * size, ey - uy * size );
+        const ImVec2 perp( -uy * half, ux * half );
+        ImU32 col = IM_COL32( 235, 235, 230, alpha );
+        switch( critter.attitude_to( u ) ) {
+            case Creature::Attitude::HOSTILE:
+                col = IM_COL32( 235, 75, 65, alpha );
+                break;
+            case Creature::Attitude::FRIENDLY:
+                col = IM_COL32( 85, 210, 110, alpha );
+                break;
+            default:
+                break;
+        }
+        dl->AddTriangleFilled( tip, ImVec2( base.x + perp.x, base.y + perp.y ),
+                               ImVec2( base.x - perp.x, base.y - perp.y ), col );
+        dl->AddTriangle( tip, ImVec2( base.x + perp.x, base.y + perp.y ),
+                         ImVec2( base.x - perp.x, base.y - perp.y ),
+                         IM_COL32( 10, 10, 10, std::min( 220, alpha + 20 ) ), 1.0f );
+    }
+}
+
 void hud_draw()
 {
     // 总开关关闭：整块新 HUD 都不画，原版侧边栏原样回来。
@@ -4906,6 +5042,7 @@ void hud_draw()
             hud_request_redraw();
         }
     }
+    draw_screen_edge_arrows();
     draw_hover_tooltip();
     draw_shot_page();
     draw_hotbar();

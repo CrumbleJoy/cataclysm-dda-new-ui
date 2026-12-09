@@ -7692,6 +7692,7 @@ tip_block build_armor_block( const item &it, const bodypart_id &bp, bool has_bp,
     }
     tip_add( block, ui_txt( "Coverage / warmth / encumbrance" ), tag_numbers( fit ) );
     std::string protection;
+    int protection_count = 0;
     const std::pair<const char *, const char *> types[] = {
         { "Bash", "bash" }, { "Cut", "cut" }, { "Bullet", "bullet" },
         { "Acid", "acid" }, { "Fire", "heat" }
@@ -7702,10 +7703,12 @@ tip_block build_armor_block( const item &it, const bodypart_id &bp, bool has_bp,
         if( value <= 0.0f ) {
             continue;
         }
-        if( !protection.empty() ) {
-            protection += "  ";
+        // 三项一行：五项防护在窄卡片里会顶到右缘，酸防护的数值因此被截断。
+        if( protection_count > 0 ) {
+            protection += protection_count % 3 == 0 ? "\n" : "  ";
         }
         protection += string_format( "%s %.1f", ui_txt( type.first ), value );
+        ++protection_count;
     }
     tip_add( block, ui_txt( "Protection" ), tag_numbers( protection ) );
     tip_add( block, ui_txt( "Comfort" ),
@@ -8230,7 +8233,10 @@ void shell_panel::draw_item_tooltip( const row &r )
     ImGui::SetNextWindowSize( ImVec2( tip_width, 0.0f ), ImGuiCond_Always );
     ImGui::BeginTooltip();
     ImGui::PushTextWrapPos( 0.0f );
+    // 名称按物品自身颜色画：持握/穿着的颜色覆盖规则与左列一致。
+    ImGui::PushStyleColor( ImGuiCol_Text, name_color( it, r.worn, r.wielded ) );
     ImGui::TextUnformatted( r.name_plain.c_str() );
+    ImGui::PopStyleColor();
     // 分类单独成行：物品名常带括号（弹药、装了弹匣的枪），挤在一行会折成竖排。
     const std::string category = r.cat_name.empty() ? item_category_label( it ) : r.cat_name;
     if( !category.empty() ) {
@@ -8289,7 +8295,9 @@ void shell_panel::draw_equipment_tooltip( const equip_row &e )
     ImGui::SetNextWindowSize( ImVec2( tip_width, 0.0f ), ImGuiCond_Always );
     ImGui::BeginTooltip();
     ImGui::PushTextWrapPos( 0.0f );
+    ImGui::PushStyleColor( ImGuiCol_Text, name_color( it, true, false ) );
     ImGui::TextUnformatted( e.name_plain.c_str() );
+    ImGui::PopStyleColor();
     ImGui::SameLine();
     text_meta( "(%s)", item_category_label( it ).c_str() );
     if( !e.layer_tag.empty() ) {
@@ -8676,8 +8684,9 @@ void shell_panel::draw_item_detail()
     if( !popup_open ) {
         const ImVec2 center = ImGui::GetMainViewport()->GetCenter();
         ImGui::SetNextWindowPos( center, ImGuiCond_Appearing, ImVec2( 0.5f, 0.5f ) );
-        ImGui::SetNextWindowSize( ImVec2( ImGui::GetIO().DisplaySize.x * 0.72f,
-                                         ImGui::GetIO().DisplaySize.y * 0.72f ),
+        // 详情窗原为 0.72 屏，长条目要滚很多次；放大到 0.86 屏，仍留边距。
+        ImGui::SetNextWindowSize( ImVec2( ImGui::GetIO().DisplaySize.x * 0.86f,
+                                         ImGui::GetIO().DisplaySize.y * 0.86f ),
                                   ImGuiCond_Appearing );
         ImGui::OpenPopup( title.c_str() );
     }
@@ -8692,7 +8701,9 @@ void shell_panel::draw_item_detail()
         } else if( !detail_loc || detail_loc.get_item() == nullptr ) {
             text_disabled( "%s", ui_txt( "Item no longer there" ) );
         } else if( detail_full ) {
+            ImGui::PushStyleColor( ImGuiCol_Text, name_color( *detail_loc.get_item(), true, false ) );
             ImGui::TextUnformatted( clean_name.c_str() );
+            ImGui::PopStyleColor();
             ImGui::Separator();
             ImGui::BeginChild( "##detail_full_scroll", ImVec2( 0.0f, 0.0f ), false,
                                ImGuiWindowFlags_AlwaysVerticalScrollbar );

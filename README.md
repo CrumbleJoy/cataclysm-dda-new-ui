@@ -44,6 +44,8 @@ src/mouse_button_capture.h    鼠标捕获辅助
 覆盖的页面与交互：背包、人物、制作、建造、地图、任务、派系、帮助、载具总览；
 世界层侧边栏/HUD、悬停 tooltip、Tab 透镜、鼠标拖拽视野、右键菜单、键位页，以及
 `USE_MODERN_UI_SHELL` 总开关。页面切换用 Tab / Shift+Tab；关闭总开关时回退原版界面。
+F9 另有 **Arrows** 页：给屏幕外但仍可见的生物在屏幕边缘画方向箭头（敌对红、友好绿、其余白），
+可调总开关、透明度与缩放；参数存 `config/hud_probe.json` 的 `offscreen_arrows`。
 
 ### 2.2 引擎接线（修改 61 个）
 

@@ -1,5 +1,7 @@
 #include "cata_imgui.h"
 
+#include <algorithm>
+
 #define IMGUI_DEFINE_MATH_OPERATORS
 #include <imgui/imgui.h>
 #include <imgui/imgui_internal.h>
@@ -831,8 +833,15 @@ void cataimgui::draw_colored_text( const std::string &original_text,
         chars_per_line = SIZE_MAX;
     }
 #ifndef TUI
-    size_t char_width = size_t( ImGui::CalcTextSize( " " ).x );
-    chars_per_line /= char_width;
+    // foldstring counts display cells (a CJK glyph is two cells), while the
+    // wrap width is in pixels.  Dividing by the space width under-counted CJK
+    // text because a space is narrower than a normal glyph, so the right side
+    // of Chinese paragraphs ran past the window.  Use a full-width reference
+    // glyph instead, and keep a small safety margin for proportional fonts.
+    const float narrow_width = ImGui::CalcTextSize( "M" ).x;
+    const float wide_width = ImGui::CalcTextSize( "国" ).x * 0.5f;
+    const float char_width = std::max( 1.0f, std::max( narrow_width, wide_width ) );
+    chars_per_line = size_t( std::max( 1.0f, wrap_width - 8.0f ) / char_width );
 #endif
     std::vector<std::string> folded_msg = foldstring( text, chars_per_line );
 

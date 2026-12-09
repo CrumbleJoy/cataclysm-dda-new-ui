@@ -488,7 +488,11 @@ void draw_help_page_impl()
     if( s.reset_detail ) {
         ImGui::SetNextWindowScroll( ImVec2( 0.0f, 0.0f ) );
     }
-    ImGui::BeginChild( "##help_detail", ImVec2( 0.0f, avail.y ), false );
+    // A zero width made the child size itself to its text, which let long
+    // Chinese paragraphs escape past the right edge of the window.  Pin the
+    // detail pane to the width that is actually left after the topic column.
+    const float detail_w = std::max( 1.0f, ImGui::GetContentRegionAvail().x );
+    ImGui::BeginChild( "##help_detail", ImVec2( detail_w, avail.y ), false );
     s.reset_detail = false;
     apply_detail_scroll( s.scroll_req, s.scroll_home, s.scroll_end );
     s.scroll_req = 0.0f;

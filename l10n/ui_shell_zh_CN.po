@@ -3847,6 +3847,22 @@ msgid "Tooltip"
 msgstr "悬停提示"
 
 msgctxt "ui_shell"
+msgid "Arrows"
+msgstr "箭头"
+
+msgctxt "ui_shell"
+msgid "Show screen-edge arrows"
+msgstr "显示屏幕边缘箭头"
+
+msgctxt "ui_shell"
+msgid "Visible creatures outside the view get a coloured arrow at the screen edge."
+msgstr "视野外但仍可见的生物会在屏幕边缘显示彩色箭头。"
+
+msgctxt "ui_shell"
+msgid "White: neutral, red: hostile, green: friendly."
+msgstr "白色：中立，红色：敌对，绿色：友好。"
+
+msgctxt "ui_shell"
 msgid "Opacity"
 msgstr "透明度"
 
