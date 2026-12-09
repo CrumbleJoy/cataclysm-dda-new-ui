@@ -1,0 +1,18 @@
+Human body silhouettes used by the HUD body module.
+
+1) hud_body_male_source.png
+   Source: Wikimedia Commons, File:Human body silhouette.svg
+           https://commons.wikimedia.org/wiki/File:Human_body_silhouette.svg
+   Author: Wikigraphists of the Graphic Lab (fr), from File:Upper body front.png
+           (model: Mikael Häggström).
+   License: public domain (PD-self). No attribution required.
+
+2) hud_body_female_source.png
+   Source: Wikimedia Commons, File:Female shadow.svg
+           https://commons.wikimedia.org/wiki/File:Female_shadow.svg
+   Author: Mikael Häggström (own work, 2009-11-29).
+   License: public domain (PD-self, released worldwide). No attribution required.
+
+The mask PNGs (hud_body_<gender>_all.png, hud_body_<gender>_<part>.png,
+hud_body_<gender>_<part>_edge.png) are derived from these two files by
+tools/ui_hub/make_body_masks.py.

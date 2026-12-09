@@ -1,0 +1,13468 @@
+[
+ {
+  "id": "DISCONNECT_GRID",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PLUG",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REFILL",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RENAME",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SIPHON",
+  "category": "APP_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_MAPEXTRA_CHARACTER",
+  "category": "AUTO_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISABLE_MAPEXTRA_NOTE",
+  "category": "AUTO_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ENABLE_MAPEXTRA_NOTE",
+  "category": "AUTO_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_AUTO_NOTE_OPTION",
+  "category": "AUTO_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADD_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "COPY_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISABLE_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ENABLE_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_RULE_DOWN",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_RULE_UP",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWAP_RULE_GLOBAL_CHAR",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_AUTO_PICKUP_OPTION",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEST_RULE",
+  "category": "AUTO_PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET",
+  "category": "CALENDAR_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IGNORE",
+  "category": "CANCEL_ACTIVITY_OR_IGNORE_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "I"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MANAGER",
+  "category": "CANCEL_ACTIVITY_OR_IGNORE_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NO",
+  "category": "CANCEL_ACTIVITY_OR_IGNORE_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "N"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES",
+  "category": "CANCEL_ACTIVITY_OR_IGNORE_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HELP",
+  "category": "CARAVAN",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "0"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "0"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LOAD_BASE_COLORS",
+  "category": "COLORS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LOAD_TEMPLATE",
+  "category": "COLORS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "COLORS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE_CUSTOM",
+  "category": "COLORS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_ONLY_LEARNED",
+  "category": "DEBUG_SPELLS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ALL_SPELL",
+  "category": "DEBUG_SPELLS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UNLEARN_SPELL",
+  "category": "DEBUG_SPELLS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SUICIDE",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "UI_SHELL_INV",
+  "name": "New inventory",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "action_menu",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "advinv",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "apply",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "apply_wielded",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "auto_travel_mode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "autoattack",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "autosafe",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "bionics",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bodystatus",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "butcher",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cast_spell",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "center",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "chat",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "close",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "compare",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "construct",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "control_vehicle",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "craft",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "&"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cycle_move",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cycle_move_reverse",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "debug",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "debug_hour_timer",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "debug_mode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "diary",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ")"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "disassemble",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "drop",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "drop_adj",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "eat",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "examine",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "examine_and_pickup",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "factions",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "#"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fire",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "fire_burst",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "grab",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ],
+    "mod": [
+     "shift"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haul",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "\\"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haul_toggle",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "help",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "?"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ignore_enemy",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "insert",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "inventory",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "b"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "b"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "item_action_menu",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "listitems",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "long_craft",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "look",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "loot",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "O"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "main_menu",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "map",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "medical",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "messages",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "missions",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "J"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "morale",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "mutations",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "["
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "open",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_autonotes",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_autopickup",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ";"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ";"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "open_color",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_consume",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_distraction_manager",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_movement",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_options",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_safemode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "open_world_mods",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "organize",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "pause",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "."
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "."
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PERIOD"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peek",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "pick_style",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pickup",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pickup_all",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "player_data",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "@"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quickload",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "quicksave",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "read",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "recast_spell",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "recraft",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "reload_item",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "reload_tileset",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "reload_weapon",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reload_wielded",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reset_move",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "safemode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "save",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "select_default_ammo",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "select_fire_mode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_e",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_n",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_ne",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_nw",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_s",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_se",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_sw",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "shift_w",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "sky",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "sleep",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "smash",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sort_armor",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "take_off",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "throw",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "throw_wielded",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_auto_features",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_auto_foraging",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_auto_mining",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_auto_pickup",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_auto_pulp_butcher",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_crouch",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_fullscreen",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_map_memory",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_panel_adm",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_prevent_occlusion",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_prone",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_run",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_sidebar_style",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "toggle_thief_mode",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "unload",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "alt"
+    ],
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "alt"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "unload_container",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "wait",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "wear",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "whitelist_enemy",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "wield",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "workout",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "zones",
+  "category": "DEFAULTMODE"
+ },
+ {
+  "id": "SAVE_TEMPLATE",
+  "category": "DEFENSE_SETUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "!"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "START",
+  "category": "DEFENSE_SETUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ASSESS_PERSONALITY",
+  "category": "DIALOGUE_CHOOSE_RESPONSE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHECK_OPINION",
+  "category": "DIALOGUE_CHOOSE_RESPONSE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "O"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LOOK_AT",
+  "category": "DIALOGUE_CHOOSE_RESPONSE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "L"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SIZE_UP_STATS",
+  "category": "DIALOGUE_CHOOSE_RESPONSE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YELL",
+  "category": "DIALOGUE_CHOOSE_RESPONSE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DELETE PAGE",
+  "category": "DIARY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXPORT_DIARY",
+  "category": "DIARY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEW_PAGE",
+  "category": "DIARY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VIEW_SCORES",
+  "category": "DIARY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_FIELDS",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_FURNITURE",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_ITEMS",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_MONSTER",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_OVERMAP",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "o"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_RADS",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_TERRAIN",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_TRAPS",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_ALL",
+  "category": "EDITMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM_QUIT",
+  "category": "EDITMAP_FEATURE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESIZE",
+  "category": "EDITMAP_SHAPE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "START",
+  "category": "EDITMAP_SHAPE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWAP",
+  "category": "EDITMAP_SHAPE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CREATURE",
+  "category": "EXTENDED_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FURNITURE",
+  "category": "EXTENDED_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TERRAIN",
+  "category": "EXTENDED_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VEHICLE",
+  "category": "EXTENDED_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_MISSION_INFO_DOWN",
+  "category": "FACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "]"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_MISSION_INFO_UP",
+  "category": "FACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "["
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INSPECT_NPC",
+  "category": "FACTION_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CANCEL",
+  "category": "FRIENDS_ME_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FRIENDS",
+  "category": "FRIENDS_ME_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ME",
+  "category": "FRIENDS_ME_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "AUTO_BALANCE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F1"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BANK_BALANCE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F2"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CATEGORY_SELECTION",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTAIN_MODE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "U"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DECREASE_COUNT",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXAMINE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXAMINE_CONTENTS",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "o"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_APPLY_PRESET",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_AUTO_PICKUP",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_AUTO_UNLOAD",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_BLACKLIST",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "b"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_CATEGORY",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_CLEAR",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_CONTEXT_MENU",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_DEL_PRESET",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_ITEM",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_MOVE_ITEM",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_PRIORITY",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_SAVE_PRESET",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAV_WHITELIST",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl",
+     "shift"
+    ],
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl",
+     "shift"
+    ],
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INCREASE_COUNT",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INVENTORY_FILTER",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_DIVIDE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MARK_WITH_COUNT",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "!"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_COLUMN",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "4"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "4"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ORGANIZE_MENU",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_COLUMN",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_HIDE_CONTENTS",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_HIDE_CONTENTS_ALL",
+  "category": "INVENTORY"
+ },
+ {
+  "id": "SWITCH_LISTS",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ENTRY",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "6"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "6"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FAVORITE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_NON_FAVORITE",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ","
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SKIP_UNSELECTABLE",
+  "category": "INVENTORY"
+ },
+ {
+  "id": "WEAR",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "W"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "WIELD",
+  "category": "INVENTORY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "firestarter",
+  "category": "ITEM_ACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "holster",
+  "category": "ITEM_ACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "repair_fabric",
+  "category": "ITEM_ACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "repair_metal",
+  "category": "ITEM_ACTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET",
+  "category": "LIGHTSON",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_5",
+  "category": "LIGHTSON",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "5"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "5"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SPACE",
+  "category": "LIGHTSON",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "COMPARE",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "I"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXAMINE",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PRIORITY_DECREASE",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PRIORITY_INCREASE",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_DOWN",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_UP",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SORT",
+  "category": "LIST_ITEMS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SAFEMODE_BLACKLIST_ADD",
+  "category": "LIST_MONSTERS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SAFEMODE_BLACKLIST_REMOVE",
+  "category": "LIST_MONSTERS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fire",
+  "category": "LIST_MONSTERS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "look",
+  "category": "LIST_MONSTERS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CANCEL",
+  "category": "LOAD_DELETE_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DELETE",
+  "category": "LOAD_DELETE_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LOAD",
+  "category": "LOAD_DELETE_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "L"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LIST_ITEMS",
+  "category": "LOOK",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "V"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "throw_blind",
+  "category": "LOOK",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "throw_blind_wielded",
+  "category": "LOOK"
+ },
+ {
+  "id": "DELETE_TEMPLATE",
+  "category": "MAIN_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_BUFFS_GROUP",
+  "category": "MA_DETAILS_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "b"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_GENERAL_INFO_GROUP",
+  "category": "MA_DETAILS_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_TECHNIQUES_GROUP",
+  "category": "MA_DETAILS_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_WEAPONS_GROUP",
+  "category": "MA_DETAILS_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "APPLY",
+  "category": "MEDICAL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FLAG",
+  "category": "MINESWEEPER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEW",
+  "category": "MINESWEEPER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_MOD_DOWN",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_MOD_UP",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_CATEGORY_TAB",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_CATEGORY_TAB",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SAVE_DEFAULT_MODS",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VIEW_MOD_DESCRIPTION",
+  "category": "MODMANAGER_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_START_OF_CATACLYSM",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "#"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_START_OF_GAME",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "&"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHOOSE_CITY",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHOOSE_LOCATION",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_DIVIDE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE_CHAR_DESCRIPTION",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE_CHAR_NAME",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REROLL_CHARACTER",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "%"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REROLL_CHARACTER_WITH_SCENARIO",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "^"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET_CALENDAR",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "~"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "`"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SAVE_TEMPLATE",
+  "category": "NEW_CHAR_DESCRIPTION",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "!"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE",
+  "category": "NEW_CHAR_PROFESSIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SORT",
+  "category": "NEW_CHAR_PROFESSIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_START_OF_CATACLYSM",
+  "category": "NEW_CHAR_SCENARIOS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "#"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_START_OF_GAME",
+  "category": "NEW_CHAR_SCENARIOS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "&"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE",
+  "category": "NEW_CHAR_SCENARIOS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET_CALENDAR",
+  "category": "NEW_CHAR_SCENARIOS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "~"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "`"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SORT",
+  "category": "NEW_CHAR_SCENARIOS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_SKILL_INFO_DOWN",
+  "category": "NEW_CHAR_SKILLS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_SKILL_INFO_UP",
+  "category": "NEW_CHAR_SKILLS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE",
+  "category": "NEW_CHAR_TRAITS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SORT",
+  "category": "NEW_CHAR_TRAITS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "OPTIONS",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CREATE_NOTE",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "N"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DELETE_NOTE",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LIST_NOTES",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "L"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LONG_TELEPORT",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MARK_DANGER",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MISSIONS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MODIFY_HORDE",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PLACE_SPECIAL",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PLACE_TERRAIN",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REVEAL_MAP",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SET_SPECIAL_ARGS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_BLINKING",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "B"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_CITY_LABELS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_EXPLORED",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FAST_TRAVEL",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FOREST_TRAILS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_HORDES",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_LAND_USE_CODES",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_MAP_NOTES",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "G"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_MAP_REVEALS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "V"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_OVERLAYS",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "O"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_OVERMAP_WEATHER",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "look",
+  "category": "OVERMAP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ";"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ";"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ROTATE",
+  "category": "OVERMAP_EDITOR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DELETE_NOTE",
+  "category": "OVERMAP_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDIT_NOTE",
+  "category": "OVERMAP_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MARK_DANGER",
+  "category": "OVERMAP_NOTES",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_PANEL",
+  "category": "PANEL_MGMT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_PANEL",
+  "category": "PANEL_MGMT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "j"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "j"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_DOWN",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_UP",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SELECT_ALL",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ","
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP",
+  "category": "PICKUP",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "k"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "k"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "PICK_WORLD_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "POPUP_WAIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_CATEGORY",
+  "category": "PROFICIENCY_WINDOW",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_CATEGORY",
+  "category": "PROFICIENCY_WINDOW",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADD_DEFAULT_RULESET",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "~"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "`"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADD_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "COPY_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISABLE_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ENABLE_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_RULE_DOWN",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_RULE_UP",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWAP_RULE_GLOBAL_CHAR",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_SAFEMODE_OPTION",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEST_RULE",
+  "category": "SAFEMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_MONSTER_GROUP",
+  "category": "SCORES_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_NPC_GROUP",
+  "category": "SCORES_UI",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "SCROLLABLE_TEXT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT",
+  "category": "SOKOBAN",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV",
+  "category": "SOKOBAN",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET",
+  "category": "SOKOBAN",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UNDO",
+  "category": "SOKOBAN",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CAST_IGNORE",
+  "category": "SPELL_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "I"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHOOSE_INVLET",
+  "category": "SPELL_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_DOWN_SPELL_MENU",
+  "category": "SPELL_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_FAVORITE",
+  "category": "SPELL_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_UP_SPELL_MENU",
+  "category": "SPELL_MENU",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HELP_KEYBINDINGS",
+  "category": "STRING_EDITOR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F1"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.CONFIRM",
+  "category": "STRING_EDITOR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+S"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HELP_KEYBINDINGS",
+  "category": "STRING_INPUT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F1"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HISTORY_DOWN",
+  "category": "STRING_INPUT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HISTORY_UP",
+  "category": "STRING_INPUT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PICK_RANDOM_WORLDNAME",
+  "category": "STRING_INPUT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "AIM",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "."
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "."
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PERIOD"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "5"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "5"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "AIMED_SHOT",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CAREFUL_SHOT",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FIRE",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_TARGET",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "SCROLL_DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "NPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "NPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PRECISE_SHOT",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_TARGET",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "SCROLL_UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "PPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "PPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "STOPAIM",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ","
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_AMMO",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "o"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_MODE",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_MOVE_CURSOR_VIEW",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SNAP_TO_TARGET",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_TURRET_LINES",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_UNLOAD_RAS_WEAPON",
+  "category": "TARGET",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_ARMOR_SPRITE",
+  "name": "Armor appearance",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_BODYGRAPH",
+  "name": "Body status",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CUSTOMIZE",
+  "name": "Customize character",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_NEXT_PAGE",
+  "name": "Next page",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_PREV_PAGE",
+  "name": "Previous page",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_STAT_UPGRADE",
+  "name": "Increase stats",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_TRAIT_VARIANT",
+  "name": "Trait variant",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_USE_ITEM",
+  "name": "Use item",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CHANGE_SIDE",
+  "name": "Change side",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CONTEXT",
+  "name": "Item actions",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CRAFT_CRAFTER",
+  "name": "Crafter",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CRAFT_MARK_READ",
+  "name": "Mark read",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_DRAG_MODE",
+  "name": "Drag mode",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_DROP",
+  "name": "Drop",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_DROP_ALL",
+  "name": "Drop all",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_FOCUS_FILTER",
+  "name": "Focus filter",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_FOCUS_LEFT",
+  "name": "Focus left",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_FOCUS_RIGHT",
+  "name": "Focus right",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HIDE",
+  "name": "Hide / show",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_ITEMS_DEFAULT",
+  "name": "Default item order",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F10"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_NEXT_PAGE",
+  "name": "Next page",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_POCKET_DETAIL",
+  "name": "Pocket detail",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_PREV_PAGE",
+  "name": "Previous page",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_QUANTITY",
+  "name": "Set quantity",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_REORDER",
+  "name": "Reorder",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_SAVE_DEFAULT",
+  "name": "Save as default",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F9"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_SORT",
+  "name": "Sort",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "."
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_SORT_LAYER",
+  "name": "Sort by layer",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_TOGGLE_EQUIP",
+  "name": "Toggle equipment",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "["
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_USE",
+  "name": "Use",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ARCADE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_AUTOPILOT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_AUTOPILOT_CAS",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_AUTOPILOT_FOLLOW",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_AUTOPILOT_PATROL",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_AUTOPILOT_STOP",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_ENGINES",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTROL_SMART_ENGINE",
+  "category": "VEHICLE"
+ },
+ {
+  "id": "CURTAIN_PEEK",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISCONNECT_CABLES",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXAMINE_VEHICLE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAUCET_DRINK",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FAUCET_FILL",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FOLD_VEHICLE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "GET_ITEMS",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HOTWIRE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PULL_HANDBRAKE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PURIFY_WATER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "P"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RELEASE_CONTROLS",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RELOAD_TURRET",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SOUND_HORN",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_AISLE_LIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "L"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ALARM",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ATOMIC_LIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_AUTOCLAVE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_CAMERA",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_CHIMES",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_COOLER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_DISHWASHER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_DOME_LIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_DOORS",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ENGINE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FREEZER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FRIDGE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_HALF_OVERHEAD_LIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "O"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_HEADLIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_HEATED_TANK",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "j"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_OVERHEAD_LIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "o"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_PLANTER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "P"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_PLOW",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_REACTOR",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "k"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "k"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_REAPER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_RECHARGER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SCOOP",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SMART_ENGINE_CONTROLLER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_SPACE_HEATER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "J"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_STEREO",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_TRACKING",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "K"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "k"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_WASHING_MACHINE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "W"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_WATER_PURIFIER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_WIDE_HEADLIGHT",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "b"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "b"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TURRET_FIRE_MODE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TURRET_MANUAL_AIM",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "X"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TURRET_MANUAL_OVERRIDE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "V"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TURRET_SINGLE_FIRE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TURRET_TARGET_MODE",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UNLOAD_TURRET",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "USE_ANIMAL_CTRL",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "USE_CAPTURE_MONSTER_VEH",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "G"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "USE_PLANTER",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "USE_TIEDOWN_FURNITURE_VEH",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "USE_WORKBENCH",
+  "category": "VEHICLE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "&"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ASSIGN_CREW",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_SHAPE",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DESC_LIST_DOWN",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DESC_LIST_UP",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FUEL_LIST_DOWN",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "]"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FUEL_LIST_UP",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "["
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INSTALL",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MEND",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_TAB",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "OVERVIEW_DOWN",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "}"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "]"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "OVERVIEW_UP",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "{"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "["
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_TAB",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REFILL",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RELABEL",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "l"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "o"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "o"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RENAME",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REPAIR",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SIPHON",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "h"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TIRE_CHANGE",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UNLOAD",
+  "category": "VEH_INTERACT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_DOWN",
+  "category": "VENDING_MACHINE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_ITEM_INFO_UP",
+  "category": "VENDING_MACHINE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONTAINER",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EVERYTHING",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FLAG",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_DESC_DOWN",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_DESC_UP",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SNIPPET",
+  "category": "WISH_ITEM",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADVANCED_SETTINGS",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FINALIZE",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PICK_MODS",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PICK_RANDOM_WORLDNAME",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RANDOMIZE",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "WORLDGEN_CONFIRM.QUIT",
+  "category": "WORLDGEN_CONFIRM_DIALOG",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NO",
+  "category": "YESNO",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "N"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES",
+  "category": "YESNO",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NO",
+  "category": "YESNOQUIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "N"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "YESNOQUIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES",
+  "category": "YESNOQUIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ALWAYS",
+  "category": "YES_NO_ALWAYS_NEVER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEVER",
+  "category": "YES_NO_ALWAYS_NEVER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NO",
+  "category": "YES_NO_ALWAYS_NEVER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "N"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "n"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES",
+  "category": "YES_NO_ALWAYS_NEVER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES0",
+  "category": "YES_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES1",
+  "category": "YES_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "YES2",
+  "category": "YES_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADD_PERSONAL_ZONE",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "P"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ADD_ZONE",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "A"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_FACTION",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISABLE_PERSONAL_ZONES",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "x"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "X"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "x"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DISABLE_ZONE",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ENABLE_PERSONAL_ZONES",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ENABLE_ZONE",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "E"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_ZONE_DOWN",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "-"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MINUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOVE_ZONE_UP",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "="
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "+"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_PLUS"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "REMOVE_ZONE",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_ALL_ZONES",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SHOW_ZONE_ON_MAP",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "M"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_ZONE_DISPLAY",
+  "category": "ZONES_MANAGER",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "t"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ANY_INPUT",
+  "category": "default"
+ },
+ {
+  "id": "CENTER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "0"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "0"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CENTER_ON_DESTINATION",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_GENDER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "@"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_MONSTER_NAME",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "c"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_OUTFIT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "$"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHANGE_PROFESSION_NAME",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "*"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_MULTIPLY"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CHOOSE_DESTINATION",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "W"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CLICK_AND_DRAG",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_LEFT_PRESSED"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM_MULTIPLE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "COORDINATE",
+  "category": "default"
+ },
+ {
+  "id": "DEBUG_DIALOGUE_DL_CONDITIONAL",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+C"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "c"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DEBUG_DIALOGUE_DL_EFFECT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DEBUG_DIALOGUE_RESP_CONDITIONAL",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+D"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DEBUG_DIALOGUE_RESP_EFFECT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+Y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DEBUG_DIALOGUE_SHOW_ALL_RESPONSE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_2"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN_WIDE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "J"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "j"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDITMAP_MOVE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "m"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDITMAP_SHOW_ALL",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "v"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDITMAP_TAB",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EDITMAP_TOGGLE_POST_PROCESS_GENERATORS",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "p"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "p"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "END",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "END"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "END"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "EXTENDED_DESCRIPTION",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "FILTER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_DIVIDE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "GO_TO_DESTINATION",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "g"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "g"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HELP_KEYBINDINGS",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "?"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "HOME",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "HOME"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "HOME"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFTDOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_1"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_LEFTDOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFTUP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_7"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_LEFTUP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT_WIDE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "H"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "h"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEVEL_DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "NPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "NPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEVEL_UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "PPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "PPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MEDICAL_MENU",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "@"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MOUSE_MOVE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_MOVE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NEXT_TAB",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "TAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PAGE_DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "NPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "NPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PAGE_UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "PPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "PPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "PREV_TAB",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKTAB"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "TAB"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "QUIT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Q"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "q"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "SPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "SPACE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RESET_FILTER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "r"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "R"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "r"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHTDOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_3"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_RIGHTDOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHTUP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "u"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_9"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_RIGHTUP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT_WIDE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "L"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "l"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "SCROLL_DOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_INFOBOX_DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ">"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_INFOBOX_UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "<"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     ","
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SCROLL_UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "SCROLL_UP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SEARCH",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_DIVIDE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SEC_SELECT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SELECT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "mouse",
+    "key": [
+     "MOUSE_LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SELECT_TRAIT_VARIANT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "S"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "SWITCH_GENDER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "y"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "y"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.BACKSPACE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "BACKSPACE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "BACKSPACE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.CLEAR",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+U"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "u"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.CONFIRM",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.DELETE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DELETE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UNKNOWN_0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.END",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "END"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "END"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.HOME",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "HOME"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "HOME"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.INPUT_FROM_FILE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F2"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.LEFT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.PAGE_DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "NPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "NPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.PAGE_UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "PPAGE"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "PPAGE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.PASTE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "CTRL+V"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "v"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.QUIT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.RIGHT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TEXT.UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_FAST_SCROLL",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TOGGLE_NUMPAD_NAVIGATION",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "F5"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "F5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TRAVEL_TO",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "T"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "t"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.DOWN",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "2"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "2"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.FILTER",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "/"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_DIVIDE"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.LEFT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "4"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "4"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.QUIT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "ESC"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "ESC"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.RIGHT",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "6"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "6"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UILIST.UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "8"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "8"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_8"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP_WIDE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "K"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "k"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "VIEW_CATEGORY_MODE",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     ";"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     ";"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "debug_lighting",
+  "category": "default"
+ },
+ {
+  "id": "debug_radiation",
+  "category": "default"
+ },
+ {
+  "id": "debug_scent",
+  "category": "default"
+ },
+ {
+  "id": "debug_scent_type",
+  "category": "default"
+ },
+ {
+  "id": "debug_temp",
+  "category": "default"
+ },
+ {
+  "id": "debug_visibility",
+  "category": "default"
+ },
+ {
+  "id": "map",
+  "category": "default",
+  "bindings": []
+ },
+ {
+  "id": "toggle_language_to_en",
+  "category": "default"
+ },
+ {
+  "id": "toggle_pixel_minimap",
+  "category": "default"
+ },
+ {
+  "id": "zoom_in",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "z"
+    ]
+   },
+   {
+    "input_method": "gamepad",
+    "key": [
+     "JOY_30"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zoom_out",
+  "category": "default",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "Z"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "shift"
+    ],
+    "key": [
+     "z"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CELL_KEY",
+  "name": "Select cell",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_CELL_KEY_MENU",
+  "name": "Select cell menu",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "mod": [
+     "ctrl"
+    ],
+    "key": [
+     "e"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_SELF_KEY",
+  "name": "Self and terrain",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_1",
+  "name": "Hotbar 1",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_2",
+  "name": "Hotbar 2",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_3",
+  "name": "Hotbar 3",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_4",
+  "name": "Hotbar 4",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_5",
+  "name": "Hotbar 5",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_6",
+  "name": "Hotbar 6",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_7",
+  "name": "Hotbar 7",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_8",
+  "name": "Hotbar 8",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_9",
+  "name": "Hotbar 9",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_HOTBAR_0",
+  "name": "Hotbar 0",
+  "category": "DEFAULTMODE",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "0"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UI_SHELL_SELF_KEY",
+  "name": "Self and terrain",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "CANCEL_ACTIVITY_OR_IGNORE_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "YES_QUERY",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "FRIENDS_ME_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "LOAD_DELETE_CANCEL",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "POPUP_WAIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "YESNO",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "YESNOQUIT",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "CONFIRM",
+  "category": "YES_NO_ALWAYS_NEVER",
+  "bindings": [
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "RETURN"
+    ]
+   },
+   {
+    "input_method": "keyboard_any",
+    "key": [
+     "KEYPAD_ENTER"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "e"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "f"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "f"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "UI_SHELL_INV",
+  "id": "UI_SHELL_COMPARE",
+  "name": "Compare",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "i"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "i"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT",
+  "category": "UI_SHELL_INV",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT",
+  "category": "UI_SHELL_CHAR",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "UP",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "w"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "8"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_8"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "UP"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "UP"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DOWN",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "s"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "2"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_2"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "DOWN"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "DOWN"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFT",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "a"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "4"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_4"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "LEFT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "LEFT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHT",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "d"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "6"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_6"
+    ]
+   },
+   {
+    "input_method": "keyboard_char",
+    "key": [
+     "RIGHT"
+    ]
+   },
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "RIGHT"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFTUP",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHTUP",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_9"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "LEFTDOWN",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "RIGHTDOWN",
+  "category": "UI_SHELL_CELL",
+  "bindings": [
+   {
+    "input_method": "keyboard_code",
+    "key": [
+     "KEYPAD_3"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,4851 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: CDDA UI shell\n"
+"PO-Revision-Date: 2026-11-20 17:30+0800\n"
+"Last-Translator: CDDA 0.I integration\n"
+"Language-Team: Chinese (Simplified)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+
+# Pack catalog gaps: the shell shows these game strings, the pack leaves them in
+# English.  Entries without a context are merged ahead of the pack catalog, so a
+# fill here also reaches the original screens that use the same msgid.
+msgid "%s, at camp: %s"
+msgstr "%s（营地：%s）"
+
+msgid "You haven't recorded sightings of any creatures.  Taking photos can be a good way to keep track of them."
+msgstr "你还没有记录过任何生物。拍照是追踪它们的好办法。"
+
+
+msgid "modern UI settings"
+msgstr "现代 UI 设置"
+
+msgctxt "ui_shell"
+msgid "Mouth"
+msgstr "口"
+
+msgctxt "ui_shell"
+msgid "Head"
+msgstr "头"
+
+msgctxt "ui_shell"
+msgid "Eyes"
+msgstr "眼"
+
+msgctxt "ui_shell"
+msgid "Torso"
+msgstr "躯干"
+
+msgctxt "ui_shell"
+msgid "Right arm"
+msgstr "右臂"
+
+msgctxt "ui_shell"
+msgid "Left arm"
+msgstr "左臂"
+
+msgctxt "ui_shell"
+msgid "Right hand"
+msgstr "右手"
+
+msgctxt "ui_shell"
+msgid "Left hand"
+msgstr "左手"
+
+msgctxt "ui_shell"
+msgid "Right leg"
+msgstr "右腿"
+
+msgctxt "ui_shell"
+msgid "Left leg"
+msgstr "左腿"
+
+msgctxt "ui_shell"
+msgid "Right foot"
+msgstr "右脚"
+
+msgctxt "ui_shell"
+msgid "Left foot"
+msgstr "左脚"
+
+msgctxt "ui_shell"
+msgid "Normal"
+msgstr "常规"
+
+msgctxt "ui_shell"
+msgid "Waist"
+msgstr "腰部"
+
+msgctxt "ui_shell"
+msgid "Close to skin"
+msgstr "贴身"
+
+msgctxt "ui_shell"
+msgid "Aura"
+msgstr "光环"
+
+msgctxt "ui_shell"
+msgid "Outer"
+msgstr "外层"
+
+msgctxt "ui_shell"
+msgid "Accessory"
+msgstr "外挂"
+
+msgctxt "ui_shell"
+msgid "Back"
+msgstr "背负"
+
+msgctxt "ui_shell"
+msgid "Unsorted (by position)"
+msgstr "不排序（按位置）"
+
+msgctxt "ui_shell"
+msgid "Volume"
+msgstr "体积"
+
+msgctxt "ui_shell"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "ui_shell"
+msgid "Density"
+msgstr "密度"
+
+msgctxt "ui_shell"
+msgid "Weight"
+msgstr "重量"
+
+msgctxt "ui_shell"
+msgid "Charges"
+msgstr "充能"
+
+msgctxt "ui_shell"
+msgid "Ammo"
+msgstr "弹药"
+
+msgctxt "ui_shell"
+msgid "Damage"
+msgstr "伤害"
+
+msgctxt "ui_shell"
+msgid "Category"
+msgstr "类别"
+
+msgctxt "ui_shell"
+msgid "Spoilage"
+msgstr "腐烂"
+
+msgctxt "ui_shell"
+msgid "Value"
+msgstr "价值"
+
+msgctxt "ui_shell"
+msgid "Price"
+msgstr "价格"
+
+msgctxt "ui_shell"
+msgid "Durability"
+msgstr "耐久"
+
+msgctxt "ui_shell"
+msgid "Source"
+msgstr "来源"
+
+msgctxt "ui_shell"
+msgid "Value per volume"
+msgstr "单位体积价值"
+
+msgctxt "ui_shell"
+msgid "Value per weight"
+msgstr "单位重量价值"
+
+msgctxt "ui_shell"
+msgid "Stacks"
+msgstr "堆叠"
+
+msgctxt "ui_shell"
+msgid "Take off"
+msgstr "脱下"
+
+msgctxt "ui_shell"
+msgid "Wear"
+msgstr "穿戴"
+
+msgctxt "ui_shell"
+msgid "Use"
+msgstr "使用"
+
+msgctxt "ui_shell"
+msgid "Wield"
+msgstr "持握"
+
+msgctxt "ui_shell"
+msgid "Unfold"
+msgstr "展开"
+
+msgctxt "ui_shell"
+msgid "View"
+msgstr "查看"
+
+msgctxt "ui_shell"
+msgid "Modern UI"
+msgstr "现代界面"
+
+msgctxt "ui_shell"
+msgid "Pocket"
+msgstr "口袋"
+
+msgctxt "ui_shell"
+msgid "All"
+msgstr "全部"
+
+msgctxt "ui_shell"
+msgid "One"
+msgstr "单件"
+
+msgctxt "ui_shell"
+msgid "Nearby (ground)"
+msgstr "附近（地面）"
+
+msgctxt "ui_shell"
+msgid "Ground"
+msgstr "地面"
+
+msgctxt "ui_shell"
+msgid "Held"
+msgstr "手持"
+
+msgctxt "ui_shell"
+msgid "Carried"
+msgstr "携带"
+
+msgctxt "ui_shell"
+msgid "Other"
+msgstr "其他"
+
+msgctxt "ui_shell"
+msgid "Container icon order updated"
+msgstr "已调整容器图标顺序"
+
+msgctxt "ui_shell"
+msgid "Back to position grouping"
+msgstr "已回到位置分组"
+
+msgctxt "ui_shell"
+msgid "Sort: %s (flat view)"
+msgstr "排序：%s（扁平视图）"
+
+msgctxt "ui_shell"
+msgid "Maximum quantity: 999999"
+msgstr "数量上限 999999"
+
+msgctxt "ui_shell"
+msgid "Quantity ×%d (Ctrl+D for exact amount; d drops one; D drops all)"
+msgstr "数量 ×%d（Ctrl+D 输入精确数量；d 丢弃一个；D 全部丢弃）"
+
+msgctxt "ui_shell"
+msgid "Press + on an equipment row to lift an item, then choose a target row and press + to place it"
+msgstr "先在装备行上按 + 举起一件，再选目标行按 + 放下"
+
+msgctxt "ui_shell"
+msgid "The lifted equipment is no longer worn"
+msgstr "举起的装备已不在身上"
+
+msgctxt "ui_shell"
+msgid "Cursor is on the lifted item; use ↑↓ to move to the target row, then press +"
+msgstr "光标停在被举起的这件上；用 ↑↓ 移到目标行再按 +"
+
+msgctxt "ui_shell"
+msgid "Only this item is worn; cannot reorder"
+msgstr "身上只有这一件，无法调整"
+
+msgctxt "ui_shell"
+msgid "Cannot move to that body part due to layer order or rigid limits"
+msgstr "当前层序或刚性限制，无法换到该部位"
+
+msgctxt "ui_shell"
+msgid "Placed %s under %s"
+msgstr "已把 %s 放到 %s 下面"
+
+msgctxt "ui_shell"
+msgid "Cannot place under %s: integrated armor or layer order limit"
+msgstr "放不到 %s 下面：内置护甲或层序限制"
+
+msgctxt "ui_shell"
+msgid "The item is no longer there; select again"
+msgstr "物品已不在原处，请重新选择"
+
+msgctxt "ui_shell"
+msgid "This item cannot be dropped (NO_DROP)"
+msgstr "该物品不能丢弃（NO_DROP）"
+
+msgctxt "ui_shell"
+msgid "This item cannot be split by quantity (battery charge, currency, etc. do not count as stackable items)"
+msgstr "该物品不能按数量拆分（电池电量、货币等不算堆叠件数）"
+
+msgctxt "ui_shell"
+msgid "Enter a quantity and press Enter to confirm; Esc cancels"
+msgstr "输入数量后回车确认，Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Select a container first"
+msgstr "请先选中一个容器"
+
+msgctxt "ui_shell"
+msgid "This row has nothing to pour out"
+msgstr "该行没有可倾倒的内容"
+
+msgctxt "ui_shell"
+msgid "Select a target in the container column first"
+msgstr "请先在容器栏选一个目标"
+
+msgctxt "ui_shell"
+msgid "No item selected"
+msgstr "没有选中的物品"
+
+msgctxt "ui_shell"
+msgid "The target container is no longer available"
+msgstr "目标容器已不可用"
+
+msgctxt "ui_shell"
+msgid "Inserted %s (%d items)"
+msgstr "已放入 %s（%d 件）"
+
+msgctxt "ui_shell"
+msgid "Dropped %d items (at your feet)"
+msgstr "已丢下 %d 件（在脚下）"
+
+msgctxt "ui_shell"
+msgid "Picked up %d items"
+msgstr "已捡起 %d 件"
+
+msgctxt "ui_shell"
+msgid "Wore %s"
+msgstr "已穿上 %s"
+
+msgctxt "ui_shell"
+msgid "Took off %s"
+msgstr "已脱下 %s"
+
+msgctxt "ui_shell"
+msgid "Wielded %s"
+msgstr "已持握 %s"
+
+msgctxt "ui_shell"
+msgid "Using %s…"
+msgstr "正在使用 %s…"
+
+msgctxt "ui_shell"
+msgid "Cannot move: already at the edge, or integrated armor cannot move"
+msgstr "不能移动：已到边界，或内置护甲不可移动"
+
+msgctxt "ui_shell"
+msgid "Worn order updated"
+msgstr "已调整穿戴顺序"
+
+msgctxt "ui_shell"
+msgid "This item is not left/right specific"
+msgstr "这件物品不分左右"
+
+msgctxt "ui_shell"
+msgid "Cannot switch sides due to layer order or rigid limits"
+msgstr "当前层序或刚性限制，无法换边"
+
+msgctxt "ui_shell"
+msgid "Moved %s to the other side"
+msgstr "已把 %s 换到另一侧"
+
+msgctxt "ui_shell"
+msgid "Moved selection to %s"
+msgstr "已定位到 %s"
+
+msgctxt "ui_shell"
+msgid "Side switched"
+msgstr "已换边"
+
+msgctxt "ui_shell"
+msgid "Shown (appearance)"
+msgstr "已显示（外观）"
+
+msgctxt "ui_shell"
+msgid "Hidden (appearance only, not taken off)"
+msgstr "已隐藏（外观，不脱下）"
+
+msgctxt "ui_shell"
+msgid "Restored to layer order"
+msgstr "已按层归位"
+
+msgctxt "ui_shell"
+msgid "Comparison is available on the details page, not here"
+msgstr "比较功能在详情页，这里不提供"
+
+msgctxt "ui_shell"
+msgid "This action is not wired to the new page yet; open the original screen"
+msgstr "该动作尚未接入新页，可打开原版界面"
+
+msgctxt "ui_shell"
+msgid "Modern UI Inventory page keys and legend"
+msgstr "现代界面 背包页按键与图例"
+
+msgctxt "ui_shell"
+msgid "Top tabs / Tab / Shift+Tab switch categories (only within this window; does not fall back to the original screens); ←/→ switch focus among the three columns; ↑↓ move the selection, Shift+↑↓ extends the selection."
+msgstr "顶部标签 / Tab / Shift+Tab 切换大分类（只在窗口内换页，不会掉回原版界面）；←/→ 在本页三栏间切焦点；↑↓ 移动选择，Shift+↑↓ 扩展选区。"
+
+msgctxt "ui_shell"
+msgid "Enter / double-click = primary action on the current row; + lifts the current equipment, then press + to place it under the cursor target (body-part header = innermost layer of that part; equipment row = after that item, retry downward on failure). S restores layer order; [ collapses the equipment column."
+msgstr "回车 / 双击 = 当前行主操作；+ 举起当前装备，再按 + 放到光标目标下面（部位标题=该部位最内层；装备行=该件之后，失败自动往下试）。S 按层归位；[ 收起装备栏。"
+
+msgctxt "ui_shell"
+msgid "U toggles contents/whole-item mode; > toggles pocket detail; s selects sorting (the third column becomes flat when not NONE); m moves to the target container; , pours the whole container; d drops one; D drops all (ignores quantity)."
+msgstr "U 切换内容模式/整件模式；> 切换口袋层级；s 选排序（非 NONE 时第 3 栏变扁平）；m 移到目标容器；, 倾倒整个容器；d 丢弃一个；D 丢弃全部（不看数量）。"
+
+msgctxt "ui_shell"
+msgid "Ctrl+D enters a quantity (only for splittable stacks); maximum quantity 999999. Right-click opens the action menu; ? opens this page."
+msgstr "Ctrl+D 输入数量（仅可拆分堆叠物）；数量上限 999999。右键打开动作菜单；? 打开本页。"
+
+msgctxt "ui_shell"
+msgid "Colors follow the original: light blue = wielded, cyan = worn, others are decided by color_in_inventory() (favorite/damaged etc.)."
+msgstr "颜色沿用原版：浅蓝=持握，青=穿戴，其余由 color_in_inventory() 决定（收藏/损坏等）。"
+
+msgctxt "ui_shell"
+msgid "The text prefixes carry the page semantics: ▣ container, ! overweight, ← target, [Ground] nearby. A full progress bar only means capacity is exhausted, not a warning."
+msgstr "文字前缀才是页面语义：▣ 容器、! 超重、← 目标、[地面] 附近。满格进度条只表示容量用尽，不是警告。"
+
+msgctxt "ui_shell"
+msgid "The [Ground] nearby group is pinned at the top of the third column and is the drop target for dropping items; T1 held / T2 worn / T3 carried follow in order."
+msgstr "第 3 栏顶部 [地面] 附近组吸顶，是丢东西的投放目标；T1 手持 / T2 穿戴 / T3 携带依次在后。"
+
+msgctxt "ui_shell"
+msgid "Hold Ctrl before dragging to temporarily invert contents/whole-item mode; drag inside the left tree gutter to box-select rows. Activity actions (drop/use) leave the page and reopen it immediately afterward with the view restored."
+msgstr "拖动前按 Ctrl 可临时反转内容/整件模式；在左侧树状空带内拖动可框选多行。活动类动作（丢弃/使用）会离开页面，完成后立即重开并恢复视图。"
+
+msgctxt "ui_shell"
+msgid "Close"
+msgstr "关闭"
+
+msgctxt "ui_shell"
+msgid "Enter quantity (1–999999)"
+msgstr "输入数量（1–999999）"
+
+msgctxt "ui_shell"
+msgid "Only meaningful for splittable stacks; battery charge, currency, etc. do not apply."
+msgstr "只对可拆分的堆叠物有意义；电池电量、货币等不适用。"
+
+msgctxt "ui_shell"
+msgid "Dropping ×%d…"
+msgstr "正在丢弃 ×%d…"
+
+msgctxt "ui_shell"
+msgid "OK"
+msgstr "确定"
+
+msgctxt "ui_shell"
+msgid "Cancel"
+msgstr "取消"
+
+msgctxt "ui_shell"
+msgid "Sort mode (↑↓ select  Enter confirm  Esc cancel)"
+msgstr "排序方式（↑↓ 选择  回车确认  Esc 取消）"
+
+msgctxt "ui_shell"
+msgid "Sort by (↑↓ select  Enter confirm  Esc cancel)"
+msgstr "排序依据（↑↓ 选择  回车确认  Esc 取消）"
+
+msgctxt "ui_shell"
+msgid "Tab switch  Esc back"
+msgstr "Tab 切换  Esc 返回"
+
+msgctxt "ui_shell"
+msgid "This category has not been migrated into the new shell yet; tabs, Tab switching, and the window shell are in place, and content will follow page by page."
+msgstr "这个大分类还没有迁进新壳；标签、Tab 切换和窗口外壳已经就位，内容会逐页补上。"
+
+msgctxt "ui_shell"
+msgid "You can still use the original keys to open the old screens (@ character, M missions, & craft...), or use the button below to leave the shell."
+msgstr "仍然可以用原来的键打开旧界面（@ 人物、M 任务、& 制作……），也可以用下面的按钮从壳里离开。"
+
+msgctxt "ui_shell"
+msgid "Open original screen"
+msgstr "打开原版界面"
+
+msgctxt "ui_shell"
+msgid "Quantity"
+msgstr "数量"
+
+msgctxt "ui_shell"
+msgid "Whole item"
+msgstr "整件"
+
+msgctxt "ui_shell"
+msgid "Contents"
+msgstr "内容"
+
+msgctxt "ui_shell"
+msgid "Owner"
+msgstr "归属"
+
+msgctxt "ui_shell"
+msgid "Light blue = wielded"
+msgstr "浅蓝 = 持握"
+
+msgctxt "ui_shell"
+msgid "Cyan = worn"
+msgstr "青 = 穿戴"
+
+msgctxt "ui_shell"
+msgid "Original item colors (favorite / damaged etc.)"
+msgstr "原版物品色（收藏 / 损坏等）"
+
+msgctxt "ui_shell"
+msgid "▣ container  ! overweight  ← target"
+msgstr "▣ 容器  ! 超重  ← 目标"
+
+msgctxt "ui_shell"
+msgid "Wear / take off"
+msgstr "穿戴 / 脱下"
+
+msgctxt "ui_shell"
+msgid "Drop"
+msgstr "丢弃"
+
+msgctxt "ui_shell"
+msgid "Pour out this container"
+msgstr "倾倒该容器"
+
+msgctxt "ui_shell"
+msgid "Switch sides"
+msgstr "换左右"
+
+msgctxt "ui_shell"
+msgid "Hide / show"
+msgstr "隐藏 / 显示"
+
+msgctxt "ui_shell"
+msgid "Restore layer order"
+msgstr "按层归位"
+
+msgctxt "ui_shell"
+msgid "Compare"
+msgstr "比较"
+
+msgctxt "ui_shell"
+msgid "Move: one"
+msgstr "搬运：单件"
+
+msgctxt "ui_shell"
+msgid "Move: all"
+msgstr "搬运：全部"
+
+msgctxt "ui_shell"
+msgid "Search items (/ or click here)"
+msgstr "搜索物品（/ 或点这里）"
+
+msgctxt "ui_shell"
+msgid "Pocket detail: off"
+msgstr "口袋层级：关"
+
+msgctxt "ui_shell"
+msgid "Pocket detail: on"
+msgstr "口袋层级：开"
+
+msgctxt "ui_shell"
+msgid "Quantity ×%d"
+msgstr "数量 ×%d"
+
+msgctxt "ui_shell"
+msgid "Carried weight"
+msgstr "负重"
+
+msgctxt "ui_shell"
+msgid "Equipment"
+msgstr "装备"
+
+msgctxt "ui_shell"
+msgid "Reorder mode  lifted  + to place under cursor"
+msgstr "顺序调整  已举起  + 放到光标下面"
+
+msgctxt "ui_shell"
+msgid "[Lifted]"
+msgstr "[举起]"
+
+msgctxt "ui_shell"
+msgid "Icon bar: text mode"
+msgstr "图标栏：文字模式"
+
+msgctxt "ui_shell"
+msgid "Icon bar: tile mode"
+msgstr "图标栏：贴图模式"
+
+msgctxt "ui_shell"
+msgid "Toggle icon bar text mode (also works without tiles)"
+msgstr "切换图标栏文字模式（无贴图时也可用）"
+
+msgctxt "ui_shell"
+msgid "Icon order locked"
+msgstr "图标顺序已锁定"
+
+msgctxt "ui_shell"
+msgid "Icon order unlocked"
+msgstr "图标顺序已解锁"
+
+msgctxt "ui_shell"
+msgid "Lock icon order (only affects reordering, not dropping)"
+msgstr "锁定图标顺序（仅影响重排，不影响投放）"
+
+msgctxt "ui_shell"
+msgid "Unlock icon order"
+msgstr "解锁图标顺序"
+
+msgctxt "ui_shell"
+msgid "Category view (root icon)"
+msgstr "分类视图（根图标）"
+
+msgctxt "ui_shell"
+msgid "Capacity"
+msgstr "容量"
+
+msgctxt "ui_shell"
+msgid "Click to view this container's contents"
+msgstr "点击查看该容器内容"
+
+msgctxt "ui_shell"
+msgid "Nearby  pinned (drop target)"
+msgstr "附近  吸顶（丢东西的投放目标）"
+
+msgctxt "ui_shell"
+msgid "Row"
+msgstr "行"
+
+msgctxt "ui_shell"
+msgid "Enter/double-click primary"
+msgstr "回车/双击 主操作"
+
+msgctxt "ui_shell"
+msgid "←/→ switch column"
+msgstr "←/→ 切栏"
+
+msgctxt "ui_shell"
+msgid "Tab switch category"
+msgstr "Tab 切大分类"
+
+msgctxt "ui_shell"
+msgid "+ lift/place"
+msgstr "+举起/放下"
+
+msgctxt "ui_shell"
+msgid "[ collapse equipment"
+msgstr "[收起装备"
+
+msgctxt "ui_shell"
+msgid "? help"
+msgstr "?帮助"
+
+msgctxt "ui_shell"
+msgid "Esc close"
+msgstr "Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Item no longer there"
+msgstr "物品已不在原处"
+
+msgctxt "ui_shell"
+msgid "Lifted %s: use ↑↓ to choose a target, then press + to place it under the target"
+msgstr "已举起 %s：↑↓ 选目标，再按 + 放到目标下面"
+
+msgctxt "ui_shell"
+msgid "Press + on an equipment row to lift an item"
+msgstr "先在装备行上按 + 举起一件"
+
+msgctxt "ui_shell"
+msgid "Move all: containers move whole, merged stacks move as one"
+msgstr "全部搬运：拖容器 = 搬整件，合并堆 = 整堆"
+
+msgctxt "ui_shell"
+msgid "Move one: containers pour out their contents, stacks move one item"
+msgstr "单件搬运：拖容器 = 倾倒内容，合并堆 = 单件"
+
+msgctxt "ui_shell"
+msgid "Pocket detail: on (both columns synced)"
+msgstr "口袋层级：开（两栏同步）"
+
+msgctxt "ui_shell"
+msgid "Search field focused: type directly; click the list to leave search"
+msgstr "搜索框已聚焦：直接输入；点一下列表退出搜索"
+
+msgctxt "ui_shell"
+msgid "Saved current layout as default"
+msgstr "已把当前布局存为默认"
+
+msgctxt "ui_shell"
+msgid "Restored default layout"
+msgstr "已恢复默认布局"
+
+msgctxt "ui_shell"
+msgid "Inventory"
+msgstr "背包"
+
+msgctxt "ui_shell"
+msgid "Character"
+msgstr "人物"
+
+msgctxt "ui_shell"
+msgid "Craft"
+msgstr "制作"
+
+msgctxt "ui_shell"
+msgid "Construct"
+msgstr "建造"
+
+msgctxt "ui_shell"
+msgid "Map"
+msgstr "地图"
+
+msgctxt "ui_shell"
+msgid "Missions"
+msgstr "任务"
+
+msgctxt "ui_shell"
+msgid "Factions"
+msgstr "派系"
+
+msgctxt "ui_shell"
+msgid "Help"
+msgstr "帮助"
+
+msgctxt "ui_shell"
+msgid "All nearby items"
+msgstr "附近全部物品"
+
+msgctxt "ui_shell"
+msgid "W"
+msgstr "手持"
+
+msgctxt "ui_shell"
+msgid "C"
+msgstr "装备"
+
+msgctxt "ui_shell"
+msgid "Ground tile"
+msgstr "地面格"
+
+msgctxt "ui_shell"
+msgid "Ground tile: under you"
+msgstr "地面格：你脚下"
+
+msgctxt "ui_shell"
+msgid "Nothing within reach"
+msgstr "附近没有物品"
+
+msgctxt "ui_shell"
+msgid "Nothing to pick up on this row"
+msgstr "这一行没有可举起的东西"
+
+msgctxt "ui_shell"
+msgid "Carrying %s: ←/→ choose a column, ↑↓ choose a target, then + to place"
+msgstr "已举起 %s：←/→ 选栏，↑↓ 选目标，再按 + 放置"
+
+msgctxt "ui_shell"
+msgid "That is not a valid target; still carrying, pick another spot and press +"
+msgstr "这个位置不是有效目标；仍举着，换个位置再按 +"
+
+msgctxt "ui_shell"
+msgid "Showing %s"
+msgstr "已切换到 %s"
+
+msgctxt "ui_shell"
+msgid "Dropped %d items (on the ground)"
+msgstr "已放下 %d 件物品（在地面）"
+
+msgctxt "ui_shell"
+msgid "That tile cannot hold items; nothing was put down"
+msgstr "这一格放不下东西，物品没放下"
+
+msgctxt "ui_shell"
+msgid "%s; still carrying, pick another spot and press +"
+msgstr "%s；仍举着，换个位置再按 +"
+
+msgctxt "ui_shell"
+msgid "items"
+msgstr "件"
+
+msgctxt "ui_shell"
+msgid "Also loose on this tile"
+msgstr "同格地面还有"
+
+msgctxt "ui_shell"
+msgid "Full"
+msgstr "满"
+
+msgctxt "ui_shell"
+msgid "Pocket detail: break containers down by pocket"
+msgstr "口袋层级：把容器按口袋拆开显示"
+
+msgctxt "ui_shell"
+msgid "Player image"
+msgstr "玩家图像"
+
+msgctxt "ui_shell"
+msgid "Activate"
+msgstr "激活"
+
+msgctxt "ui_shell"
+msgid "Read"
+msgstr "阅读"
+
+msgctxt "ui_shell"
+msgid "Eat / drink"
+msgstr "吃 / 喝"
+
+msgctxt "ui_shell"
+msgid "Eat / consume"
+msgstr "食用 / 使用"
+
+msgctxt "ui_shell"
+msgid "Throw"
+msgstr "投掷"
+
+msgctxt "ui_shell"
+msgid "Change side"
+msgstr "换边"
+
+msgctxt "ui_shell"
+msgid "Unload"
+msgstr "清空"
+
+msgctxt "ui_shell"
+msgid "Reload"
+msgstr "装填"
+
+msgctxt "ui_shell"
+msgid "Part reload"
+msgstr "部分装填"
+
+msgctxt "ui_shell"
+msgid "Mend"
+msgstr "修复"
+
+msgctxt "ui_shell"
+msgid "Disassemble"
+msgstr "拆解"
+
+msgctxt "ui_shell"
+msgid "Insert items"
+msgstr "放入物品"
+
+msgctxt "ui_shell"
+msgid "Open"
+msgstr "打开"
+
+msgctxt "ui_shell"
+msgid "Pocket settings"
+msgstr "口袋设置"
+
+
+msgctxt "ui_shell"
+msgid "Unfavorite"
+msgstr "取消收藏"
+
+msgctxt "ui_shell"
+msgid "View recipe"
+msgstr "查看配方"
+
+msgctxt "ui_shell"
+msgid "Hide contents"
+msgstr "收起内容"
+
+msgctxt "ui_shell"
+msgid "Show contents"
+msgstr "展开内容"
+
+msgctxt "ui_shell"
+msgid "Reassign letter"
+msgstr "重设字母"
+
+msgctxt "ui_shell"
+msgid "Add to auto pickup"
+msgstr "加入自动拾取"
+
+msgctxt "ui_shell"
+msgid "Remove from auto pickup"
+msgstr "移出自动拾取"
+
+msgctxt "ui_shell"
+msgid "Details…"
+msgstr "详情…"
+
+msgctxt "ui_shell"
+msgid "Pick up"
+msgstr "拾取"
+
+msgctxt "ui_shell"
+msgid "No available action; details are still available."
+msgstr "没有可用动作；仍可查看详情。"
+
+msgctxt "ui_shell"
+msgid "Hide / show (appearance)"
+msgstr "隐藏 / 显示（外观）"
+
+msgctxt "ui_shell"
+msgid "Total value"
+msgstr "总价值"
+
+msgctxt "ui_shell"
+msgid "Settings"
+msgstr "设置"
+
+msgctxt "ui_shell"
+msgid "General"
+msgstr "通用"
+
+msgctxt "ui_shell"
+msgid "Details"
+msgstr "细节"
+
+msgctxt "ui_shell"
+msgid "Melee"
+msgstr "近战"
+
+msgctxt "ui_shell"
+msgid "Ranged"
+msgstr "远程"
+
+msgctxt "ui_shell"
+msgid "Armor"
+msgstr "护甲"
+
+msgctxt "ui_shell"
+msgid "Armor values"
+msgstr "护甲数值"
+
+msgctxt "ui_shell"
+msgid "Food"
+msgstr "食物"
+
+msgctxt "ui_shell"
+msgid "Tool/Container"
+msgstr "工具/容器"
+
+msgctxt "ui_shell"
+msgid "Bash"
+msgstr "钝击"
+
+msgctxt "ui_shell"
+msgid "Cut"
+msgstr "斩击"
+
+msgctxt "ui_shell"
+msgid "Stab"
+msgstr "刺击"
+
+msgctxt "ui_shell"
+msgid "To-hit"
+msgstr "命中"
+
+msgctxt "ui_shell"
+msgid "Attack moves"
+msgstr "攻击耗时"
+
+msgctxt "ui_shell"
+msgid "Gun damage"
+msgstr "远程伤害"
+
+msgctxt "ui_shell"
+msgid "Range"
+msgstr "射程"
+
+msgctxt "ui_shell"
+msgid "Dispersion"
+msgstr "散布"
+
+msgctxt "ui_shell"
+msgid "Reload time"
+msgstr "装填时间"
+
+msgctxt "ui_shell"
+msgid "Magazine"
+msgstr "弹匣"
+
+msgctxt "ui_shell"
+msgid "Coverage"
+msgstr "覆盖"
+
+msgctxt "ui_shell"
+msgid "Warmth"
+msgstr "保暖"
+
+msgctxt "ui_shell"
+msgid "Encumbrance"
+msgstr "累赘"
+
+msgctxt "ui_shell"
+msgid "Coverage / warmth / encumbrance"
+msgstr "覆盖/保暖/累赘"
+
+msgctxt "ui_shell"
+msgid "Bash protection"
+msgstr "钝击防护"
+
+msgctxt "ui_shell"
+msgid "Cut protection"
+msgstr "斩击防护"
+
+msgctxt "ui_shell"
+msgid "Calories"
+msgstr "热量"
+
+msgctxt "ui_shell"
+msgid "Quench"
+msgstr "水分"
+
+msgctxt "ui_shell"
+msgid "Enjoyability"
+msgstr "心情"
+
+msgctxt "ui_shell"
+msgid "UI settings"
+msgstr "界面设置"
+
+msgctxt "ui_shell"
+msgid "Columns"
+msgstr "列"
+
+msgctxt "ui_shell"
+msgid "Contents column"
+msgstr "内容栏"
+
+msgctxt "ui_shell"
+msgid "Nearby column"
+msgstr "附近栏"
+
+msgctxt "ui_shell"
+msgid "Reset width"
+msgstr "恢复宽度"
+
+msgctxt "ui_shell"
+msgid "Reset columns"
+msgstr "恢复默认列"
+
+msgctxt "ui_shell"
+msgid "Interface"
+msgstr "界面"
+
+msgctxt "ui_shell"
+msgid "Layout"
+msgstr "布局"
+
+msgctxt "ui_shell"
+msgid "Content scale"
+msgstr "内容缩放"
+
+msgctxt "ui_shell"
+msgid "Show"
+msgstr "显示"
+
+msgctxt "ui_shell"
+msgid "Transparency"
+msgstr "透明度"
+
+msgctxt "ui_shell"
+msgid "Icon text mode"
+msgstr "图标文字模式"
+
+msgctxt "ui_shell"
+msgid "Pocket detail"
+msgstr "口袋层级"
+
+msgctxt "ui_shell"
+msgid "Default window width"
+msgstr "默认窗口宽度"
+
+msgctxt "ui_shell"
+msgid "Default window height"
+msgstr "默认窗口高度"
+
+msgctxt "ui_shell"
+msgid "Restore default layout"
+msgstr "恢复默认布局"
+
+msgctxt "ui_shell"
+msgid "Reset column widths"
+msgstr "重置列宽"
+
+msgctxt "ui_shell"
+msgid "Drag the separators on the character and crafting pages to change their column widths."
+msgstr "拖动人物页与制作页的分隔线可调整列宽。"
+
+msgctxt "ui_shell"
+msgid "Drag the separators in the column header to change widths."
+msgstr "拖动表头分隔线调整列宽。"
+
+msgctxt "ui_shell"
+msgid "%s: done"
+msgstr "%s：已完成"
+
+msgctxt "ui_shell"
+msgid "%s: unavailable"
+msgstr "%s：不可用"
+
+msgctxt "ui_shell"
+msgid "Pick up…"
+msgstr "拾取…个"
+
+msgctxt "ui_shell"
+msgid "Pick up all"
+msgstr "拾取全部"
+
+msgctxt "ui_shell"
+msgid "Drop…"
+msgstr "丢弃…个"
+
+msgctxt "ui_shell"
+msgid "Drop all"
+msgstr "丢弃全部"
+
+msgctxt "ui_shell"
+msgid "Enter a quantity to pick up; Esc cancels"
+msgstr "输入拾取数量后回车确认，Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Enter a quantity to drop; Esc cancels"
+msgstr "输入丢弃数量后回车确认，Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Picking up ×%d…"
+msgstr "正在拾取 ×%d…"
+
+msgctxt "ui_shell"
+msgid "Could not pick up the item"
+msgstr "无法拾取该物品"
+
+msgctxt "ui_shell"
+msgid "Pour out liquid?"
+msgstr "倒出液体？"
+
+msgctxt "ui_shell"
+msgid "Unfrozen liquid will leave its container and fall on the ground. It may not be possible to pick it back up."
+msgstr "未冻结的液体会离开容器并落到地面，之后可能无法重新拾取。"
+
+msgctxt "ui_shell"
+msgid "Target"
+msgstr "目标"
+
+msgctxt "ui_shell"
+msgid "Pour out"
+msgstr "倒出"
+
+msgctxt "ui_shell"
+msgid "Canceled"
+msgstr "已取消"
+
+msgctxt "ui_shell"
+msgid "Confirm pouring out unfrozen liquid"
+msgstr "确认倒出未冻结液体"
+
+msgctxt "ui_shell"
+msgid "at your feet"
+msgstr "脚下"
+
+msgctxt "ui_shell"
+msgid "nearby ground tile %d"
+msgstr "附近地面第 %d 格"
+
+msgctxt "ui_shell"
+msgid "Cargo space"
+msgstr "载具空间"
+
+msgctxt "ui_shell"
+msgid "Quantity ×%d for the next split action (Ctrl+D for an exact amount)"
+msgstr "数量 ×%d，用于下一次拆分操作（Ctrl+D 输入精确数量）"
+
+msgctxt "ui_shell"
+msgid "Carrying one %s: ←/→ choose a column, ↑↓ choose a target, then + to place"
+msgstr "正携带一件%s：←/→ 选择列，↑↓ 选择目标，然后按 + 放下"
+
+msgctxt "ui_shell"
+msgid "Showing all carried items"
+msgstr "显示全部携带物品"
+
+msgctxt "ui_shell"
+msgid "No item selected to pick up"
+msgstr "未选择要拾取的物品"
+
+msgctxt "ui_shell"
+msgid "Move a carried item, or use double-click on equipment"
+msgstr "请移动携带物品，或在装备上双击"
+
+msgctxt "ui_shell"
+msgid "No item selected to move"
+msgstr "未选择要移动的物品"
+
+msgctxt "ui_shell"
+msgid "No nearby target; move the cursor in the nearby column first"
+msgstr "附近栏没有目标；请先把光标移到附近栏"
+
+msgctxt "ui_shell"
+msgid "No nearby target under the cursor"
+msgstr "光标下没有附近目标"
+
+msgctxt "ui_shell"
+msgid "That nearby row is not a valid target"
+msgstr "该附近行不是有效目标"
+
+msgctxt "ui_shell"
+msgid "Item actions: Esc closes"
+msgstr "物品动作：Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Enter move  E use  double-click use"
+msgstr "回车移动  E 使用  双击使用"
+
+msgctxt "ui_shell"
+msgid "X actions  Q drop  U single/all"
+msgstr "X 动作  Q 丢弃  U 单个/全部"
+
+msgctxt "ui_shell"
+msgid "+ precision lift/place"
+msgstr "+ 精确举起/放下"
+
+msgctxt "ui_shell"
+msgid "Move all: rows and containers move whole"
+msgstr "全部移动：行与容器整体移动"
+
+msgctxt "ui_shell"
+msgid "Move one: stacks and containers move a single item"
+msgstr "单个移动：堆叠与容器只移动一件"
+
+msgctxt "ui_shell"
+msgid "modern UI settings"
+msgstr "现代 UI 设置"
+msgctxt "ui_shell"
+msgid "Too heavy to pick up"
+msgstr "太重，拿不起来"
+
+msgctxt "ui_shell"
+msgid "Too large to pick up"
+msgstr "体积太大，拿不起来"
+
+msgctxt "ui_shell"
+msgid "No free pocket can hold it"
+msgstr "没有空口袋能装下"
+
+msgctxt "ui_shell"
+msgid "Cannot pick it up"
+msgstr "无法拿起"
+
+msgctxt "ui_shell"
+msgid "Nothing could be picked up"
+msgstr "没有可拾取的物品"
+
+msgctxt "ui_shell"
+msgid "The target container did not accept the item"
+msgstr "目标容器没有接受该物品"
+
+msgctxt "ui_shell"
+msgid "Moved %d items; %d could not fit"
+msgstr "已移动 %d 件；%d 件装不下"
+
+msgctxt "ui_shell"
+msgid "Moved %d items"
+msgstr "已移动 %d 件"
+msgctxt "ui_shell"
+msgid "Picked up %d items; they remain in your inventory"
+msgstr "已拾取 %d 件；它们留在你的物品栏中"
+
+msgctxt "ui_shell"
+msgid "Moved %d items; %d remain in your inventory"
+msgstr "已移动 %d 件；%d 件留在你的物品栏中"
+
+msgctxt "ui_shell"
+msgid "Already wielding"
+msgstr "已经持握该物品"
+
+msgctxt "ui_shell"
+msgid "Layer"
+msgstr "层"
+
+msgctxt "ui_shell"
+msgid "Bullet"
+msgstr "射击"
+
+msgctxt "ui_shell"
+msgid "Acid"
+msgstr "酸"
+
+msgctxt "ui_shell"
+msgid "Fire"
+msgstr "火"
+
+msgctxt "ui_shell"
+msgid "Health"
+msgstr "健康"
+
+msgctxt "ui_shell"
+msgid "Comfort"
+msgstr "舒适"
+
+msgctxt "ui_shell"
+msgid "Comfortable"
+msgstr "舒适"
+
+msgctxt "ui_shell"
+msgid "Uncomfortable"
+msgstr "不舒适"
+
+msgctxt "ui_shell"
+msgid "Breathability"
+msgstr "透气"
+
+msgctxt "ui_shell"
+msgid "Protection"
+msgstr "防护"
+
+msgctxt "ui_shell"
+msgid "Hold Alt for details"
+msgstr "按住 Alt 查看详细信息"
+
+msgctxt "ui_shell"
+msgid "Opened %s"
+msgstr "已打开 %s"
+
+msgctxt "ui_shell"
+msgid "Could not open container"
+msgstr "无法定位该容器"
+
+msgctxt "ui_shell"
+msgid "Basics"
+msgstr "基础"
+
+msgctxt "ui_shell"
+msgid "Value / trade value"
+msgstr "价值/交换价值"
+
+msgctxt "ui_shell"
+msgid "Trade value"
+msgstr "交换价值"
+
+msgctxt "ui_shell"
+msgid "Materials"
+msgstr "材料"
+
+msgctxt "ui_shell"
+msgid "Length"
+msgstr "长度"
+
+msgctxt "ui_shell"
+msgid "Charged"
+msgstr "充能"
+
+msgctxt "ui_shell"
+msgid "Drug"
+msgstr "药物"
+
+msgctxt "ui_shell"
+msgid "Stimulant"
+msgstr "刺激"
+
+msgctxt "ui_shell"
+msgid "Addiction"
+msgstr "成瘾"
+
+msgctxt "ui_shell"
+msgid "Permanent"
+msgstr "永久"
+
+msgctxt "ui_shell"
+msgid "All mechanics"
+msgstr "全部机制"
+
+msgctxt "ui_shell"
+msgid "Tool"
+msgstr "工具"
+
+msgctxt "ui_shell"
+msgid "Gun"
+msgstr "枪械"
+
+msgctxt "ui_shell"
+msgid "Description"
+msgstr "描述"
+
+msgctxt "ui_shell"
+msgid "Book"
+msgstr "书籍"
+
+msgctxt "ui_shell"
+msgid "Skill"
+msgstr "技能"
+
+msgctxt "ui_shell"
+msgid "Level"
+msgstr "等级"
+
+msgctxt "ui_shell"
+msgid "Lowest part"
+msgstr "最低部位"
+
+msgctxt "ui_shell"
+msgid "Required"
+msgstr "需求"
+
+msgctxt "ui_shell"
+msgid "Medical"
+msgstr "医疗"
+
+msgctxt "ui_shell"
+msgid "Healing"
+msgstr "治疗"
+
+msgctxt "ui_shell"
+msgid "Limbs"
+msgstr "肢体"
+
+msgctxt "ui_shell"
+msgid "Bandage"
+msgstr "包扎"
+
+msgctxt "ui_shell"
+msgid "Disinfect"
+msgstr "消毒"
+
+msgctxt "ui_shell"
+msgid "Stop bleeding"
+msgstr "止血"
+
+msgctxt "ui_shell"
+msgid "Bite"
+msgstr "咬伤"
+
+msgctxt "ui_shell"
+msgid "Infection"
+msgstr "感染"
+
+msgctxt "ui_shell"
+msgid "Weight / volume"
+msgstr "重量/体积"
+
+msgctxt "ui_shell"
+msgid "Effects"
+msgstr "效果"
+
+msgctxt "ui_shell"
+msgid "Use time"
+msgstr "耗时"
+
+msgctxt "ui_shell"
+msgid "Medical effects"
+msgstr "医疗效果"
+
+msgctxt "ui_shell"
+msgid "Vitamins"
+msgstr "维生素"
+
+msgctxt "ui_shell"
+msgid "Other contents"
+msgstr "其他成分"
+
+msgctxt "ui_shell"
+msgid "Consume time"
+msgstr "食用耗时"
+
+msgctxt "ui_shell"
+msgid "Repair tools"
+msgstr "修理工具"
+
+msgctxt "ui_shell"
+msgid "Repair material"
+msgstr "修理消耗"
+
+msgctxt "ui_shell"
+msgid "Properties"
+msgstr "次要属性"
+
+
+msgctxt "ui_shell"
+msgid "Speed"
+msgstr "速度"
+
+msgctxt "ui_shell"
+msgid "Pain"
+msgstr "疼痛"
+
+msgctxt "ui_shell"
+msgid "Other parts"
+msgstr "其他部位"
+
+msgctxt "ui_shell"
+msgid "Stamina"
+msgstr "耐力"
+
+msgctxt "ui_shell"
+msgid "Hunger"
+msgstr "饥饿"
+
+msgctxt "ui_shell"
+msgid "Thirst"
+msgstr "口渴"
+
+msgctxt "ui_shell"
+msgid "Condition"
+msgstr "体况"
+
+msgctxt "ui_shell"
+msgid "Power"
+msgstr "电力"
+
+msgctxt "ui_shell"
+msgid "Pain reduces strength, dexterity, intelligence, perception and speed."
+msgstr "疼痛会降低力量、敏捷、智力、感知与速度。"
+
+msgctxt "ui_shell"
+msgid "No active effects"
+msgstr "无生效状态"
+
+msgctxt "ui_shell"
+msgid "No traits"
+msgstr "无特性"
+
+msgctxt "ui_shell"
+msgid "No bionics installed"
+msgstr "未安装生化"
+
+msgctxt "ui_shell"
+msgid "Mastered"
+msgstr "已掌握"
+
+msgctxt "ui_shell"
+msgid "No proficiencies yet"
+msgstr "尚未习得专长"
+
+msgctxt "ui_shell"
+msgid "Morale"
+msgstr "士气"
+
+msgctxt "ui_shell"
+msgid "Most encumbered"
+msgstr "累赘最重部位"
+
+msgctxt "ui_shell"
+msgid "Body part"
+msgstr "部位"
+
+msgctxt "ui_shell"
+msgid "Layers"
+msgstr "层叠"
+
+msgctxt "ui_shell"
+msgid "Select a body part"
+msgstr "选择部位"
+
+msgctxt "ui_shell"
+msgid "Select an item to view details"
+msgstr "选择一项查看详情"
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   Enter activate   Esc close"
+msgstr "↑↓ 移动　←→ 换栏　Enter 激活　Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Body"
+msgstr "身体"
+
+msgctxt "ui_shell"
+msgid "Status"
+msgstr "状态"
+
+msgctxt "ui_shell"
+msgid "Skills"
+msgstr "技能"
+
+msgctxt "ui_shell"
+msgid "Traits"
+msgstr "特性"
+
+msgctxt "ui_shell"
+msgid "Bionics"
+msgstr "生化插件"
+
+msgctxt "ui_shell"
+msgid "Proficiencies"
+msgstr "专长"
+
+msgctxt "ui_shell"
+msgid "Profile"
+msgstr "档案"
+
+msgctxt "ui_shell"
+msgid "Vitality"
+msgstr "生命"
+
+msgctxt "ui_shell"
+msgid "Items"
+msgstr "物品"
+
+msgctxt "ui_shell"
+msgid "Layer penalty"
+msgstr "层惩罚"
+
+msgctxt "ui_shell"
+msgid "Practice"
+msgstr "练习"
+
+msgctxt "ui_shell"
+msgid "Height"
+msgstr "身高"
+
+msgctxt "ui_shell"
+msgid "Age"
+msgstr "年龄"
+
+msgctxt "ui_shell"
+msgid "Blood type"
+msgstr "血型"
+
+msgctxt "ui_shell"
+msgid "Focus"
+msgstr "专注"
+
+msgctxt "ui_shell"
+msgid "Lifestyle"
+msgstr "健康"
+
+msgctxt "ui_shell"
+msgid "Polarity"
+msgstr "极性"
+
+msgctxt "ui_shell"
+msgid "Positive"
+msgstr "正面"
+
+msgctxt "ui_shell"
+msgid "Negative"
+msgstr "负面"
+
+msgctxt "ui_shell"
+msgid "Neutral"
+msgstr "中性"
+
+msgctxt "ui_shell"
+msgid "Purification"
+msgstr "净化"
+
+msgctxt "ui_shell"
+msgid "Purifiable"
+msgstr "可净化"
+
+msgctxt "ui_shell"
+msgid "Not purifiable"
+msgstr "不可净化"
+
+msgctxt "ui_shell"
+msgid "Progress"
+msgstr "进度"
+
+msgctxt "ui_shell"
+msgid "Time spent"
+msgstr "已投入"
+
+msgctxt "ui_shell"
+msgid "STR"
+msgstr "力"
+
+msgctxt "ui_shell"
+msgid "DEX"
+msgstr "敏"
+
+msgctxt "ui_shell"
+msgid "INT"
+msgstr "智"
+
+msgctxt "ui_shell"
+msgid "PER"
+msgstr "觉"
+
+msgctxt "ui_shell"
+msgid "SPD"
+msgstr "速"
+
+msgctxt "ui_shell"
+msgid "PAIN"
+msgstr "痛"
+
+msgctxt "ui_shell"
+msgid "HP"
+msgstr "生"
+
+msgctxt "ui_shell"
+msgid "ENC"
+msgstr "赘"
+
+msgctxt "ui_shell"
+msgid "STA"
+msgstr "耐"
+
+msgctxt "ui_shell"
+msgid "FOOD"
+msgstr "饿"
+
+msgctxt "ui_shell"
+msgid "WATER"
+msgstr "渴"
+
+msgctxt "ui_shell"
+msgid "COND"
+msgstr "况"
+
+msgctxt "ui_shell"
+msgid "PWR"
+msgstr "电"
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   1-6 categories   PgUp/PgDn page   Esc close"
+msgstr "↑↓ 移动　←→ 换栏　1-6 切分类　PgUp/PgDn 翻页　Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Severity"
+msgstr "严重度"
+
+msgctxt "ui_shell"
+msgid "Attention"
+msgstr "注意"
+
+msgctxt "ui_shell"
+msgid "Status effects"
+msgstr "状态效果"
+
+msgctxt "ui_shell"
+msgid "Expiring"
+msgstr "即将结束"
+
+msgctxt "ui_shell"
+msgid "Remaining"
+msgstr "剩余"
+
+msgctxt "ui_shell"
+msgid "Intensity"
+msgstr "强度"
+
+msgctxt "ui_shell"
+msgid "Malnutrition"
+msgstr "营养不良"
+
+msgctxt "ui_shell"
+msgid "Malnourished"
+msgstr "营养不良"
+
+msgctxt "ui_shell"
+msgid "Severely Malnourished"
+msgstr "重度营养不良"
+
+msgctxt "ui_shell"
+msgid "Body fat"
+msgstr "体脂率"
+
+msgctxt "ui_shell"
+msgid "Stage"
+msgstr "阶段"
+
+msgctxt "ui_shell"
+msgid "Severe"
+msgstr "重度"
+
+msgctxt "ui_shell"
+msgid "Moderate"
+msgstr "中度"
+
+msgctxt "ui_shell"
+msgid "Addictions"
+msgstr "上瘾"
+
+msgctxt "ui_shell"
+msgid "Sated"
+msgstr "满足"
+
+msgctxt "ui_shell"
+msgid "Your body is severely weakened by starvation. You might die if you don't start eating regular meals!"
+msgstr "重度饥饿正在严重削弱你的身体。若不恢复规律进食，你可能会死。"
+
+msgctxt "ui_shell"
+msgid "Your body is weakened by starvation. Only time and regular meals will help you recover."
+msgstr "饥饿正在削弱你的身体。只有时间和规律进食能帮你恢复。"
+
+msgctxt "ui_shell"
+msgid "Strength"
+msgstr "力量"
+
+msgctxt "ui_shell"
+msgid "Dexterity"
+msgstr "敏捷"
+
+msgctxt "ui_shell"
+msgid "Intelligence"
+msgstr "智力"
+
+msgctxt "ui_shell"
+msgid "Perception"
+msgstr "感知"
+
+msgctxt "ui_shell"
+msgid "Moves"
+msgstr "移动力"
+
+msgctxt "ui_shell"
+msgid "MOV"
+msgstr "移"
+
+msgctxt "ui_shell"
+msgid "%d d"
+msgstr "%d 天"
+
+msgctxt "ui_shell"
+msgid "%d h"
+msgstr "%d 小时"
+
+msgctxt "ui_shell"
+msgid "%d m"
+msgstr "%d 分钟"
+
+msgctxt "ui_shell"
+msgid "Less than a minute"
+msgstr "不足 1 分钟"
+
+msgctxt "ui_shell"
+msgid "Aiming penalty"
+msgstr "瞄准惩罚"
+
+msgctxt "ui_shell"
+msgid "Base"
+msgstr "基础"
+
+msgctxt "ui_shell"
+msgid "Base HP"
+msgstr "基础生命"
+
+msgctxt "ui_shell"
+msgid "Base move cost"
+msgstr "基础移动耗时"
+
+msgctxt "ui_shell"
+msgid "Bash damage"
+msgstr "钝击伤害"
+
+msgctxt "ui_shell"
+msgid "Best"
+msgstr "最好"
+
+msgctxt "ui_shell"
+msgid "Bio/Mut/Effects"
+msgstr "生化/突变/效果"
+
+msgctxt "ui_shell"
+msgid "Body parts"
+msgstr "身体部位"
+
+msgctxt "ui_shell"
+msgid "Body temp"
+msgstr "体温"
+
+msgctxt "ui_shell"
+msgid "Carry weight"
+msgstr "负重上限"
+
+msgctxt "ui_shell"
+msgid "Crafting bonus"
+msgstr "制造加成"
+
+msgctxt "ui_shell"
+msgid "Current"
+msgstr "当前"
+
+msgctxt "ui_shell"
+msgid "Current speed"
+msgstr "当前速度"
+
+msgctxt "ui_shell"
+msgid "Derived"
+msgstr "派生值"
+
+msgctxt "ui_shell"
+msgid "Hover for details   Enter pin   Up/Down move   Left/Right switch column   Esc close"
+msgstr "悬停看明细   回车钉住   上下移动   左右切换栏   Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "LOAD"
+msgstr "负重"
+
+msgctxt "ui_shell"
+msgid "Limb scores"
+msgstr "肢体评分"
+
+msgctxt "ui_shell"
+msgid "Load"
+msgstr "负重"
+
+msgctxt "ui_shell"
+msgid "Maximum"
+msgstr "上限"
+
+msgctxt "ui_shell"
+msgid "Median"
+msgstr "中位"
+
+msgctxt "ui_shell"
+msgid "Melee to-hit bonus"
+msgstr "近战命中加成"
+
+msgctxt "ui_shell"
+msgid "Modifiers"
+msgstr "修正"
+
+msgctxt "ui_shell"
+msgid "No penalty yet"
+msgstr "暂无惩罚"
+
+msgctxt "ui_shell"
+msgid "Out of sunlight"
+msgstr "缺乏日照"
+
+msgctxt "ui_shell"
+msgid "Over capacity: speed is reduced until the load drops."
+msgstr "超过负重上限：在减重之前速度会下降。"
+
+msgctxt "ui_shell"
+msgid "Overburdened"
+msgstr "超重"
+
+msgctxt "ui_shell"
+msgid "Penalties"
+msgstr "惩罚"
+
+msgctxt "ui_shell"
+msgid "Perceived pain"
+msgstr "感知疼痛"
+
+msgctxt "ui_shell"
+msgid "Perception is the most important stat for ranged combat. It's also used for detecting traps and other things of interest."
+msgstr "感知是远程战斗最重要的属性，也用于发现陷阱和其他值得注意的东西。"
+
+msgctxt "ui_shell"
+msgid "Ranged penalty"
+msgstr "远程惩罚"
+
+msgctxt "ui_shell"
+msgid "Read times"
+msgstr "阅读速度"
+
+msgctxt "ui_shell"
+msgid "Starving"
+msgstr "饥饿"
+
+msgctxt "ui_shell"
+msgid "Stored"
+msgstr "已储存"
+
+msgctxt "ui_shell"
+msgid "Sub parts"
+msgstr "子部位"
+
+msgctxt "ui_shell"
+msgid "Throwing penalty per dodge"
+msgstr "每点闪避的投掷惩罚"
+
+msgctxt "ui_shell"
+msgid "Total"
+msgstr "合计"
+
+msgctxt "ui_shell"
+msgid "Trap detection level"
+msgstr "陷阱侦测等级"
+
+msgctxt "ui_shell"
+msgid "Type"
+msgstr "类型"
+
+msgctxt "ui_shell"
+msgid "Underfed"
+msgstr "营养不良"
+
+msgctxt "ui_shell"
+msgid "Wetness"
+msgstr "潮湿"
+
+msgctxt "ui_shell"
+msgid "Worst"
+msgstr "最差"
+
+msgctxt "ui_shell"
+msgid "Enter use   Esc back"
+msgstr "回车使用   Esc 返回"
+
+msgctxt "ui_shell"
+msgid "Hover for details   Enter pin   U use item   Up/Down move   Esc close"
+msgstr "悬停看明细   回车钉住   U 使用物品   上下移动   Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Nothing to use"
+msgstr "没有可用的物品"
+
+msgctxt "ui_shell"
+msgid "Use item"
+msgstr "使用物品"
+
+msgctxt "ui_shell"
+msgid "ACTION"
+msgstr "操作"
+
+msgctxt "ui_shell"
+msgid "Search name / ID / pinyin"
+msgstr "搜索名称 / ID / 拼音"
+
+msgctxt "ui_shell"
+msgid "No matches"
+msgstr "无匹配结果"
+
+msgctxt "ui_shell"
+msgid "Strength affects your melee damage, the amount of weight you can carry, your total HP, your resistance to many diseases, and the effectiveness of actions which require brute force."
+msgstr "力量影响你的近战伤害、负重上限、总生命值、对多种疾病的抵抗力，以及所有需要蛮力的动作效率。"
+
+msgctxt "ui_shell"
+msgid "Dexterity affects your chance to hit in melee combat, helps you steady your gun for ranged combat, and enhances many actions that require finesse."
+msgstr "敏捷影响你的近战命中率，帮助你稳定远程武器，并提升许多需要精细操作的动作。"
+
+msgctxt "ui_shell"
+msgid "Intelligence is less important in most situations, but it is vital for more complex tasks like electronics crafting. It also affects how much skill you can pick up from reading a book."
+msgstr "智力在多数场合不太重要，但对电子学制造之类的复杂工作至关重要；它还影响你从书本中学到多少技能。"
+
+msgctxt "ui_shell"
+msgid "Speed sources"
+msgstr "速度来源"
+
+msgctxt "ui_shell"
+msgid "Move cost sources"
+msgstr "移动耗时来源"
+
+msgctxt "ui_shell"
+msgid "No modifier"
+msgstr "没有修正"
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   Right opens sub-parts   U use item   PgUp/PgDn scroll   Esc close"
+msgstr "上下移动   左右切换栏   → 进入子部位   U 使用物品   PgUp/PgDn 滚动   Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Sub part %d/%d"
+msgstr "子部位 %d/%d"
+
+msgctxt "ui_shell"
+msgid "Left returns to the body part"
+msgstr "← 返回部位"
+
+
+msgctxt "ui_shell"
+msgid "Practical level: %d (%d%%)"
+msgstr "实际等级：%d（%d%%）"
+
+msgctxt "ui_shell"
+msgid "Learning bonus: %.0f%%"
+msgstr "学习加成：%.0f%%"
+
+
+
+msgctxt "ui_shell"
+msgid "Profession"
+msgstr "职业"
+
+msgctxt "ui_shell"
+msgid "Sex"
+msgstr "性别"
+
+msgctxt "ui_shell"
+msgid "Male"
+msgstr "男"
+
+msgctxt "ui_shell"
+msgid "Female"
+msgstr "女"
+
+msgctxt "ui_shell"
+msgid "Encumbrance effects: %s"
+msgstr "累赘效果：%s"
+
+msgctxt "ui_shell"
+msgid "State"
+msgstr "状态"
+
+msgctxt "ui_shell"
+msgid "Activated"
+msgstr "已激活"
+
+msgctxt "ui_shell"
+msgid "Inactive"
+msgstr "未激活"
+
+msgctxt "ui_shell"
+msgid "Power to activate"
+msgstr "激活耗电"
+
+msgctxt "ui_shell"
+msgid "Power to deactivate"
+msgstr "关闭耗电"
+
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   Right opens sub-parts   U use item   G body status   V variant   Y customize   A armor   P upgrade   PgUp/PgDn scroll   Esc close"
+msgstr "上下移动  左右切换栏  进入子部位  U 使用物品  G 外观  V 变体  Y 自定义  A 护甲外观  P 属性加点  PgUp/PgDn 滚动  Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Variants"
+msgstr "变体"
+
+msgctxt "ui_shell"
+msgid "%d (V)"
+msgstr "%d 个（V）"
+
+msgctxt "ui_shell"
+msgid "Upgrade a stat"
+msgstr "属性加点"
+
+msgctxt "ui_shell"
+msgid "%d points available"
+msgstr "可用点数：%d"
+
+msgctxt "ui_shell"
+msgid "Enter upgrade   Esc cancel"
+msgstr "回车加点  Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Up/Down select   Enter/Right open   Esc/Left back   G close   Wheel scroll"
+msgstr "上下选择  Enter/右 进入  Esc/左 返回  G 关闭  滚轮滚动"
+
+
+msgctxt "ui_shell"
+msgid "Keys"
+msgstr "按键"
+
+msgctxt "ui_shell"
+msgid "Shared"
+msgstr "通用"
+
+msgctxt "ui_shell"
+msgid "Character page"
+msgstr "人物页"
+
+msgctxt "ui_shell"
+msgid "Inventory page"
+msgstr "背包页"
+
+msgctxt "ui_shell"
+msgid "Map view"
+msgstr "地图"
+
+msgctxt "ui_shell"
+msgid "Rebind"
+msgstr "改键"
+
+msgctxt "ui_shell"
+msgid "Press a key"
+msgstr "请按键"
+
+msgctxt "ui_shell"
+msgid "unbound"
+msgstr "未绑定"
+
+msgctxt "ui_shell"
+msgid "Only the modern UI's own actions are listed; the vanilla keymap is left alone."
+msgstr "只列出新版界面自己的动作；原版键位保持不变。"
+
+msgctxt "ui_shell"
+msgid "Rebinding a key another action on the same page uses takes it from that action."
+msgstr "若这个键已被同页面的其它动作使用，会转给当前动作。"
+
+msgctxt "ui_shell"
+msgid "Race"
+msgstr "种族"
+
+msgctxt "ui_shell"
+msgid "Broken"
+msgstr "断"
+
+msgctxt "ui_shell"
+msgid "Splinted"
+msgstr "夹"
+
+msgctxt "ui_shell"
+msgid "Bleeding"
+msgstr "血"
+
+msgctxt "ui_shell"
+msgid "Bitten"
+msgstr "咬"
+
+msgctxt "ui_shell"
+msgid "Septic"
+msgstr "感"
+
+msgctxt "ui_shell"
+msgid "Sunlight"
+msgstr "阳光"
+
+msgctxt "ui_shell"
+msgid "In Sunlight"
+msgstr "阳光下"
+
+msgctxt "ui_shell"
+msgid "The sunlight irritates you terribly."
+msgstr "阳光令你极度不适。"
+
+msgctxt "ui_shell"
+msgid "The sunlight irritates you badly."
+msgstr "阳光令你很难受。"
+
+msgctxt "ui_shell"
+msgid "The sunlight irritates you."
+msgstr "阳光令你不适。"
+
+msgctxt "ui_shell"
+msgid "Enchantments"
+msgstr "附魔"
+
+msgctxt "ui_shell"
+msgid "Total positive morale"
+msgstr "正面士气合计"
+
+msgctxt "ui_shell"
+msgid "Total negative morale"
+msgstr "负面士气合计"
+
+msgctxt "ui_shell"
+msgid "Pain level"
+msgstr "疼痛影响"
+
+msgctxt "ui_shell"
+msgid "Sleepiness level"
+msgstr "困倦影响"
+
+msgctxt "ui_shell"
+msgid "Focus trends towards"
+msgstr "专注趋向"
+
+msgctxt "ui_shell"
+msgid "Pick variant for: %s"
+msgstr "为 %s 选择变体"
+
+msgctxt "ui_shell"
+msgid "Enter select   Esc cancel"
+msgstr "回车选择   Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Customize Character"
+msgstr "自定义角色"
+
+msgctxt "ui_shell"
+msgid "Change gender"
+msgstr "改变性别"
+
+msgctxt "ui_shell"
+msgid "Change name"
+msgstr "改变名字"
+
+msgctxt "ui_shell"
+msgid "Change profession name"
+msgstr "改变职业名"
+
+msgctxt "ui_shell"
+msgid "New name ( leave empty to reset ):"
+msgstr "新名字（留空则重置）："
+
+msgctxt "ui_shell"
+msgid "Profession Name: "
+msgstr "职业名："
+
+msgctxt "ui_shell"
+msgid "Enter confirm   Esc cancel"
+msgstr "回车确认   Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Rh factor"
+msgstr "Rh 因子"
+
+msgctxt "ui_shell"
+msgid "positive (+)"
+msgstr "阳性（+）"
+
+msgctxt "ui_shell"
+msgid "negative (-)"
+msgstr "阴性（-）"
+
+msgctxt "ui_shell"
+msgid "Your weight is a general indicator of how much fat your body has stored up, which in turn shows how prepared you are to survive for a time without food. Having too much, or too little, can be unhealthy."
+msgstr "体重粗略反映身体储存的脂肪，也代表你能在不进食的情况下撑多久。过胖或过瘦都不健康。"
+
+msgctxt "ui_shell"
+msgid "How healthy you feel. Exercise, vitamins, sleep and not ingesting poison will increase this over time."
+msgstr "你感觉的健康程度。锻炼、维生素、睡眠以及避免摄入毒物会让它逐渐提高。"
+
+msgctxt "ui_shell"
+msgid "Your height. Simply how tall you are."
+msgstr "你的身高，就是你有多高。"
+
+msgctxt "ui_shell"
+msgid "This is how old you are."
+msgstr "这是你的年龄。"
+
+msgctxt "ui_shell"
+msgid "This is your blood type and Rh factor."
+msgstr "这是你的血型与 Rh 因子。"
+
+
+msgctxt "ui_shell"
+msgid "Good"
+msgstr "良好"
+
+msgctxt "ui_shell"
+msgid "Okay"
+msgstr "尚可"
+
+msgctxt "ui_shell"
+msgid "So-so"
+msgstr "一般"
+
+msgctxt "ui_shell"
+msgid "Bad"
+msgstr "糟糕"
+
+msgctxt "ui_shell"
+msgid "Very Bad"
+msgstr "极差"
+
+msgctxt "ui_shell"
+msgid "Favorites"
+msgstr "收藏"
+
+msgctxt "ui_shell"
+msgid "Recent"
+msgstr "最近使用"
+
+msgctxt "ui_shell"
+msgid "Hidden"
+msgstr "隐藏"
+
+msgctxt "ui_shell"
+msgid "Categories"
+msgstr "分类"
+
+msgctxt "ui_shell"
+msgid "Recipes"
+msgstr "配方"
+
+msgctxt "ui_shell"
+msgid "Crafting"
+msgstr "制作详情"
+
+msgctxt "ui_shell"
+msgid "Result item"
+msgstr "产物"
+
+msgctxt "ui_shell"
+msgid "Batch"
+msgstr "批量"
+
+msgctxt "ui_shell"
+msgid "Max"
+msgstr "最大"
+
+msgctxt "ui_shell"
+msgid "CRAFT"
+msgstr "制作"
+
+msgctxt "ui_shell"
+msgid "NEW"
+msgstr "新"
+
+
+msgctxt "ui_shell"
+msgid "Hide"
+msgstr "隐藏"
+
+msgctxt "ui_shell"
+msgid "Recipe chain"
+msgstr "配方链"
+
+msgctxt "ui_shell"
+msgid "Used in %d recipes"
+msgstr "用于 %d 个配方"
+
+msgctxt "ui_shell"
+msgid "How to make: %s"
+msgstr "如何制作：%s"
+
+msgctxt "ui_shell"
+msgid "… and %d more"
+msgstr "另 %d 种"
+
+msgctxt "ui_shell"
+msgid "no matching tool in range"
+msgstr "范围内没有可用工具"
+
+msgctxt "ui_shell"
+msgid "▾ collapse"
+msgstr "▾ 收起"
+
+msgctxt "ui_shell"
+msgid "missing"
+msgstr "缺少"
+
+msgctxt "ui_shell"
+msgid "No recipe selected."
+msgstr "未选择配方。"
+
+msgctxt "ui_shell"
+msgid "No result item."
+msgstr "无产物。"
+
+msgctxt "ui_shell"
+msgid "Nested recipes; expand the row in the list to pick one."
+msgstr "嵌套配方；在列表中展开该行后选择配方。"
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   Enter craft / expand   / search   C crafter   V read all   Right-click favorite or hide   Esc back / close"
+msgstr "上下选择　左右切换栏　回车 制作/展开　/ 搜索　C 制作者　V 全部已读　右键 收藏或隐藏　Esc 返回/关闭"
+
+
+msgctxt "ui_shell"
+msgid "Back to previous view"
+msgstr "返回上一页"
+
+msgctxt "ui_shell"
+msgid "Favorite"
+msgstr "收藏"
+
+msgctxt "ui_shell"
+msgid "Practice recipe - trains %s"
+msgstr "练习配方 - 训练 %s"
+
+msgctxt "ui_shell"
+msgid "Practice recipe: no item is produced."
+msgstr "练习配方：不产出物品。"
+
+msgctxt "ui_shell"
+msgid "Nested recipe: no item is produced directly."
+msgstr "嵌套配方：不直接产出物品。"
+
+
+msgctxt "ui_shell"
+msgid "Sort"
+msgstr "排序"
+
+msgctxt "ui_shell"
+msgid "Only missing"
+msgstr "仅显示缺料"
+
+msgctxt "ui_shell"
+msgid "Default (unread, craftable, difficulty, name, time)"
+msgstr "默认（未读→可做→难度→名称→耗时）"
+
+msgctxt "ui_shell"
+msgid "Difficulty"
+msgstr "难度"
+
+msgctxt "ui_shell"
+msgid "Time"
+msgstr "耗时"
+
+msgctxt "ui_shell"
+msgid "Craftable first"
+msgstr "可做优先"
+
+msgctxt "ui_shell"
+msgid "Recently used"
+msgstr "最近使用"
+
+msgctxt "ui_shell"
+msgid "Clear hidden (%d)"
+msgstr "清空隐藏（%d）"
+
+msgctxt "ui_shell"
+msgid "Clear all hidden recipes?"
+msgstr "清空所有隐藏配方？"
+
+msgctxt "ui_shell"
+msgid "Confirm"
+msgstr "确认"
+
+msgctxt "ui_shell"
+msgid "Collapse"
+msgstr "收起"
+
+msgctxt "ui_shell"
+msgid "More information (%d lines)"
+msgstr "更多信息（%d 行）"
+
+msgctxt "ui_shell"
+msgid "c: component   t: tool   s: any skill   p: primary skill"
+msgstr "c:材料　t:工具　s:任意技能　p:主技能"
+
+msgctxt "ui_shell"
+msgid "q: produced quality   Q: required quality   l: difficulty"
+msgstr "q:产物品质　Q:所需品质　l:难度"
+
+msgctxt "ui_shell"
+msgid "m: memorized yes/no   r: product / byproduct   L: length"
+msgstr "m:已记忆 yes/no　r:产物/副产物　L:长度"
+
+msgctxt "ui_shell"
+msgid "P: proficiency   V: volume   M: mass   v: covers   e: layer   a: activity"
+msgstr "P:专长　V:体积　M:质量　v:覆盖部位　e:层　a:活动强度"
+
+msgctxt "ui_shell"
+msgid "Base time (no proficiencies): %s"
+msgstr "基础耗时（不计专长）：%s"
+
+msgctxt "ui_shell"
+msgid "Proficiency time multiplier: %.2f (best %.2f)"
+msgstr "专长时间倍率：%.2f（最佳 %.2f）"
+
+msgctxt "ui_shell"
+msgid "Crafting speed multiplier: %.2f"
+msgstr "制作速度倍率：%.2f"
+
+msgctxt "ui_shell"
+msgid "Assistants: %d"
+msgstr "助手：%d"
+
+msgctxt "ui_shell"
+msgid "Batch size: %d"
+msgstr "批量：%d"
+
+msgctxt "ui_shell"
+msgid "Success chance: %.2f%%"
+msgstr "成功率：%.2f%%"
+
+msgctxt "ui_shell"
+msgid "Primary skill: %s %d / difficulty %d"
+msgstr "主技能：%s %d / 难度 %d"
+
+msgctxt "ui_shell"
+msgid "Item destruction chance: %.2f%%"
+msgstr "物品损毁率：%.2f%%"
+
+msgctxt "ui_shell"
+msgid "Rolled when a craft attempt fails; some recipes never destroy components."
+msgstr "制作失败时判定；部分配方不会损毁材料。"
+
+msgctxt "ui_shell"
+msgid "Time multiplier with proficiencies: %.2f (best %.2f)"
+msgstr "专长后的时间倍率：%.2f（最佳 %.2f）"
+
+msgctxt "ui_shell"
+msgid "No proficiency affects the crafting time for this recipe."
+msgstr "该配方没有影响耗时的专长。"
+
+msgctxt "ui_shell"
+msgid "Effective skill bonus from proficiencies: +%.2f (max +%.2f)"
+msgstr "专长提供的有效技能加成：+%.2f（最多 +%.2f）"
+
+
+msgctxt "ui_shell"
+msgid "Only craftable"
+msgstr "仅显示可用"
+
+msgctxt "ui_shell"
+msgid "Crafter"
+msgstr "制作者"
+
+msgctxt "ui_shell"
+msgid "Up/Down select   Enter choose   Esc cancel"
+msgstr "上下选择　回车确定　Esc 取消"
+
+msgctxt "ui_shell"
+msgid "furniture"
+msgstr "家具"
+
+msgctxt "ui_shell"
+msgid "terrain"
+msgstr "地形"
+
+msgctxt "ui_shell"
+msgid "vehicle part"
+msgstr "载具部件"
+
+msgctxt "ui_shell"
+msgid "appliance"
+msgstr "家电"
+
+msgctxt "ui_shell"
+msgid "decided when finished"
+msgstr "由完工效果决定"
+
+msgctxt "ui_shell"
+msgid "any ground"
+msgstr "任意地面"
+
+msgctxt "ui_shell"
+msgid " or "
+msgstr " 或 "
+
+msgctxt "ui_shell"
+msgid ", "
+msgstr "，"
+
+msgctxt "ui_shell"
+msgid "Byproducts: "
+msgstr "副产物："
+
+msgctxt "ui_shell"
+msgid "Note: "
+msgstr "说明："
+
+msgctxt "ui_shell"
+msgid "Too dark to build here."
+msgstr "这里太暗，无法建造。"
+
+msgctxt "ui_shell"
+msgid "Variant:"
+msgstr "变体："
+
+msgctxt "ui_shell"
+msgid "start:"
+msgstr "起始："
+
+msgctxt "ui_shell"
+msgid "Search name / ID"
+msgstr "搜索名称 / ID"
+
+msgctxt "ui_shell"
+msgid "Only buildable here"
+msgstr "仅显示此处可建"
+
+msgctxt "ui_shell"
+msgid "Buildable first"
+msgstr "可建优先"
+
+msgctxt "ui_shell"
+msgid "Nothing to build here."
+msgstr "这里没有可建造的东西。"
+
+msgctxt "ui_shell"
+msgid "Skills: none"
+msgstr "技能：无"
+
+msgctxt "ui_shell"
+msgid "Skills: "
+msgstr "技能："
+
+msgctxt "ui_shell"
+msgid "Time: "
+msgstr "耗时："
+
+msgctxt "ui_shell"
+msgid "Stages: "
+msgstr "阶段："
+
+msgctxt "ui_shell"
+msgid "Result: "
+msgstr "结果："
+
+msgctxt "ui_shell"
+msgid "Start: "
+msgstr "起始地形："
+
+msgctxt "ui_shell"
+msgid " (matched)"
+msgstr "（匹配）"
+
+msgctxt "ui_shell"
+msgid " (not matched)"
+msgstr "（不匹配）"
+
+msgctxt "ui_shell"
+msgid "Other stages / variants"
+msgstr "其他阶段 / 变体"
+
+msgctxt "ui_shell"
+msgid "No buildable position here."
+msgstr "此处没有可建的位置。"
+
+msgctxt "ui_shell"
+msgid "Selected: "
+msgstr "选中："
+
+msgctxt "ui_shell"
+msgid "Selected: no buildable cell"
+msgstr "选中：没有可建的位置"
+
+msgctxt "ui_shell"
+msgid "left/right column  up/down select  enter build  esc back"
+msgstr "←/→ 切栏   ↑↓ 选择   Enter 建造   Esc 返回"
+
+msgctxt "ui_shell"
+msgid "Start building"
+msgstr "开始建造"
+
+msgctxt "ui_shell"
+msgid "north"
+msgstr "北"
+
+msgctxt "ui_shell"
+msgid "northeast"
+msgstr "东北"
+
+msgctxt "ui_shell"
+msgid "east"
+msgstr "东"
+
+msgctxt "ui_shell"
+msgid "southeast"
+msgstr "东南"
+
+msgctxt "ui_shell"
+msgid "south"
+msgstr "南"
+
+msgctxt "ui_shell"
+msgid "southwest"
+msgstr "西南"
+
+msgctxt "ui_shell"
+msgid "west"
+msgstr "西"
+
+msgctxt "ui_shell"
+msgid "northwest"
+msgstr "西北"
+
+msgctxt "ui_shell"
+msgid "Enter: set as current objective"
+msgstr "回车：设为当前目标"
+
+msgctxt "ui_shell"
+msgid "No help topics."
+msgstr "没有帮助主题。"
+
+msgctxt "ui_shell"
+msgid "Camp"
+msgstr "营地"
+
+msgctxt "ui_shell"
+msgid "Followers"
+msgstr "队友"
+
+msgctxt "ui_shell"
+msgid "Other factions"
+msgstr "阵营"
+
+msgctxt "ui_shell"
+msgid "Lore"
+msgstr "见闻"
+
+msgctxt "ui_shell"
+msgid "Creatures"
+msgstr "生物"
+
+msgctxt "ui_shell"
+msgid "Search"
+msgstr "搜索"
+
+msgctxt "ui_shell"
+msgid "Rename"
+msgstr "重命名"
+
+msgctxt "ui_shell"
+msgid "Save"
+msgstr "保存"
+
+msgctxt "ui_shell"
+msgid "Talk"
+msgstr "交谈"
+
+msgctxt "ui_shell"
+msgid "Camp mission"
+msgstr "营地任务"
+
+msgctxt "ui_shell"
+msgid "Camp name"
+msgstr "营地名称"
+
+msgctxt "ui_shell"
+msgid "Enter to save, Esc to cancel"
+msgstr "回车保存，Esc 取消"
+
+msgctxt "ui_shell"
+msgid "Enter to rename this camp"
+msgstr "回车重命名此营地"
+
+msgctxt "ui_shell"
+msgid "Direction: to the "
+msgstr "方向："
+
+msgctxt "ui_shell"
+msgid "Location: "
+msgstr "位置："
+
+msgctxt "ui_shell"
+msgid "Food Supply: "
+msgstr "食物储备："
+
+msgctxt "ui_shell"
+msgid "Worst vitamin: "
+msgstr "最差维生素："
+
+msgctxt "ui_shell"
+msgid "Worst toxin: "
+msgstr "最差毒素："
+
+msgctxt "ui_shell"
+msgid "Next Upgrade: "
+msgstr "下一升级："
+
+msgctxt "ui_shell"
+msgid "Attitude to you: "
+msgstr "对你的态度："
+
+msgctxt "ui_shell"
+msgid "Status: "
+msgstr "状态："
+
+msgctxt "ui_shell"
+msgid "Condition: "
+msgstr "状况："
+
+msgctxt "ui_shell"
+msgid "Hunger: "
+msgstr "饥饿："
+
+msgctxt "ui_shell"
+msgid "Thirst: "
+msgstr "口渴："
+
+msgctxt "ui_shell"
+msgid "Sleepiness: "
+msgstr "困倦："
+
+msgctxt "ui_shell"
+msgid "Wielding: "
+msgstr "持握："
+
+msgctxt "ui_shell"
+msgid "Best combat skill: "
+msgstr "最佳战斗技能："
+
+msgctxt "ui_shell"
+msgid "Best other skills: "
+msgstr "最佳其他技能："
+
+msgctxt "ui_shell"
+msgid "Difficulty: "
+msgstr "危险度："
+
+msgctxt "ui_shell"
+msgid "Origin: "
+msgstr "来源："
+
+msgctxt "ui_shell"
+msgid "Size: "
+msgstr "体型："
+
+msgctxt "ui_shell"
+msgid "Species: "
+msgstr "物种："
+
+msgctxt "ui_shell"
+msgid "Senses: "
+msgstr "感官："
+msgctxt "ui_shell"
+msgid "No matches."
+msgstr "没有匹配项。"
+
+msgctxt "ui_shell"
+msgid "Numbers"
+msgstr "数字"
+
+msgctxt "ui_shell"
+msgid "numbers"
+msgstr "数字"
+
+msgctxt "ui_shell"
+msgid "model"
+msgstr "轮廓"
+
+msgctxt "ui_shell"
+msgid "Needs"
+msgstr "需求"
+
+msgctxt "ui_shell"
+msgid "Sleep"
+msgstr "困倦"
+
+msgctxt "ui_shell"
+msgid "Standing"
+msgstr "站立"
+
+msgctxt "ui_shell"
+msgid "Crouched"
+msgstr "蹲伏"
+
+msgctxt "ui_shell"
+msgid "Prone"
+msgstr "俯卧"
+
+msgctxt "ui_shell"
+msgid "Minimap"
+msgstr "小地图"
+
+msgctxt "ui_shell"
+msgid "No minimap"
+msgstr "没有小地图"
+
+msgctxt "ui_shell"
+msgid "Widgets"
+msgstr "小部件"
+
+msgctxt "ui_shell"
+msgid "No widget"
+msgstr "没有可用模块"
+
+msgctxt "ui_shell"
+msgid "Drag"
+msgstr "拖动"
+
+msgctxt "ui_shell"
+msgid "Reset layout"
+msgstr "重置布局"
+
+msgctxt "ui_shell"
+msgid "Hide classic sidebar"
+msgstr "隐藏原版侧边栏"
+
+msgctxt "ui_shell"
+msgid "Done"
+msgstr "完成"
+
+msgctxt "ui_shell"
+msgid "bleeding"
+msgstr "出血"
+
+msgctxt "ui_shell"
+msgid "bitten"
+msgstr "咬伤"
+
+msgctxt "ui_shell"
+msgid "infected"
+msgstr "感染"
+
+msgctxt "ui_shell"
+msgid "broken"
+msgstr "骨折"
+
+msgctxt "ui_shell"
+msgid "Modules"
+msgstr "模块"
+
+msgctxt "ui_shell"
+msgid "Resize"
+msgstr "调整大小"
+
+msgctxt "ui_shell"
+msgid "No messages."
+msgstr "没有日志。"
+
+msgctxt "ui_shell"
+msgid "↓ %d new messages"
+msgstr "↓ %d 条新消息"
+
+msgctxt "ui_shell"
+msgid "Log"
+msgstr "日志"
+
+msgctxt "ui_shell"
+msgid "Mana"
+msgstr "魔力"
+
+msgctxt "ui_shell"
+msgid "Minimap corners"
+msgstr "小地图角落"
+
+msgctxt "ui_shell"
+msgid "Weather"
+msgstr "天气"
+
+msgctxt "ui_shell"
+msgid "Clock"
+msgstr "时间"
+
+msgctxt "ui_shell"
+msgid "Body temperature"
+msgstr "体温"
+
+msgctxt "ui_shell"
+msgid "Safe mode"
+msgstr "安全模式"
+
+msgctxt "ui_shell"
+msgid "Compass"
+msgstr "罗盘"
+
+msgctxt "ui_shell"
+msgid "Threat counts"
+msgstr "威胁计数"
+
+msgctxt "ui_shell"
+msgid "Place"
+msgstr "地点"
+
+msgctxt "ui_shell"
+msgid "Light"
+msgstr "光照"
+
+msgctxt "ui_shell"
+msgid "Sound"
+msgstr "声音"
+
+msgctxt "ui_shell"
+msgid "Date"
+msgstr "日期"
+
+msgctxt "ui_shell"
+msgid "Wind"
+msgstr "风"
+
+msgctxt "ui_shell"
+msgid "Environment"
+msgstr "环境温度"
+
+msgctxt "ui_shell"
+msgid "Threats"
+msgstr "威胁"
+
+msgctxt "ui_shell"
+msgid "Territory"
+msgstr "领地"
+
+msgctxt "ui_shell"
+msgid "Coordinates"
+msgstr "坐标"
+
+msgctxt "ui_shell"
+msgid "Vehicle"
+msgstr "载具"
+
+msgctxt "ui_shell"
+msgid "Nearby units"
+msgstr "附近单位"
+
+msgctxt "ui_shell"
+msgid "Hostile units"
+msgstr "敌对单位"
+
+msgctxt "ui_shell"
+msgid "Other units"
+msgstr "其他单位"
+
+msgctxt "ui_shell"
+msgid "Nearby unit counts"
+msgstr "附近单位计数"
+
+msgctxt "ui_shell"
+msgid "Unit direction dots"
+msgstr "单位方向点"
+
+msgctxt "ui_shell"
+msgid "Moon phase"
+msgstr "月相"
+
+msgctxt "ui_shell"
+msgid "Sundial"
+msgstr "日晷"
+
+msgctxt "ui_shell"
+msgid "New moon"
+msgstr "新月"
+
+msgctxt "ui_shell"
+msgid "Waxing crescent"
+msgstr "娥眉月"
+
+msgctxt "ui_shell"
+msgid "First quarter"
+msgstr "上弦月"
+
+msgctxt "ui_shell"
+msgid "Waxing gibbous"
+msgstr "盈凸月"
+
+msgctxt "ui_shell"
+msgid "Full moon"
+msgstr "满月"
+
+msgctxt "ui_shell"
+msgid "Waning crescent"
+msgstr "残月"
+
+msgctxt "ui_shell"
+msgid "Last quarter"
+msgstr "下弦月"
+
+msgctxt "ui_shell"
+msgid "Waning gibbous"
+msgstr "亏凸月"
+
+msgctxt "ui_shell"
+msgid "Widget"
+msgstr "小部件"
+
+msgctxt "ui_shell"
+msgid "Filter"
+msgstr "筛选"
+
+msgctxt "ui_shell"
+msgid "Automatic"
+msgstr "自动"
+msgctxt "ui_shell"
+msgid "Weariness"
+msgstr "劳累"
+
+msgctxt "ui_shell"
+msgid "Water"
+msgstr "水分"
+
+msgctxt "ui_shell"
+msgid "Mood"
+msgstr "心情"
+
+msgctxt "ui_shell"
+msgid "Radiation"
+msgstr "辐射"
+
+msgctxt "ui_shell"
+msgid "Resources"
+msgstr "资源"
+
+msgctxt "ui_shell"
+msgid "Nominal"
+msgstr "正常"
+
+msgctxt "ui_shell"
+msgid "green"
+msgstr "绿色"
+
+msgctxt "ui_shell"
+msgid "blue"
+msgstr "蓝色"
+
+msgctxt "ui_shell"
+msgid "yellow"
+msgstr "黄色"
+
+msgctxt "ui_shell"
+msgid "orange"
+msgstr "橙色"
+
+msgctxt "ui_shell"
+msgid "red"
+msgstr "红色"
+
+msgctxt "ui_shell"
+msgid "black"
+msgstr "黑色"
+
+msgctxt "ui_shell"
+msgid "Combat"
+msgstr "战斗"
+
+msgctxt "ui_shell"
+msgid "Style"
+msgstr "武术"
+
+msgctxt "ui_shell"
+msgid "Buffs"
+msgstr "增益"
+
+msgctxt "ui_shell"
+msgid "Move cost"
+msgstr "耗时"
+
+msgctxt "ui_shell"
+msgid "None"
+msgstr "无"
+
+msgctxt "ui_shell"
+msgid "Arms"
+msgstr "手臂"
+
+msgctxt "ui_shell"
+msgid "Hands"
+msgstr "手部"
+
+msgctxt "ui_shell"
+msgid "Legs"
+msgstr "腿部"
+
+msgctxt "ui_shell"
+msgid "Feet"
+msgstr "脚部"
+
+msgctxt "ui_shell"
+msgid "Part"
+msgstr "部位"
+
+msgctxt "ui_shell"
+msgid "Health points"
+msgstr "血量"
+
+msgctxt "ui_shell"
+msgid "No vehicle"
+msgstr "无载具"
+
+msgctxt "ui_shell"
+msgid "Skidding"
+msgstr "打滑"
+
+msgctxt "ui_shell"
+msgid "Auto"
+msgstr "自动"
+
+msgctxt "ui_shell"
+msgid "Following"
+msgstr "跟随"
+
+msgctxt "ui_shell"
+msgid "Patrolling"
+msgstr "巡逻"
+
+msgctxt "ui_shell"
+msgid "Heading"
+msgstr "方位"
+
+msgctxt "ui_shell"
+msgid "Cruise"
+msgstr "巡航"
+
+msgctxt "ui_shell"
+msgid "Fuel"
+msgstr "燃料"
+
+msgctxt "ui_shell"
+msgid "Total mass"
+msgstr "总重"
+
+msgctxt "ui_shell"
+msgid "Safe speed"
+msgstr "安全速度"
+
+msgctxt "ui_shell"
+msgid "Max speed"
+msgstr "最高速度"
+
+msgctxt "ui_shell"
+msgid "Noise"
+msgstr "噪音"
+
+msgctxt "ui_shell"
+msgid "Engine"
+msgstr "引擎"
+
+msgctxt "ui_shell"
+msgid "Running"
+msgstr "运行中"
+
+msgctxt "ui_shell"
+msgid "Off"
+msgstr "关闭"
+
+msgctxt "ui_shell"
+msgid "Faults"
+msgstr "故障"
+
+msgctxt "ui_shell"
+msgid "Fuel tanks"
+msgstr "油箱"
+
+msgctxt "ui_shell"
+msgid "Injury summary"
+msgstr "伤情汇总"
+
+msgctxt "ui_shell"
+msgid "Effect icons"
+msgstr "效果图标"
+
+msgctxt "ui_shell"
+msgid "Lens"
+msgstr "透镜"
+
+msgctxt "ui_shell"
+msgid "Wield and style"
+msgstr "持握与武术"
+
+msgctxt "ui_shell"
+msgid "Action economy"
+msgstr "行动经济"
+
+msgctxt "ui_shell"
+msgid "Posture"
+msgstr "姿态"
+
+msgctxt "ui_shell"
+msgid "Status grid"
+msgstr "状态格"
+
+msgctxt "ui_shell"
+msgid "Resource bars"
+msgstr "资源条"
+
+msgctxt "ui_shell"
+msgid "Name and status"
+msgstr "名称与状态"
+
+msgctxt "ui_shell"
+msgid "Heading and cruise"
+msgstr "方位与巡航"
+
+msgctxt "ui_shell"
+msgid "Fuel and mass"
+msgstr "燃料与总重"
+
+msgctxt "ui_shell"
+msgid "Timestamps"
+msgstr "时间戳"
+msgctxt "ui_shell"
+msgid "Martial arts"
+msgstr "武术"
+
+msgctxt "ui_shell"
+msgid "Mutations"
+msgstr "变异"
+
+msgctxt "ui_shell"
+msgid "Keep hands free"
+msgstr "保持双手空闲"
+
+msgctxt "ui_shell"
+msgid "When enabled, you will not automatically wield items."
+msgstr "启用后不会自动持握物品。"
+
+msgctxt "ui_shell"
+msgid "No style"
+msgstr "无流派"
+
+msgctxt "ui_shell"
+msgid "From bionics"
+msgstr "来自仿生插件"
+
+msgctxt "ui_shell"
+msgid "Selected"
+msgstr "当前"
+
+msgctxt "ui_shell"
+msgid "Weapons"
+msgstr "武器"
+
+msgctxt "ui_shell"
+msgid "Block"
+msgstr "格挡"
+
+msgctxt "ui_shell"
+msgid "Arm %1$d%% / leg %2$d%%"
+msgstr "臂 %1$d%% / 腿 %2$d%%"
+
+msgctxt "ui_shell"
+msgid "Passive"
+msgstr "被动"
+
+msgctxt "ui_shell"
+msgid "Techniques"
+msgstr "招式"
+
+msgctxt "ui_shell"
+msgid "No activatable mutations"
+msgstr "无可激活变异"
+
+msgctxt "ui_shell"
+msgid "Sleepiness"
+msgstr "疲劳"
+
+msgctxt "ui_shell"
+msgid "Cooldown"
+msgstr "冷却"
+
+msgctxt "ui_shell"
+msgid "On activation"
+msgstr "激活时"
+
+msgctxt "ui_shell"
+msgid "Opens a window"
+msgstr "打开窗口"
+
+msgctxt "ui_shell"
+msgid "Not enough calories (below 50%)"
+msgstr "热量不足（低于 50%）"
+
+msgctxt "ui_shell"
+msgid "Too thirsty"
+msgstr "太口渴"
+
+msgctxt "ui_shell"
+msgid "Too sleepy"
+msgstr "太困倦"
+
+msgctxt "ui_shell"
+msgid "Not enough mana"
+msgstr "魔力不足"
+
+msgctxt "ui_shell"
+msgid "Charging"
+msgstr "充能中"
+
+msgctxt "ui_shell"
+msgid "Slots"
+msgstr "插槽"
+
+msgctxt "ui_shell"
+msgid "Safe fuel"
+msgstr "安全燃料"
+
+msgctxt "ui_shell"
+msgid "On"
+msgstr "开启"
+
+msgctxt "ui_shell"
+msgid "Sprite"
+msgstr "精灵"
+
+msgctxt "ui_shell"
+msgid "Shown"
+msgstr "显示"
+
+msgctxt "ui_shell"
+msgid "Can't remove"
+msgstr "无法移除"
+
+msgctxt "ui_shell"
+msgid "Any weapon"
+msgstr "任意武器"
+
+msgctxt "ui_shell"
+msgid "Unarmed only"
+msgstr "仅限徒手"
+
+msgctxt "ui_shell"
+msgid "Up/Down move   Left/Right switch column   Right opens sub-parts   U use item   G body status   V variant   Y customize   A armor   H sprite   S safe fuel   P upgrade   PgUp/PgDn scroll   Esc close"
+msgstr "↑↓ 移动　←→ 换栏　→ 打开子部位　U 使用物品　G 身体状态　V 变体　Y 自定义　A 护甲外观　H 精灵　S 安全燃料　P 属性加点　PgUp/PgDn 滚动　Esc 关闭"
+
+
+msgctxt "ui_shell"
+msgid "Unknown"
+msgstr "未知"
+
+msgctxt "ui_shell"
+msgid "Vague"
+msgstr "模糊"
+
+msgctxt "ui_shell"
+msgid "Outlines"
+msgstr "轮廓"
+
+msgctxt "ui_shell"
+msgid "Unable to find a path to this point."
+msgstr "无法找到通往此处的路径。"
+
+msgctxt "ui_shell"
+msgid "Note"
+msgstr "备注"
+
+msgctxt "ui_shell"
+msgid "Type GLYPH:TEXT for a symbol, COLOR;TEXT for a color."
+msgstr "输入“符号:正文”表示符号，或用“颜色;正文”指定颜色。"
+
+msgctxt "ui_shell"
+msgid "Examples: B:Base | g;Loot | !:R;Minefield"
+msgstr "示例：B:基地 | g;战利品 | !:R;雷区"
+
+msgctxt "ui_shell"
+msgid "Preview"
+msgstr "预览"
+
+msgctxt "ui_shell"
+msgid "Delete"
+msgstr "删除"
+
+msgctxt "ui_shell"
+msgid "Map notes"
+msgstr "地图备注"
+
+msgctxt "ui_shell"
+msgid "(no text)"
+msgstr "（无正文）"
+
+msgctxt "ui_shell"
+msgid "Center"
+msgstr "居中"
+
+msgctxt "ui_shell"
+msgid "Edit"
+msgstr "编辑"
+
+msgctxt "ui_shell"
+msgid "Mark dangerous"
+msgstr "标记危险"
+
+msgctxt "ui_shell"
+msgid "Search known overmaps"
+msgstr "搜索已知大地图"
+
+msgctxt "ui_shell"
+msgid "Only seen terrain and notes; comma separated includes, leading minus excludes."
+msgstr "仅搜索已见地形与备注；逗号分隔多个包含词，前置减号表示排除。"
+
+msgctxt "ui_shell"
+msgid "Results"
+msgstr "结果"
+
+msgctxt "ui_shell"
+msgid "Dangerous area"
+msgstr "危险区域"
+
+msgctxt "ui_shell"
+msgid "Danger radius in overmap squares (0-20)"
+msgstr "危险半径（大地图格，0–20）"
+
+msgctxt "ui_shell"
+msgid "Apply"
+msgstr "应用"
+
+msgctxt "ui_shell"
+msgid "Remove mark"
+msgstr "移除标记"
+
+msgctxt "ui_shell"
+msgid "Really delete note?"
+msgstr "确定删除备注？"
+
+msgctxt "ui_shell"
+msgid "Remove dangerous mark?"
+msgstr "移除危险标记？"
+
+msgctxt "ui_shell"
+msgid "Unexplored"
+msgstr "未探索"
+
+msgctxt "ui_shell"
+msgid "Map texture unavailable"
+msgstr "地图纹理不可用"
+
+msgctxt "ui_shell"
+msgid "Selection is off screen"
+msgstr "选中格在屏幕外"
+
+msgctxt "ui_shell"
+msgid "Center on selection"
+msgstr "居中到选中格"
+
+msgctxt "ui_shell"
+msgid "In dangerous area"
+msgstr "位于危险区域"
+
+msgctxt "ui_shell"
+msgid "Edit note"
+msgstr "编辑备注"
+
+msgctxt "ui_shell"
+msgid "Add note"
+msgstr "添加备注"
+
+msgctxt "ui_shell"
+msgid "Notes"
+msgstr "备注列表"
+
+msgctxt "ui_shell"
+msgid "Remove danger mark"
+msgstr "移除危险标记"
+
+msgctxt "ui_shell"
+msgid "Delete note"
+msgstr "删除备注"
+
+msgctxt "ui_shell"
+msgid "Mark unexplored"
+msgstr "标记为未探索"
+
+msgctxt "ui_shell"
+msgid "Mark explored"
+msgstr "标记为已探索"
+
+msgctxt "ui_shell"
+msgid "Route"
+msgstr "路线"
+
+msgctxt "ui_shell"
+msgid "Overburdened: travel may hurt."
+msgstr "负重过高：旅行可能造成伤害。"
+
+msgctxt "ui_shell"
+msgid "In a vehicle but not driving: this will walk."
+msgstr "在载具中但未驾驶：将改为步行。"
+
+msgctxt "ui_shell"
+msgid "Drive"
+msgstr "驾驶"
+
+msgctxt "ui_shell"
+msgid "Travel"
+msgstr "步行"
+
+msgctxt "ui_shell"
+msgid "Cancel route"
+msgstr "取消路线"
+
+msgctxt "ui_shell"
+msgid "Preview route"
+msgstr "预览路线"
+
+msgctxt "ui_shell"
+msgid "Vision"
+msgstr "视野"
+
+msgctxt "ui_shell"
+msgid "Distance"
+msgstr "距离"
+
+msgctxt "ui_shell"
+msgid "NPC"
+msgstr "NPC"
+
+msgctxt "ui_shell"
+msgid "Hover"
+msgstr "悬停"
+
+msgctxt "ui_shell"
+msgid "Zoom"
+msgstr "缩放"
+
+msgctxt "ui_shell"
+msgid "Center on player"
+msgstr "回到玩家"
+
+msgctxt "ui_shell"
+msgid "Fit city"
+msgstr "适配城市"
+
+msgctxt "ui_shell"
+msgid "No city under selection"
+msgstr "选中格不在城市范围内"
+
+msgctxt "ui_shell"
+msgid "City labels"
+msgstr "城市标签"
+
+msgctxt "ui_shell"
+msgid "Overlays"
+msgstr "覆盖层"
+
+msgctxt "ui_shell"
+msgid "Blink overlays"
+msgstr "闪烁覆盖层"
+
+msgctxt "ui_shell"
+msgid "Forest trails"
+msgstr "林间小径"
+
+msgctxt "ui_shell"
+msgid "Weather mode"
+msgstr "天气模式"
+
+msgctxt "ui_shell"
+msgid "Hordes"
+msgstr "怪物群"
+
+msgctxt "ui_shell"
+msgid "Map reveals"
+msgstr "已揭示地图"
+
+msgctxt "ui_shell"
+msgid "Fast scroll"
+msgstr "快速滚动"
+
+msgctxt "ui_shell"
+msgid "Legend"
+msgstr "图例"
+
+msgctxt "ui_shell"
+msgid "City name"
+msgstr "城市名"
+
+msgctxt "ui_shell"
+msgid "Look around"
+msgstr "环视"
+
+msgctxt "ui_shell"
+msgid "Debug mode"
+msgstr "调试模式"
+
+msgctxt "ui_shell"
+msgid "Open debug editor here"
+msgstr "在此打开调试编辑器"
+
+msgctxt "ui_shell"
+msgid "Click moves the cursor, drag pans, wheel zooms.  / search, ; look, M missions, Esc closes."
+msgstr "单击移动光标，拖拽平移，滚轮缩放。/ 搜索，; 环视，M 任务，Esc 关闭。"
+
+msgctxt "ui_shell"
+msgid "Mission targets"
+msgstr "任务目标"
+
+msgctxt "ui_shell"
+msgid "Only seen terrain and notes; pinyin and initials work; comma separated includes, leading minus excludes."
+msgstr "仅搜索已见地形与备注；支持拼音和首字母；逗号分隔多个包含词，前置减号表示排除。"
+
+msgctxt "ui_shell"
+msgid "Click moves the cursor, drag pans, wheel zooms."
+msgstr "单击移动光标，拖拽平移，滚轮缩放。"
+
+msgctxt "ui_shell"
+msgid "F focuses the panel; arrows move, Enter activates, Esc returns to the map.  / search."
+msgstr "F 聚焦右侧按钮；方向键移动，Enter 激活，Esc 返回地图。  / 搜索。"
+
+msgctxt "ui_shell"
+msgid "Show on map"
+msgstr "在大地图上显示"
+
+msgctxt "ui_shell"
+msgid "Esc returns to this mission page"
+msgstr "Esc 返回此任务页"
+
+msgctxt "ui_shell"
+msgid "Hide panel"
+msgstr "收起侧栏"
+
+msgctxt "ui_shell"
+msgid "Show panel"
+msgstr "展开侧栏"
+
+msgctxt "ui_shell"
+msgid "Vanilla"
+msgstr "原版"
+
+msgctxt "ui_shell"
+msgid "Current key profile"
+msgstr "当前键位方案"
+
+msgctxt "ui_shell"
+msgid "User copy"
+msgstr "用户副本"
+
+msgctxt "ui_shell"
+msgid "Read-only defaults"
+msgstr "只读默认"
+
+msgctxt "ui_shell"
+msgid "Restore defaults"
+msgstr "恢复默认"
+
+msgctxt "ui_shell"
+msgid "Defaults restored. Presets were not changed."
+msgstr "已恢复默认；预设文件未改动。"
+
+msgctxt "ui_shell"
+msgid "Save as user profile"
+msgstr "保存为用户方案"
+
+msgctxt "ui_shell"
+msgid "Use defaults"
+msgstr "使用默认"
+
+msgctxt "ui_shell"
+msgid "Use user copy"
+msgstr "使用用户副本"
+
+msgctxt "ui_shell"
+msgid "A user copy already exists. Select 'Use user copy' before editing."
+msgstr "已存在用户副本；请先点“使用用户副本”再改键。"
+
+msgctxt "ui_shell"
+msgid "The read-only defaults are active."
+msgstr "当前使用只读默认键位。"
+
+msgctxt "ui_shell"
+msgid "No keybindings for this page."
+msgstr "此页面没有可编辑的键位。"
+
+msgctxt "ui_shell"
+msgid "Key presets"
+msgstr "键位预设"
+
+msgctxt "ui_shell"
+msgid "Select a preset"
+msgstr "选择预设"
+
+msgctxt "ui_shell"
+msgid "Save current as preset"
+msgstr "保存为预设"
+
+msgctxt "ui_shell"
+msgid "Preset saved."
+msgstr "预设已保存。"
+
+msgctxt "ui_shell"
+msgid "Could not save the preset."
+msgstr "无法保存预设。"
+
+msgctxt "ui_shell"
+msgid "Preset applied. Defaults were not changed."
+msgstr "预设已应用，默认键位未改动。"
+
+msgctxt "ui_shell"
+msgid "Could not apply the preset."
+msgstr "无法应用预设。"
+
+msgctxt "ui_shell"
+msgid "Preset deleted."
+msgstr "预设已删除。"
+
+msgctxt "ui_shell"
+msgid "Could not delete the preset."
+msgstr "无法删除预设。"
+
+msgctxt "ui_shell"
+msgid "Import / refresh"
+msgstr "导入 / 刷新"
+
+msgctxt "ui_shell"
+msgid "Preset folder scanned."
+msgstr "已扫描预设目录。"
+
+msgctxt "ui_shell"
+msgid "Presets are full snapshots in config/keybindings_presets. Apply replaces the auto preset; the read-only defaults are never changed."
+msgstr "预设是 config/keybindings_presets 中的完整快照；应用会覆盖自动预设，不会改动只读默认。"
+
+msgctxt "ui_shell"
+msgid "Also bound to:"
+msgstr "同时绑定到："
+
+msgctxt "ui_shell"
+msgid "Click a key box to rebind it. Up/Down selects an action, Left/Right selects a key, Enter replaces it, - removes it, + adds a key."
+msgstr "点击键位方块改键；上下选动作，左右选键位，回车替换，- 删除，+ 新增。"
+
+msgctxt "ui_shell"
+msgid "Press a key (Esc cancels)"
+msgstr "按新键（Esc 取消）"
+
+msgctxt "ui_shell"
+msgid "Craft page"
+msgstr "制作页"
+
+msgctxt "ui_shell"
+msgid "Examine"
+msgstr "查看"
+
+msgctxt "ui_shell"
+msgid "Vehicle controls"
+msgstr "载具交互"
+
+msgctxt "ui_shell"
+msgid "Open in inventory"
+msgstr "在背包内打开"
+
+msgctxt "ui_shell"
+msgid "Tooltip"
+msgstr "悬停提示"
+
+msgctxt "ui_shell"
+msgid "Opacity"
+msgstr "透明度"
+
+msgctxt "ui_shell"
+msgid "Width (px)"
+msgstr "宽度（像素）"
+
+msgctxt "ui_shell"
+msgid "Height (share of screen)"
+msgstr "高度（屏幕占比）"
+
+msgctxt "ui_shell"
+msgid "Modules per column"
+msgstr "每列模块数"
+
+msgctxt "ui_shell"
+msgid "Module order"
+msgstr "模块顺序"
+
+msgctxt "ui_shell"
+msgid "idle"
+msgstr "常驻"
+
+msgctxt "ui_shell"
+msgid "lens"
+msgstr "透镜"
+
+msgctxt "ui_shell"
+msgid "Terrain"
+msgstr "地形"
+
+msgctxt "ui_shell"
+msgid "Creature"
+msgstr "生物"
+
+msgctxt "ui_shell"
+msgid "Extras"
+msgstr "其它"
+
+msgctxt "ui_shell"
+msgid "Visibility"
+msgstr "视野"
+
+msgctxt "ui_shell"
+msgid "Recoil"
+msgstr "后坐力"
+
+msgctxt "ui_shell"
+msgid "Hit"
+msgstr "命中"
+
+msgctxt "ui_shell"
+msgid "Crit"
+msgstr "暴击"
+
+msgctxt "ui_shell"
+msgid "Graze"
+msgstr "擦伤"
+
+msgctxt "ui_shell"
+msgid "AP"
+msgstr "行动点"
+
+msgctxt "ui_shell"
+msgid "It can see you"
+msgstr "它发现你了"
+
+msgctxt "ui_shell"
+msgid "Hit points"
+msgstr "生命"
+
+msgctxt "ui_shell"
+msgid "High"
+msgstr "高"
+
+msgctxt "ui_shell"
+msgid "Medium"
+msgstr "中"
+
+msgctxt "ui_shell"
+msgid "Low"
+msgstr "低"
+
+msgctxt "ui_shell"
+msgid "aim"
+msgstr "瞄准"
+
+msgctxt "ui_shell"
+msgid "Aim"
+msgstr "瞄准"
+
+msgctxt "ui_shell"
+msgid "Default shot"
+msgstr "默认射击行为"
+
+msgctxt "ui_shell"
+msgid "Regular aim"
+msgstr "普通瞄准"
+
+msgctxt "ui_shell"
+msgid "Careful aim"
+msgstr "仔细瞄准"
+
+msgctxt "ui_shell"
+msgid "Precise aim"
+msgstr "精准瞄准"
+
+msgctxt "ui_shell"
+msgid "Amount"
+msgstr "余量"
+
+msgctxt "ui_shell"
+msgid "Default"
+msgstr "默认"
+
+msgctxt "ui_shell"
+msgid "Default aim"
+msgstr "默认瞄准"
+
+msgctxt "ui_shell"
+msgid "Attitude"
+msgstr "态度"
+
+msgctxt "ui_shell"
+msgid "Sees you"
+msgstr "发现你"
+
+msgctxt "ui_shell"
+msgid "Yes"
+msgstr "是"
+
+msgctxt "ui_shell"
+msgid "No"
+msgstr "否"
+
+msgctxt "ui_shell"
+msgid "Weapon"
+msgstr "武器"
+
+msgctxt "ui_shell"
+msgid "Shooting page"
+msgstr "射击页"
+
+msgctxt "ui_shell"
+msgid "Wing width"
+msgstr "翼宽"
+
+msgctxt "ui_shell"
+msgid "Font size"
+msgstr "字号"
+
+msgctxt "ui_shell"
+msgid "Width"
+msgstr "宽度"
+
+msgctxt "ui_shell"
+msgid "Target width"
+msgstr "目标面板宽度"
+
+msgctxt "ui_shell"
+msgid "Target alpha"
+msgstr "目标面板不透明度"
+
+msgctxt "ui_shell"
+msgid "Target font"
+msgstr "目标面板字号"
+
+msgctxt "ui_shell"
+msgid "Human"
+msgstr "人类"
+
+msgctxt "ui_shell"
+msgid "Dodge"
+msgstr "闪避"
+
+msgctxt "ui_shell"
+msgid "Wielded"
+msgstr "手持"
+
+msgctxt "ui_shell"
+msgid "Overall"
+msgstr "整体"
+
+msgctxt "ui_shell"
+msgid "Unaware of you"
+msgstr "未发现你"
+
+msgctxt "ui_shell"
+msgid "Unwield"
+msgstr "卸下"
+
+msgctxt "ui_shell"
+msgid "Unwielded %s"
+msgstr "已卸下 %s"
+
+msgctxt "ui_shell"
+msgid "Cannot unwield right now"
+msgstr "现在无法卸下"
+
+msgctxt "ui_shell"
+msgid "Esc closes"
+msgstr "Esc 关闭"
+
+msgctxt "ui_shell"
+msgid "Keybindings"
+msgstr "按键绑定"
+
+msgctxt "ui_shell"
+msgid "Pages & contexts"
+msgstr "页面与上下文"
+
+msgctxt "ui_shell"
+msgid "Unarmed"
+msgstr "徒手"
+
+msgctxt "ui_shell"
+msgid "light"
+msgstr "光照"
+
+msgctxt "ui_shell"
+msgid "Reload…"
+msgstr "装填…"
+
+msgctxt "ui_shell"
+msgid "Reload %s"
+msgstr "装填 %s"
+
+msgctxt "ui_shell"
+msgid "Pick what to load (click a row, Esc cancels)"
+msgstr "选择要装填的弹药（点一行确认，Esc 取消）"
+
+msgctxt "ui_shell"
+msgid "%d rounds"
+msgstr "%d 发"
+
+msgctxt "ui_shell"
+msgid "%s does not fit %s"
+msgstr "%s 无法装入 %s"
+
+msgctxt "ui_shell"
+msgid "Reloading %s"
+msgstr "正在装填 %s"
+
+msgctxt "ui_shell"
+msgid "Cannot load %s right now"
+msgstr "现在无法装填 %s"
+
+msgctxt "ui_shell"
+msgid "No ammo for %s"
+msgstr "%s 没有可用的弹药"
+
+msgctxt "ui_shell"
+msgid "Wait"
+msgstr "等待"
+
+msgctxt "ui_shell"
+msgid "Go up"
+msgstr "向上一层"
+
+msgctxt "ui_shell"
+msgid "Go down"
+msgstr "向下一层"
+
+msgctxt "ui_shell"
+msgid "Control vehicle"
+msgstr "驾驶载具"
+
+msgctxt "ui_shell"
+msgid "Auto travel mode"
+msgstr "自动旅行模式"
+
+msgctxt "ui_shell"
+msgid "There is nothing to interact with nearby."
+msgstr "附近没有可互动的目标。"
+
+msgctxt "ui_shell"
+msgid "World"
+msgstr "世界层"
+
+msgctxt "ui_shell"
+msgid "Original"
+msgstr "原版"
+
+msgctxt "ui_shell"
+msgid "Context: %s"
+msgstr "上下文：%s"
+
+
+
+
+msgctxt "ui_shell"
+msgid "World cell menu"
+msgstr "世界层选格菜单"
+
+msgctxt "ui_shell"
+msgid "Item picker"
+msgstr "物品选择"
+
+msgctxt "ui_shell"
+msgid "Item actions"
+msgstr "物品动作"
+
+msgctxt "ui_shell"
+msgid "Targeting"
+msgstr "瞄准"
+
+msgctxt "ui_shell"
+msgid "Overmap"
+msgstr "大地图"
+
+msgctxt "ui_shell"
+msgid "Overmap editor"
+msgstr "大地图编辑器"
+
+msgctxt "ui_shell"
+msgid "Overmap notes"
+msgstr "大地图标记"
+
+msgctxt "ui_shell"
+msgid "Vehicle parts"
+msgstr "载具零件"
+
+msgctxt "ui_shell"
+msgid "Vehicle interaction"
+msgstr "载具交互"
+
+msgctxt "ui_shell"
+msgid "Auto pickup"
+msgstr "自动拾取"
+
+msgctxt "ui_shell"
+msgid "Zones"
+msgstr "区域管理"
+
+msgctxt "ui_shell"
+msgid "Diary"
+msgstr "日记"
+
+msgctxt "ui_shell"
+msgid "Faction camp"
+msgstr "派系营地"
+
+msgctxt "ui_shell"
+msgid "Faction manager"
+msgstr "派系管理"
+
+msgctxt "ui_shell"
+msgid "Character description"
+msgstr "人物描述"
+
+msgctxt "ui_shell"
+msgid "Professions"
+msgstr "职业"
+
+msgctxt "ui_shell"
+msgid "Scenarios"
+msgstr "剧本"
+
+msgctxt "ui_shell"
+msgid "Options"
+msgstr "选项"
+
+msgctxt "ui_shell"
+msgid "World settings"
+msgstr "世界设置"
+
+msgctxt "ui_shell"
+msgid "Spell menu"
+msgstr "法术菜单"
+
+msgctxt "ui_shell"
+msgid "Item info"
+msgstr "物品信息"
+
+msgctxt "ui_shell"
+msgid "Load / delete"
+msgstr "读取 / 删除"
+
+msgctxt "ui_shell"
+msgid "Item list"
+msgstr "物品列表"
+
+msgctxt "ui_shell"
+msgid "Monster list"
+msgstr "怪物列表"
+
+msgctxt "ui_shell"
+msgid "Appliance"
+msgstr "电器"
+
+msgctxt "ui_shell"
+msgid "Calendar"
+msgstr "日历"
+
+msgctxt "ui_shell"
+msgid "Caravan"
+msgstr "商队"
+
+msgctxt "ui_shell"
+msgid "Colors"
+msgstr "颜色"
+
+msgctxt "ui_shell"
+msgid "Defense setup"
+msgstr "防御布置"
+
+msgctxt "ui_shell"
+msgid "Dialogue reply"
+msgstr "对话选项"
+
+msgctxt "ui_shell"
+msgid "Map editor"
+msgstr "地图编辑器"
+
+msgctxt "ui_shell"
+msgid "Map editor (features)"
+msgstr "地图编辑器（地形特性）"
+
+msgctxt "ui_shell"
+msgid "Map editor (shapes)"
+msgstr "地图编辑器（形状）"
+
+msgctxt "ui_shell"
+msgid "Friend confirm"
+msgstr "好友确认"
+
+msgctxt "ui_shell"
+msgid "Light source"
+msgstr "光源"
+
+msgctxt "ui_shell"
+msgid "Main menu"
+msgstr "主菜单"
+
+msgctxt "ui_shell"
+msgid "Martial art details"
+msgstr "武术详情"
+
+msgctxt "ui_shell"
+msgid "Mod manager"
+msgstr "模组管理"
+
+msgctxt "ui_shell"
+msgid "Panels"
+msgstr "面板"
+
+msgctxt "ui_shell"
+msgid "World picker"
+msgstr "选择世界"
+
+msgctxt "ui_shell"
+msgid "Scores"
+msgstr "分数"
+
+msgctxt "ui_shell"
+msgid "Scrolling text"
+msgstr "滚动文本"
+
+msgctxt "ui_shell"
+msgid "Sokoban"
+msgstr "推箱子"
+
+msgctxt "ui_shell"
+msgid "Text editor"
+msgstr "文本编辑器"
+
+msgctxt "ui_shell"
+msgid "Text input"
+msgstr "文本输入"
+
+msgctxt "ui_shell"
+msgid "Vending machine"
+msgstr "售货机"
+
+msgctxt "ui_shell"
+msgid "Debug wish"
+msgstr "调试许愿"
+
+msgctxt "ui_shell"
+msgid "Debug spells"
+msgstr "调试法术"
+
+msgctxt "ui_shell"
+msgid "Minesweeper"
+msgstr "扫雷"
+
+msgctxt "ui_shell"
+msgid "Yes / no"
+msgstr "是 / 否"
+
+msgctxt "ui_shell"
+msgid "Yes / no (quit)"
+msgstr "是 / 否（退出）"
+
+msgctxt "ui_shell"
+msgid "Yes / no (always)"
+msgstr "是 / 否（总是）"
+
+msgctxt "ui_shell"
+msgid "Yes query"
+msgstr "是否询问"
+
+msgctxt "ui_shell"
+msgid "Wait popup"
+msgstr "等待弹窗"
+
+msgctxt "ui_shell"
+msgid "Activity query"
+msgstr "活动询问"
+
+msgctxt "ui_shell"
+msgid "Fallback"
+msgstr "通用回退"
+
+msgctxt "ui_shell"
+msgid "Switch"
+msgstr "切换"
+
+msgctxt "ui_shell"
+msgid "Aim completion"
+msgstr "瞄准完成度"
+
+msgctxt "ui_shell"
+msgid "The classic sidebar is off while the modern UI is on. Turn the option off to get it back."
+msgstr "现代 UI 打开期间原版侧栏停用；关掉总开关即可恢复。"
+
+msgid "Nothing you are wearing or wielding fills that slot, so there is nothing to compare with."
+msgstr "你身上或手里没有占同一部位的东西，没有可比较的对象。"
+
+msgctxt "ui_shell"
+msgid "使用手持物"
+msgstr "使用手持物"
+msgctxt "ui_shell"
+msgid "装填"
+msgstr "装填"
+msgctxt "ui_shell"
+msgid "投掷"
+msgstr "投掷"
+msgctxt "ui_shell"
+msgid "开火"
+msgstr "开火"
+msgctxt "ui_shell"
+msgid "拾取"
+msgstr "拾取"
+msgctxt "ui_shell"
+msgid "背包"
+msgstr "背包"
+msgctxt "ui_shell"
+msgid "地图"
+msgstr "地图"
+msgctxt "ui_shell"
+msgid "等待"
+msgstr "等待"
+msgctxt "ui_shell"
+msgid "睡觉"
+msgstr "睡觉"
+msgctxt "ui_shell"
+msgid "自动旅行"
+msgstr "自动旅行"
+msgctxt "ui_shell"
+msgid "选格"
+msgstr "选格"
+msgctxt "ui_shell"
+msgid "自身与层"
+msgstr "自身与层"
+msgctxt "ui_shell"
+msgid "查看"
+msgstr "查看"
+msgctxt "ui_shell"
+msgid "打开"
+msgstr "打开"
+msgctxt "ui_shell"
+msgid "关闭"
+msgstr "关闭"
+msgctxt "ui_shell"
+msgid "交谈"
+msgstr "交谈"
+msgctxt "ui_shell"
+msgid "制作"
+msgstr "制作"
+msgctxt "ui_shell"
+msgid "Clear"
+msgstr "清空"
+msgctxt "ui_shell"
+msgid "清空"
+msgstr "清空"
+msgctxt "ui_shell"
+msgid "hotbar"
+msgstr "hotbar"
+
+msgctxt "ui_shell"
+msgid "Verb"
+msgstr "用法"
+
+msgctxt "ui_shell"
+msgid "Action"
+msgstr "动作"
+
+msgctxt "ui_shell"
+msgid "Hotbar"
+msgstr "快捷栏"
+
+msgctxt "ui_shell"
+msgid "Hotbar %s"
+msgstr "快捷栏 %s"
+
+
+msgctxt "ui_shell"
+msgid "Scale"
+msgstr "缩放"
+
+msgctxt "ui_shell"
+msgid "Bind items from the inventory item menu (Hotbar %s)."
+msgstr "在背包页右键物品可绑定（快捷栏 %s）。"
+
+msgctxt "ui_shell"
+msgid "Bind items from the inventory item menu; right-click a slot to pick how it is used."
+msgstr "物品在背包页绑定；右键槽位可改用法。"
+
+msgctxt "ui_shell"
+msgid "吃/喝"
+msgstr "吃/喝"
+
+msgctxt "ui_shell"
+msgid "持握"
+msgstr "持握"
+
+msgid "You are not carrying a %s."
+msgstr "你身上没有%s。"
+
+msgctxt "ui_shell"
+msgid "Hotbar…"
+msgstr "快捷栏…"
+
+msgctxt "ui_shell"
+msgid "Hotbar verb"
+msgstr "快捷栏用法"
+
+msgctxt "ui_shell"
+msgid "Press 1-0 to bind to a hotbar slot."
+msgstr "按 1–0 指定快捷栏槽位。"
+
+msgctxt "ui_shell"
+msgid "Hotbar binding canceled."
+msgstr "已取消快捷栏绑定。"
+
+msgctxt "ui_shell"
+msgid "%s bound to hotbar %d."
+msgstr "%s 已绑到快捷栏 %d。"
+
+# Keybinding action names; input_manager translates these without a msgctxt.
+msgid "Next page"
+msgstr "下一页"
+
+msgid "Previous page"
+msgstr "上一页"
+
+msgid "Use item"
+msgstr "使用物品"
+
+msgid "Body status"
+msgstr "身体状态"
+
+msgid "Trait variant"
+msgstr "特性变体"
+
+msgid "Customize character"
+msgstr "自定义角色"
+
+msgid "Increase stats"
+msgstr "属性加点"
+
+msgid "Armor appearance"
+msgstr "护甲外观"
+
+msgid "Select cell"
+msgstr "选格"
+
+msgid "Select cell menu"
+msgstr "选格菜单"
+
+msgid "Self and terrain"
+msgstr "自身与层"
+
+msgid "Crafter"
+msgstr "制作者"
+
+msgid "Mark read"
+msgstr "标记已读"
+
+msgid "Use"
+msgstr "使用"
+
+msgid "Item actions"
+msgstr "物品动作"
+
+msgid "Focus left"
+msgstr "焦点左移"
+
+msgid "Focus right"
+msgstr "焦点右移"
+
+msgid "Reorder"
+msgstr "重排"
+
+msgid "Sort by layer"
+msgstr "按层排序"
+
+msgid "Toggle equipment"
+msgstr "切换装备"
+
+msgid "Drag mode"
+msgstr "拖拽模式"
+
+msgid "Pocket detail"
+msgstr "口袋详情"
+
+msgid "Sort"
+msgstr "排序"
+
+msgid "Focus filter"
+msgstr "焦点移至筛选"
+
+msgid "Drop"
+msgstr "丢弃"
+
+msgid "Drop all"
+msgstr "丢弃全部"
+
+msgid "Set quantity"
+msgstr "设置数量"
+
+msgid "Compare"
+msgstr "比较"
+
+msgid "Change side"
+msgstr "换边"
+
+msgid "Hide / show"
+msgstr "隐藏/显示"
+
+msgid "Save as default"
+msgstr "保存为默认"
+
+msgid "Default item order"
+msgstr "默认物品顺序"
+
+msgid "New inventory"
+msgstr "新版背包"
+
+msgid "Hotbar 0"
+msgstr "快捷栏 0"
+
+msgid "Hotbar 1"
+msgstr "快捷栏 1"
+
+msgid "Hotbar 2"
+msgstr "快捷栏 2"
+
+msgid "Hotbar 3"
+msgstr "快捷栏 3"
+
+msgid "Hotbar 4"
+msgstr "快捷栏 4"
+
+msgid "Hotbar 5"
+msgstr "快捷栏 5"
+
+msgid "Hotbar 6"
+msgstr "快捷栏 6"
+
+msgid "Hotbar 7"
+msgstr "快捷栏 7"
+
+msgid "Hotbar 8"
+msgstr "快捷栏 8"
+
+msgid "Hotbar 9"
+msgstr "快捷栏 9"
+
+msgctxt "ui_shell"
+msgid "Overview"
+msgstr "概览"
+
+msgctxt "ui_shell"
+msgid "Install"
+msgstr "安装"
+
+msgctxt "ui_shell"
+msgid "Engines"
+msgstr "引擎"
+
+msgctxt "ui_shell"
+msgid "Batteries"
+msgstr "电池"
+
+msgctxt "ui_shell"
+msgid "Reactors"
+msgstr "反应堆"
+
+msgctxt "ui_shell"
+msgid "Turrets"
+msgstr "炮塔"
+
+msgctxt "ui_shell"
+msgid "Seats"
+msgstr "座位"
+
+msgctxt "ui_shell"
+msgid "Current tile"
+msgstr "当前格"
+
+msgctxt "ui_shell"
+msgid "Actions"
+msgstr "动作"
+
+msgctxt "ui_shell"
+msgid "Interior view"
+msgstr "车内视角"
+
+msgctxt "ui_shell"
+msgid "Exterior view"
+msgstr "车外视角"
+
+msgctxt "ui_shell"
+msgid "(none)"
+msgstr "（无）"
+
+msgid "No fuel."
+msgstr "无燃料。"
+
+msgctxt "ui_shell"
+msgid "Parts"
+msgstr "部件"
+
+msgctxt "ui_shell"
+msgid "Velocity"
+msgstr "速度"
+
+msgctxt "ui_shell"
+msgid "No vehicle selected."
+msgstr "未选择载具。"
+
+msgctxt "ui_shell"
+msgid "Esc back"
+msgstr "Esc 返回"
+
+msgctxt "ui_shell"
+msgid "P0 preview: structurally mountable parts; selecting does not install."
+msgstr "P0 预览：只列出结构上可安装的部件；选择不会安装。"
+
+msgctxt "ui_shell"
+msgid "(list truncated)"
+msgstr "（列表已截断）"
+
+msgctxt "ui_shell"
+msgid "(no mountable parts at this tile)"
+msgstr "（此格没有可安装部件）"
+
+msgctxt "ui_shell"
+msgid "(no description)"
+msgstr "（无描述）"
+
+msgctxt "ui_shell"
+msgid "Install actions arrive in P1."
+msgstr "安装操作将在 P1 接入。"
+
+msgctxt "ui_shell"
+msgid "P0 shell: read-only."
+msgstr "P0 壳子：只读。"
+
+msgctxt "ui_shell"
+msgid "Select a part or an install candidate."
+msgstr "选择一个部件或安装候选。"
+
+msgctxt "ui_shell"
+msgid "P0 shell: mouse select/scroll; no task actions yet."
+msgstr "P0 壳子：鼠标选择/滚动；任务动作尚未接入。"
+
+msgctxt "ui_shell"
+msgid "(empty)"
+msgstr "（空）"
+
+msgctxt "ui_shell"
+msgid "Requirements"
+msgstr "需求"
+
+msgctxt "ui_shell"
+msgid "Only installable"
+msgstr "仅显示可安装"
+
+msgctxt "ui_shell"
+msgid "Install part"
+msgstr "安装部件"
+
+msgctxt "ui_shell"
+msgid "Select a part to install."
+msgstr "选择一个要安装的部件。"
+
+msgctxt "ui_shell"
+msgid "You lack the parts or tools for this installation."
+msgstr "缺少安装所需的部件或工具。"
+
+msgctxt "ui_shell"
+msgid "Your skill is too low for this installation."
+msgstr "技能不足，无法进行此安装。"
+
+msgctxt "ui_shell"
+msgid "The installation activity could not be started."
+msgstr "无法开始安装活动。"
+
+msgctxt "ui_shell"
+msgid "Installation is available; other actions are not connected yet."
+msgstr "安装已接入；其他动作尚未接入。"
+
+msgctxt "ui_shell"
+msgid "Return"
+msgstr "返回"
+
+msgctxt "ui_shell"
+msgid "Repair"
+msgstr "修理"
+
+msgctxt "ui_shell"
+msgid "Remove"
+msgstr "移除"
+
+msgctxt "ui_shell"
+msgid "Refill"
+msgstr "加油"
+
+msgctxt "ui_shell"
+msgid "Siphon"
+msgstr "抽取"
+
+msgctxt "ui_shell"
+msgid "Crew"
+msgstr "乘员"
+
+msgctxt "ui_shell"
+msgid "Shape"
+msgstr "变形"
+
+msgctxt "ui_shell"
+msgid "Label"
+msgstr "标签"
+
+msgctxt "ui_shell"
+msgid "Task"
+msgstr "任务"
+
+msgctxt "ui_shell"
+msgid "Choose a part here to repair:"
+msgstr "选择要修理的部件："
+
+msgctxt "ui_shell"
+msgid "Choose a part here to remove:"
+msgstr "选择要移除的部件："
+
+msgctxt "ui_shell"
+msgid "Choose a part here to mend:"
+msgstr "选择要修复的部件："
+
+msgctxt "ui_shell"
+msgid "Select part to refill:"
+msgstr "选择要加油的部件："
+
+msgctxt "ui_shell"
+msgid "Select part to siphon:"
+msgstr "选择要抽取的部件："
+
+msgctxt "ui_shell"
+msgid "Select a seat to assign crew:"
+msgstr "选择要分配乘员的座位："
+
+msgctxt "ui_shell"
+msgid "(nothing to do here)"
+msgstr "此处没有可执行的任务。"
+
+msgctxt "ui_shell"
+msgid "That part cannot be removed."
+msgstr "该部件无法移除。"
+
+msgctxt "ui_shell"
+msgid "All vehicle actions are connected."
+msgstr "载具动作已全部接入。"
+
+msgctxt "ui_shell"
+msgid "No parts need repairing."
+msgstr "没有需要修理的部件。"
+
+msgctxt "ui_shell"
+msgid "Exterior"
+msgstr "外部"
+
+msgctxt "ui_shell"
+msgid "Interior"
+msgstr "内部"
+
+msgctxt "ui_shell"
+msgid "Parts here:"
+msgstr "本格部件："
