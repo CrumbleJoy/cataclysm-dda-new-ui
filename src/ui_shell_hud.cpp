@@ -174,6 +174,7 @@ bool g_log_sb_drag = false;
 bool g_terrain_drawn = false;
 
 // 世界层快捷栏的显示参数（F9 → Hotbar 页），存 hud_probe.json。
+bool g_hotbar_visible = true;
 float g_hotbar_alpha = 0.86f;
 float g_hotbar_scale = 1.0f;
 int g_hotbar_edit = -1;
@@ -370,6 +371,7 @@ cata_path hud_config_path()
 
 // Hover tooltip preferences (F9 → Tooltip page), persisted in hud_probe.json.
 struct tooltip_prefs {
+    bool enabled = true;
     float alpha_normal = 0.72f;
     float alpha_lens = 0.72f;
     float width_normal = 420.0f;
@@ -462,6 +464,7 @@ void save_layout()
         // 版本号给以后迁移用（字段增删时按版本分支）。
         j.member( "version", 4 );
         j.member( "sidebar_hidden", g_sidebar_hidden );
+        j.member( "hotbar_visible", g_hotbar_visible );
         j.member( "hotbar_alpha", g_hotbar_alpha );
         j.member( "hotbar_scale", g_hotbar_scale );
         j.member( "display_w", g_saved_display_w );
@@ -507,6 +510,7 @@ void save_layout()
         j.end_object();
         j.member( "tooltip" );
         j.start_object();
+        j.member( "enabled", g_tooltip.enabled );
         j.member( "alpha_normal", g_tooltip.alpha_normal );
         j.member( "alpha_lens", g_tooltip.alpha_lens );
         j.member( "width_normal", g_tooltip.width_normal );
@@ -577,7 +581,8 @@ void load_layout()
             g_res_enabled.clear();
         }
         g_sidebar_hidden = jo.get_bool( "sidebar_hidden", g_sidebar_hidden );
-        g_hotbar_alpha = std::clamp( static_cast<float>( jo.get_float( "hotbar_alpha", g_hotbar_alpha ) ), 0.2f, 1.0f );
+        g_hotbar_visible = jo.get_bool( "hotbar_visible", g_hotbar_visible );
+        g_hotbar_alpha = std::clamp( static_cast<float>( jo.get_float( "hotbar_alpha", g_hotbar_alpha ) ), 0.0f, 1.0f );
         g_hotbar_scale = std::clamp( static_cast<float>( jo.get_float( "hotbar_scale", g_hotbar_scale ) ), 0.6f, 1.6f );
         g_saved_display_w = static_cast<float>( jo.get_float( "display_w", 0.0 ) );
         g_saved_display_h = static_cast<float>( jo.get_float( "display_h", 0.0 ) );
@@ -631,9 +636,10 @@ void load_layout()
         }
         if( jo.has_object( "tooltip" ) ) {
             JsonObject tip = jo.get_object( "tooltip" );
-            g_tooltip.alpha_normal = std::max( 0.2f, std::min( 1.0f,
+            g_tooltip.enabled = tip.get_bool( "enabled", g_tooltip.enabled );
+            g_tooltip.alpha_normal = std::max( 0.0f, std::min( 1.0f,
                                               static_cast<float>( tip.get_float( "alpha_normal", g_tooltip.alpha_normal ) ) ) );
-            g_tooltip.alpha_lens = std::max( 0.2f, std::min( 1.0f,
+            g_tooltip.alpha_lens = std::max( 0.0f, std::min( 1.0f,
                                             static_cast<float>( tip.get_float( "alpha_lens", g_tooltip.alpha_lens ) ) ) );
             g_tooltip.width_normal = std::max( 200.0f, std::min( 1400.0f,
                                                static_cast<float>( tip.get_float( "width_normal", g_tooltip.width_normal ) ) ) );
@@ -649,7 +655,7 @@ void load_layout()
         if( jo.has_object( "offscreen_arrows" ) ) {
             JsonObject arrows = jo.get_object( "offscreen_arrows" );
             g_screen_edge_arrows.enabled = arrows.get_bool( "enabled", g_screen_edge_arrows.enabled );
-            g_screen_edge_arrows.alpha = std::max( 0.2f, std::min( 1.0f,
+            g_screen_edge_arrows.alpha = std::max( 0.0f, std::min( 1.0f,
                                             static_cast<float>( arrows.get_float( "alpha", g_screen_edge_arrows.alpha ) ) ) );
             g_screen_edge_arrows.scale = std::max( 0.5f, std::min( 2.0f,
                                             static_cast<float>( arrows.get_float( "scale", g_screen_edge_arrows.scale ) ) ) );
@@ -3090,32 +3096,49 @@ void draw_minimap()
 
     if( g_detail && frame >= 7.0f * s ) {
         avatar &u = get_avatar();
+        struct lens_field {
+            std::string label;
+            std::string value;
+        };
+        struct lens_line {
+            std::vector<lens_field> fields;
+        };
         const std::string place = overmap_buffer.ter( u.pos_abs_omt() )->get_name( om_vision_level::full );
-        std::vector<std::pair<std::string, std::string>> lines;
-        lines.emplace_back( t( "Place" ), utf8_truncate( place, 28 ) );
         const std::string wind = hud_widget_text( widget_var::wind_text );
-        if( !wind.empty() ) {
-            lines.emplace_back( t( "Wind" ), utf8_truncate( wind, 24 ) );
-        }
-        lines.emplace_back( t( "Light" ), string_format( "%d", static_cast<int>( g->natural_light_level( u.posz() ) ) ) );
+        const std::string light = string_format( "%d", static_cast<int>( g->natural_light_level( u.posz() ) ) );
         const std::string moon = hud_moon_phase();
-        if( !moon.empty() ) {
-            lines.emplace_back( t( "Moon phase" ), moon );
-        }
-        
         const std::string territory = hud_widget_text( widget_var::faction_territory );
-        if( !territory.empty() ) {
-            lines.emplace_back( t( "Territory" ), utf8_truncate( territory, 28 ) );
-        }
         const std::string overmap = hud_widget_text( widget_var::overmap_loc_text );
-        if( !overmap.empty() ) {
-            lines.emplace_back( t( "Coordinates" ), utf8_truncate( overmap, 28 ) );
-        }
+        std::string fuel;
         if( u.in_vehicle ) {
-            const std::string fuel = hud_widget_text( widget_var::veh_fuel_text );
-            if( !fuel.empty() ) {
-                lines.emplace_back( t( "Vehicle" ), utf8_truncate( fuel, 28 ) );
-            }
+            fuel = hud_widget_text( widget_var::veh_fuel_text );
+        }
+        std::vector<lens_line> lines;
+        lens_line location;
+        location.fields.push_back( { t( "Place" ), place } );
+        if( !territory.empty() ) {
+            location.fields.push_back( { t( "Territory" ), territory } );
+        }
+        lines.push_back( std::move( location ) );
+        lens_line sky;
+        sky.fields.push_back( { t( "Light" ), light } );
+        if( !moon.empty() ) {
+            sky.fields.push_back( { t( "Moon phase" ), moon } );
+        }
+        lines.push_back( std::move( sky ) );
+        const auto push_single = [&]( const char *label, const std::string & value ) {
+            lens_line line;
+            line.fields.push_back( { t( label ), value } );
+            lines.push_back( std::move( line ) );
+        };
+        if( !wind.empty() ) {
+            push_single( "Wind", wind );
+        }
+        if( !overmap.empty() ) {
+            push_single( "Coordinates", overmap );
+        }
+        if( !fuel.empty() ) {
+            push_single( "Vehicle", fuel );
         }
         if( !lines.empty() ) {
             const float font_size = s * 0.60f;
@@ -3135,14 +3158,34 @@ void draw_minimap()
             const float panel_bottom = panel.y + panel_h;
             dl->AddRectFilled( panel, ImVec2( p0.x + w, p0.y + h ), IM_COL32( 8, 8, 8, 218 ), 2.0f );
             dl->PushClipRect( panel, ImVec2( p0.x + w, p0.y + h ), true );
+            const auto text_w = [&]( const std::string & text ) {
+                return font->CalcTextSizeA( font_size, 10000.0f, 0.0f, text.c_str() ).x;
+            };
+            const float right = panel.x + w - 4.0f;
             for( int i = 0; i < shown; ++i ) {
-                const ImVec2 pos( panel.x + 5.0f, panel.y + 4.0f + i * line_h );
-                const float label_w = font->CalcTextSizeA( font_size, 10000.0f, 0.0f,
-                                       ( lines[i].first + ":" ).c_str() ).x;
-                dl->AddText( font, font_size, pos, IM_COL32( 150, 150, 150, 235 ),
-                             ( lines[i].first + ":" ).c_str() );
-                dl->AddText( font, font_size, ImVec2( pos.x + label_w + 5.0f, pos.y ),
-                             IM_COL32( 232, 232, 232, 240 ), lines[i].second.c_str() );
+                const float y = panel.y + 4.0f + i * line_h;
+                const lens_line &line = lines[i];
+                float x = panel.x + 5.0f;
+                for( size_t f = 0; f < line.fields.size(); ++f ) {
+                    const lens_field &field = line.fields[f];
+                    const std::string label = field.label + ":";
+                    const float label_w = text_w( label );
+                    if( x + label_w + 5.0f > right ) {
+                        break;
+                    }
+                    dl->AddText( font, font_size, ImVec2( x, y ), IM_COL32( 150, 150, 150, 235 ),
+                                 label.c_str() );
+                    x += label_w + 5.0f;
+                    float value_max = right - x;
+                    if( f + 1 < line.fields.size() ) {
+                        value_max -= text_w( line.fields[f + 1].label + ":" ) + 5.0f + 10.0f;
+                        value_max = std::max( 1.0f, value_max );
+                    }
+                    const std::string value = needs_ellipsize( field.value, font_size, value_max );
+                    dl->AddText( font, font_size, ImVec2( x, y ), IM_COL32( 232, 232, 232, 240 ),
+                                 value.c_str() );
+                    x += text_w( value ) + 10.0f;
+                }
             }
             const auto draw_units_row = [&]( const char *label_id,
                                              const std::vector<hud_unit_entry> &segs,
@@ -3229,7 +3272,7 @@ void draw_widget()
     // 不打印 widget 的 id：那是数据标识，不是玩家该看到的东西。
     const std::string text = const_cast<widget *>( found )->layout(
                                        get_avatar(), static_cast<unsigned int>( 11.0f * S() ) );
-    cataimgui::draw_colored_text( text, 11.0f * S() );
+    cataimgui::draw_colored_text( text, std::max( 80.0f, ImGui::GetContentRegionAvail().x ) );
     end_module();
 }
 
@@ -3700,33 +3743,63 @@ std::string tooltip_fmt( const char *label, const char *value_fmt )
     return std::string( t( label ) ) + " " + value_fmt;
 }
 
+// F9 透明度统一口径：滑条显示百分比“透明度”，数值越大越透明；0-100%
+// 全部可用，存储仍沿用 alpha（0 不透明、1 全透明）。这是背景透明度，
+// 拉到 100% 时文字与图标仍会绘制，不会把内容一起隐藏。
+static bool transparency_slider( const char *id, float &alpha, const char *fmt )
+{
+    float transparency = ( 1.0f - alpha ) * 100.0f;
+    if( ImGui::SliderFloat( id, &transparency, 0.0f, 100.0f, fmt ) ) {
+        alpha = std::clamp( 1.0f - transparency / 100.0f, 0.0f, 1.0f );
+        return true;
+    }
+    return false;
+}
+
+// F9 缩放统一用百分比显示，和透明度滑条共用同一套左标签/右滑条布局。
+static bool scale_slider( const char *id, float &scale, float min_scale, float max_scale )
+{
+    float pct = scale * 100.0f;
+    ImGui::SetNextItemWidth( -1.0f );
+    if( ImGui::SliderFloat( id, &pct, min_scale * 100.0f, max_scale * 100.0f, "%.0f%%" ) ) {
+        scale = std::clamp( pct / 100.0f, min_scale, max_scale );
+        return true;
+    }
+    return false;
+}
+
 // F9 → Tooltip 页：常驻/透镜两档的透明度、宽度、高度，每列模块数与模块顺序。
 void draw_tooltip_tab()
 {
-    ImGui::TextUnformatted( t( "Opacity" ) );
+    bool changed = false;
+    changed |= ImGui::Checkbox( t( "Show" ), &g_tooltip.enabled );
+    ImGui::TextUnformatted( t( "Transparency" ) );
+    ImGui::SameLine( 4.8f * S() );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##alpha_normal", &g_tooltip.alpha_normal, 0.2f, 1.0f,
-                        tooltip_fmt( "idle", "%.2f" ).c_str() );
+    changed |= transparency_slider( "##alpha_normal", g_tooltip.alpha_normal,
+                                    tooltip_fmt( "idle", "%.0f%%" ).c_str() );
+    ImGui::TextUnformatted( t( "Transparency" ) );
+    ImGui::SameLine( 4.8f * S() );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##alpha_lens", &g_tooltip.alpha_lens, 0.2f, 1.0f,
-                        tooltip_fmt( "lens", "%.2f" ).c_str() );
+    changed |= transparency_slider( "##alpha_lens", g_tooltip.alpha_lens,
+                                    tooltip_fmt( "lens", "%.0f%%" ).c_str() );
     ImGui::TextUnformatted( t( "Width (px)" ) );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##width_normal", &g_tooltip.width_normal, 200.0f, 1400.0f,
-                        tooltip_fmt( "idle", "%.0f" ).c_str() );
+    changed |= ImGui::SliderFloat( "##width_normal", &g_tooltip.width_normal, 200.0f, 1400.0f,
+                                   tooltip_fmt( "idle", "%.0f" ).c_str() );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##width_lens", &g_tooltip.width_lens, 200.0f, 1400.0f,
-                        tooltip_fmt( "lens", "%.0f" ).c_str() );
+    changed |= ImGui::SliderFloat( "##width_lens", &g_tooltip.width_lens, 200.0f, 1400.0f,
+                                   tooltip_fmt( "lens", "%.0f" ).c_str() );
     ImGui::TextUnformatted( t( "Height (share of screen)" ) );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##height_normal", &g_tooltip.height_normal, 0.2f, 0.9f,
-                        tooltip_fmt( "idle", "%.2f" ).c_str() );
+    changed |= ImGui::SliderFloat( "##height_normal", &g_tooltip.height_normal, 0.2f, 0.9f,
+                                   tooltip_fmt( "idle", "%.2f" ).c_str() );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderFloat( "##height_lens", &g_tooltip.height_lens, 0.2f, 0.9f,
-                        tooltip_fmt( "lens", "%.2f" ).c_str() );
+    changed |= ImGui::SliderFloat( "##height_lens", &g_tooltip.height_lens, 0.2f, 0.9f,
+                                   tooltip_fmt( "lens", "%.2f" ).c_str() );
     ImGui::TextUnformatted( t( "Modules per column" ) );
     ImGui::SetNextItemWidth( -1.0f );
-    ImGui::SliderInt( "##blocks_per_column", &g_tooltip.blocks_per_column, 1, 4 );
+    changed |= ImGui::SliderInt( "##blocks_per_column", &g_tooltip.blocks_per_column, 1, 4 );
 
     ImGui::Separator();
     ImGui::TextUnformatted( t( "Module order" ) );
@@ -3734,23 +3807,39 @@ void draw_tooltip_tab()
         ImGui::PushID( static_cast<int>( i ) );
         if( ImGui::Button( "^##up" ) && i > 0 ) {
             std::swap( g_tooltip_order[i - 1], g_tooltip_order[i] );
+            changed = true;
         }
         ImGui::SameLine();
         if( ImGui::Button( "v##down" ) && i + 1 < g_tooltip_order.size() ) {
             std::swap( g_tooltip_order[i + 1], g_tooltip_order[i] );
+            changed = true;
         }
         ImGui::SameLine();
         ImGui::TextUnformatted( t( tooltip_block_label( g_tooltip_order[i] ) ) );
         ImGui::PopID();
     }
+    if( changed ) {
+        g_layout_dirty = true;
+        g_hud_dirty = true;
+    }
 }
 void draw_screen_edge_arrow_tab()
 {
-    ImGui::TextWrapped( "%s", t( "Visible creatures outside the view get a coloured arrow at the screen edge." ) );
-    g_hud_dirty |= ImGui::Checkbox( t( "Show screen-edge arrows" ), &g_screen_edge_arrows.enabled );
-    ImGui::SliderFloat( t( "Opacity" ), &g_screen_edge_arrows.alpha, 0.2f, 1.0f, "%.2f" );
-    ImGui::SliderFloat( t( "Scale" ), &g_screen_edge_arrows.scale, 0.5f, 2.0f, "%.2f" );
+    bool changed = false;
+    changed |= ImGui::Checkbox( t( "Show" ), &g_screen_edge_arrows.enabled );
+    ImGui::TextWrapped( "%s", t( "Visible creatures outside the view get a coloured arrow on a ring around the screen centre." ) );
+    ImGui::TextUnformatted( t( "Transparency" ) );
+    ImGui::SameLine( 4.8f * S() );
+    ImGui::SetNextItemWidth( -1.0f );
+    changed |= transparency_slider( "##alpha", g_screen_edge_arrows.alpha, "%.0f%%" );
+    ImGui::TextUnformatted( t( "Scale" ) );
+    ImGui::SameLine( 4.8f * S() );
+    changed |= scale_slider( "##scale", g_screen_edge_arrows.scale, 0.5f, 2.0f );
     ImGui::TextWrapped( "%s", t( "White: neutral, red: hostile, green: friendly." ) );
+    if( changed ) {
+        g_layout_dirty = true;
+        g_hud_dirty = true;
+    }
 }
 
 void draw_edit_window()
@@ -3814,17 +3903,25 @@ void draw_edit_window()
         }
         if( ImGui::BeginTabItem( t( "Hotbar" ) ) ) {
             ImGui::BeginChild( "##hotbar_tab", ImVec2( 0.0f, 0.0f ), false );
+            bool changed = false;
+            if( ImGui::Checkbox( t( "Show" ), &g_hotbar_visible ) ) {
+                if( !g_hotbar_visible ) {
+                    g_hotbar_edit = -1;
+                }
+                changed = true;
+            }
             ImGui::TextWrapped( "%s", t( "Bind items from the inventory item menu; right-click a slot to pick how it is used." ) );
-            ImGui::SliderFloat( t( "Opacity" ), &g_hotbar_alpha, 0.2f, 1.0f, "%.2f" );
-            ImGui::SliderFloat( t( "Scale" ), &g_hotbar_scale, 0.6f, 1.6f, "%.2f" );
-            g_layout_dirty = true;
-            ImGui::EndChild();
-            ImGui::EndTabItem();
-        }
-        if( ImGui::BeginTabItem( t( "Layout" ) ) ) {
-            ImGui::BeginChild( "##layout_tab", ImVec2( 0.0f, 0.0f ), false );
-            // 原版侧栏在现代 UI 下已强制停用（docs/34 §5.4），这里不再给开关，只说明怎么拿回来。
-            ImGui::TextWrapped( "%s", t( "The classic sidebar is off while the modern UI is on. Turn the option off to get it back." ) );
+            ImGui::TextUnformatted( t( "Transparency" ) );
+            ImGui::SameLine( 4.8f * S() );
+            ImGui::SetNextItemWidth( -1.0f );
+            changed |= transparency_slider( "##hotbar_alpha", g_hotbar_alpha, "%.0f%%" );
+            ImGui::TextUnformatted( t( "Scale" ) );
+            ImGui::SameLine( 4.8f * S() );
+            changed |= scale_slider( "##hotbar_scale", g_hotbar_scale, 0.6f, 1.6f );
+            if( changed ) {
+                g_layout_dirty = true;
+                g_hud_dirty = true;
+            }
             ImGui::EndChild();
             ImGui::EndTabItem();
         }
@@ -4020,7 +4117,7 @@ void build_tooltip_blocks( const tripoint_bub_ms &cell, int cols, int max_rows, 
 void draw_hover_tooltip()
 {
     g_tooltip_rect_valid = false;
-    if( !ui_shell::enabled() ) {
+    if( !ui_shell::enabled() || !g_tooltip.enabled ) {
         return;
     }
     g_hover_blocked = hud_hover_blocked();
@@ -4845,14 +4942,25 @@ void draw_screen_edge_arrows()
     const float th = static_cast<float>( std::max( 1, tilecontext->get_tile_height() ) );
     const float scale = std::clamp( g_screen_edge_arrows.scale, 0.5f, 2.0f );
     const int alpha = std::clamp( static_cast<int>( g_screen_edge_arrows.alpha * 255.0f ), 0, 255 );
-    const float edge = std::max( 6.0f, 16.0f * scale );
     const float cx = d.x * 0.5f;
     const float cy = d.y * 0.5f;
-    const float size = 14.0f * scale;
-    const float half = 6.0f * scale;
+    // 箭头画在以屏幕中心为圆心、直径约等于 0.9 个屏高的圆上，而不是贴屏幕
+    // 边框：玩家视线集中在角色附近，圆环比四边更容易被看到。快捷栏占着顶部
+    // 中央时，把圆环再收一点，保证正上方的箭头落在快捷栏下方；快捷栏隐藏时
+    // 恢复 0.45 倍屏高，避免缩得太小而圈住角色、挡住视野。
+    float radius = d.y * 0.45f;
+    if( g_hotbar_visible ) {
+        const float hb_scale = std::clamp( g_hotbar_scale, 0.6f, 1.6f );
+        const float hb_cell = std::round( S0() * 2.1f * hb_scale );
+        const float hb_bottom = 4.0f + hb_cell;
+        radius = std::min( radius, cy - hb_bottom - 8.0f );
+    }
+    radius = std::max( 1.0f, radius );
+    const float size = 28.0f * scale;
+    const float half = 12.0f * scale;
     const float eps = 0.001f;
     avatar &u = get_avatar();
-    // 画在最前层：屏幕边缘往往正是 HUD 模块所在，画在背景层会被模块吃掉。
+    // 画在最前层：圆环上可能压着 HUD 模块，画在背景层会被模块吃掉。
     ImDrawList *dl = ImGui::GetForegroundDrawList();
     for( Creature &critter : g->all_creatures() ) {
         if( &critter == &u || critter.is_dead_state() ||
@@ -4872,26 +4980,11 @@ void draw_screen_edge_arrows()
         if( std::fabs( vx ) < eps && std::fabs( vy ) < eps ) {
             continue;
         }
-        // 从屏幕中心向目标连线，取它与内缩屏幕边框的交点作为箭尖。
-        float t = 1.0e9f;
-        if( vx > eps ) {
-            t = std::min( t, ( d.x - edge - cx ) / vx );
-        } else if( vx < -eps ) {
-            t = std::min( t, ( edge - cx ) / vx );
-        }
-        if( vy > eps ) {
-            t = std::min( t, ( d.y - edge - cy ) / vy );
-        } else if( vy < -eps ) {
-            t = std::min( t, ( edge - cy ) / vy );
-        }
-        if( t <= 0.0f || t >= 1.0e8f || t > 1.0f ) {
-            continue;
-        }
-        const float ex = cx + vx * t;
-        const float ey = cy + vy * t;
         const float len = std::sqrt( vx * vx + vy * vy );
         const float ux = vx / len;
         const float uy = vy / len;
+        const float ex = cx + ux * radius;
+        const float ey = cy + uy * radius;
         const ImVec2 tip( ex, ey );
         const ImVec2 base( ex - ux * size, ey - uy * size );
         const ImVec2 perp( -uy * half, ux * half );
@@ -5337,7 +5430,7 @@ bool hotbar_in_rect( float x, float y, const std::array<float, 4> &r )
 
 bool hotbar_hover_blocked()
 {
-    if( !ui_shell::enabled() || ui_shell::shell_open() ) {
+    if( !g_hotbar_visible || !ui_shell::enabled() || ui_shell::shell_open() ) {
         return false;
     }
     const ImVec2 p = ImGui::GetIO().MousePos;
@@ -5433,6 +5526,12 @@ namespace
 {
 void draw_hotbar()
 {
+    if( !g_hotbar_visible ) {
+        g_hotbar_bar_rect = { { 0.0f, 0.0f, 0.0f, 0.0f } };
+        g_hotbar_editor_rect = { { 0.0f, 0.0f, 0.0f, 0.0f } };
+        g_hotbar_edit = -1;
+        return;
+    }
     hotbar_load();
     const ImVec2 disp = ImGui::GetIO().DisplaySize;
     const float scale = std::clamp( g_hotbar_scale, 0.6f, 1.6f );
@@ -5471,7 +5570,7 @@ void draw_hotbar()
                   ImGuiWindowFlags_NoInputs | ImGuiWindowFlags_NoBringToFrontOnFocus );
     ImDrawList *dl = ImGui::GetWindowDrawList();
 
-    const float alpha = std::clamp( g_hotbar_alpha, 0.2f, 1.0f );
+    const float alpha = std::clamp( g_hotbar_alpha, 0.0f, 1.0f );
     const ImU32 bg_normal = ImGui::GetColorU32( ImVec4( 0.08f, 0.08f, 0.09f, alpha ) );
     const ImU32 bg_hover = ImGui::GetColorU32( ImVec4( 0.16f, 0.16f, 0.18f, std::min( 1.0f, alpha + 0.1f ) ) );
     const ImU32 edge_normal = ImGui::GetColorU32( ImVec4( 0.42f, 0.42f, 0.45f, 0.85f ) );
@@ -5655,10 +5754,48 @@ bool hud_request_tooltip_redraw()
     }
     static bool last_lens = false;
     const bool lens = ImGui::IsKeyDown( ImGuiKey_Tab );
-    if( lens == last_lens ) {
+    if( lens != last_lens ) {
+        last_lens = lens;
+        g->invalidate_main_ui_adaptor();
+        return true;
+    }
+    // 光标停住后补一趟整屏重绘：连续移动时 touch_hover_live() 只在
+    // handle_mouseview() 入口调用，300ms 租约会在移动途中过期；停下后若只等
+    // 回合超时再重绘，浮层要等约半秒才出现（Tab 因为直接触发重绘所以不延迟）。
+    // 这里在指针静止一小段时间后刷新租约并申请一次重绘；每次停住只申请一次，
+    // 浮层已经显示或指针还在动时都不申请。
+    if( g_edit || ui_shell::shot_page().has_value() || !ui_shell::hover_waiting() ) {
         return false;
     }
-    last_lens = lens;
+    static int last_x = 0;
+    static int last_y = 0;
+    static uint32_t last_move = 0;
+    static bool requested = false;
+    int mx = 0;
+    int my = 0;
+    const Uint32 buttons = SDL_GetMouseState( &mx, &my );
+    const uint32_t now = SDL_GetTicks();
+    if( mx != last_x || my != last_y ) {
+        last_x = mx;
+        last_y = my;
+        last_move = now;
+        requested = false;
+        return false;
+    }
+    if( ( buttons & SDL_BUTTON_LMASK ) != 0 || ui_shell::hover_blocked() ) {
+        requested = false;
+        return false;
+    }
+    if( ui_shell::tooltip_visible() ) {
+        requested = false;
+        return false;
+    }
+    constexpr uint32_t stop_debounce_ms = 40;
+    if( requested || now - last_move < stop_debounce_ms ) {
+        return false;
+    }
+    requested = true;
+    ui_shell::touch_hover_live();
     g->invalidate_main_ui_adaptor();
     return true;
 }

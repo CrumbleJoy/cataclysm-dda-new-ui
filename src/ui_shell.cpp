@@ -12,6 +12,7 @@ namespace
 {
 std::optional<tripoint_bub_ms> g_hover_tile;
 std::optional<tripoint_bub_ms> g_pending_aim;
+bool g_hover_waiting = false;
 std::optional<ui_shell::shot_page_data> g_shot_page;
 std::optional<ui_shell::shot_detail_data> g_shot_detail_data;
 std::optional<int> g_shot_command;
@@ -33,6 +34,16 @@ namespace ui_shell
 void set_hover_tile( const std::optional<tripoint_bub_ms> &cell )
 {
     g_hover_tile = cell;
+}
+
+void set_hover_waiting( bool waiting )
+{
+    g_hover_waiting = waiting;
+}
+
+bool hover_waiting()
+{
+    return g_hover_waiting;
 }
 
 void set_pending_aim( const tripoint_bub_ms &cell )

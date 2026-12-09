@@ -44,8 +44,10 @@ src/mouse_button_capture.h    鼠标捕获辅助
 覆盖的页面与交互：背包、人物、制作、建造、地图、任务、派系、帮助、载具总览；
 世界层侧边栏/HUD、悬停 tooltip、Tab 透镜、鼠标拖拽视野、右键菜单、键位页，以及
 `USE_MODERN_UI_SHELL` 总开关。页面切换用 Tab / Shift+Tab；关闭总开关时回退原版界面。
-F9 另有 **Arrows** 页：给屏幕外但仍可见的生物在屏幕边缘画方向箭头（敌对红、友好绿、其余白），
-可调总开关、透明度与缩放；参数存 `config/hud_probe.json` 的 `offscreen_arrows`。
+F9 另有 **Arrows** 页：给屏幕外但仍可见的生物在屏幕中心圆环（直径约 0.9 屏高）上画方向箭头
+（敌对红、友好绿、其余白）；快捷栏可见时圆环收缩避让。Tooltip/Arrows/Hotbar 三页都有 Show
+开关，透明度统一为 0–100%（数值越大越透明），缩放统一为百分比；参数存 `config/hud_probe.json`
+的 `tooltip` / `offscreen_arrows` / `hotbar_*`。
 
 ### 2.2 引擎接线（修改 61 个）
 
@@ -76,7 +78,8 @@ F9 另有 **Arrows** 页：给屏幕外但仍可见的生物在屏幕边缘画�
 
 - `Makefile`：MSYS2 下改用 SDL2 系列 DLL 导入库，补 WebP/AVIF/JXL 依赖；上游 Makefile
   在 MSYS2 下会因静态 `SDL2_image`/`SDL2_mixer` 链接失败。
-- `build-msys2.sh`：本仓库的一键构建脚本（`LOCALIZE=0`，因为仓库不带全量 `lang/`）。
+- `build-msys2.sh`：本仓库的一键构建脚本。用 `LOCALIZE=1 LANGUAGES=` 保留运行时
+  gettext（发布包自带 `lang/`），但不在这里编译全量翻译，因此仓库可以不带 `lang/`。
 
 ## 3. 不包含什么
 
@@ -96,10 +99,10 @@ F9 另有 **Arrows** 页：给屏幕外但仍可见的生物在屏幕边缘画�
 ```bash
 ./build-msys2.sh
 # 或
-make MSYS2=1 TILES=1 SOUND=1 RELEASE=1 LOCALIZE=0 LANGUAGES=zh_CN \
+make MSYS2=1 TILES=1 SOUND=1 RELEASE=1 LOCALIZE=1 LANGUAGES= \
   BACKTRACE=0 ASTYLE=0 LINTJSON=0 RUNTESTS=0 CCACHE=1 \
   WARNINGS='-Wall -Wextra -Wno-error' VERSION='0.I-1_7b2efa5' \
-  LD='g++ -fuse-ld=lld' -j16
+  LD='g++ -fuse-ld=lld' -j16 cataclysm-tiles.exe
 ```
 
 产物为 `cataclysm-tiles.exe`。通用编译说明见上游仓库的

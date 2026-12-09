@@ -151,6 +151,10 @@ std::optional<shot_page_data> shot_page();
 /** Mark that the world input loop still owns the hover; a modal that runs its own
  *  loop never calls this, which is what hides the tooltip behind menus. */
 void touch_hover_live();
+/** True only while game::handle_mouseview() is blocked in its input call.  The
+ *  idle pump uses this to avoid reviving the tooltip while a menu polls input. */
+void set_hover_waiting( bool waiting );
+bool hover_waiting();
 /** True while the world loop has checked in recently (short lease, not one-shot:
  *  a single input iteration can issue several HUD passes). */
 bool hover_live();

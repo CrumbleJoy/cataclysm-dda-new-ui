@@ -1,6 +1,7 @@
 #include "cata_imgui.h"
 
 #include <algorithm>
+#include <limits>
 
 #define IMGUI_DEFINE_MATH_OPERATORS
 #include <imgui/imgui.h>
@@ -17,6 +18,7 @@
 #include "path_info.h"
 #include "system_locale.h"
 #include "ui_manager.h"
+#include "unicode.h"
 #include "input_context.h"
 
 static ImGuiKey cata_key_to_imgui( int cata_key );
@@ -798,6 +800,201 @@ void cataimgui::set_scroll( scroll &s )
     s = scroll::none;
 }
 
+// cata_imgui: pixel-accurate folding (inserted by patch_src.py)
+namespace
+{
+struct cata_pixel_glyph
+{
+    size_t start = 0;
+    size_t end = 0;
+    bool break_after = false;
+    bool closing_punct = false;
+    float width = 0.0f;
+};
+
+bool cata_tag_starts_at( size_t pos, const std::vector<size_t> &tag_positions )
+{
+    return std::find( tag_positions.begin(), tag_positions.end(), pos ) != tag_positions.end();
+}
+
+// 行首禁排的收尾标点（UTF-8）。glyph 是已经切好的单个 UTF-8 字符。
+bool cata_is_closing_punct( const std::string &glyph )
+{
+    static const char *const puncts[] = {
+        "\xE3\x80\x82", // 。
+        "\xEF\xBC\x8C", // ，
+        "\xE3\x80\x81", // 、
+        "\xEF\xBC\x81", // ！
+        "\xEF\xBC\x9F", // ？
+        "\xEF\xBC\x9B", // ；
+        "\xEF\xBC\x9A", // ：
+        "\xEF\xBC\x89", // ）
+        "\xE3\x80\x91", // 】
+        "\xE3\x80\x8D", // 」
+        "\xE3\x80\x8F", // 』
+        "\xE2\x80\xA6", // …
+    };
+    for( const char *p : puncts ) {
+        if( glyph == p ) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// 把一行彩色文本按实际字体像素宽度折行；颜色标签只跳过、不占宽度。
+// 断点优先落在空格或 CJK/emoji 之后，避免把拉丁词从中间劈开。
+std::string word_rewrap_pixels( const std::string &in, float width )
+{
+    if( width <= 0.0f || in.empty() ) {
+        return in;
+    }
+    const std::vector<size_t> tag_positions = get_tag_positions( in );
+    std::vector<cata_pixel_glyph> glyphs;
+    for( size_t j = 0; j < in.size(); ) {
+        if( in[j] == '<' && cata_tag_starts_at( j, tag_positions ) ) {
+            const size_t tag_end = in.find( '>', j );
+            j = tag_end == std::string::npos ? in.size() : tag_end + 1;
+            continue;
+        }
+        // UTF8_getch() 的第二个参数是“剩余字节数”，调用后会被减去实际
+        // 消耗的字节；不能把返回后的值直接当字长用。分别记录调用前后的
+        // 剩余数，差值才是这个字符占的字节数。
+        const size_t remaining = in.size() - j;
+        int left = static_cast<int>( remaining );
+        const char *ptr = in.c_str() + j;
+        const uint32_t uc = UTF8_getch( &ptr, &left );
+        size_t len = remaining - static_cast<size_t>( std::max( 0, left ) );
+        if( len == 0 || j + len > in.size() ) {
+            len = 1;
+        }
+        const std::string glyph = in.substr( j, len );
+        const float glyph_width = std::max( 1.0f, ImGui::CalcTextSize( glyph.c_str() ).x );
+        const bool break_after = uc == ' ' || uc == '\t' || is_cjk_or_emoji( uc );
+        glyphs.push_back( { j, j + len, break_after, cata_is_closing_punct( glyph ), glyph_width } );
+        j += len;
+    }
+    if( glyphs.empty() ) {
+        return in;
+    }
+    std::string out;
+    size_t line_start = 0;
+    size_t segment_start = 0;
+    while( line_start < glyphs.size() ) {
+        float line_width = 0.0f;
+        size_t line_end = line_start;
+        size_t last_break = line_start;
+        while( line_end < glyphs.size() ) {
+            const float next_width = line_width + glyphs[line_end].width;
+            if( line_end > line_start && next_width > width ) {
+                break;
+            }
+            line_width = next_width;
+            ++line_end;
+            if( glyphs[line_end - 1].break_after ) {
+                last_break = line_end;
+            }
+        }
+        if( line_end == line_start ) {
+            line_end = line_start + 1;
+        }
+        size_t break_end = line_end;
+        if( line_end < glyphs.size() && last_break > line_start ) {
+            break_end = last_break;
+        }
+        // 收尾标点不该排到下一行行首（窄宽度下经常只剩一个「。」独占一行）。
+        // 断点正好落在标点前时，把标点前一个字一起下移，行内少一个字即可。
+        while( break_end < glyphs.size() && break_end > line_start + 1 &&
+               glyphs[break_end].closing_punct ) {
+            --break_end;
+        }
+        const size_t end_byte = glyphs[break_end - 1].end;
+        out += in.substr( segment_start, end_byte - segment_start );
+        if( break_end < glyphs.size() ) {
+            out += '\n';
+        }
+        segment_start = end_byte;
+        line_start = break_end;
+    }
+    if( segment_start < in.size() ) {
+        out += in.substr( segment_start );
+    }
+    return out;
+}
+
+// 与 foldstring 相同的标签闭合/重开逻辑，只是折行宽度按像素计算。
+std::vector<std::string> foldstring_by_pixels( const std::string &str, float width )
+{
+    std::vector<std::string> lines;
+    std::vector<std::string> tags;
+    size_t start = 0;
+    while( true ) {
+        const size_t end = str.find( '\n', start );
+        const std::string strline = str.substr( start, end == std::string::npos ?
+                                                std::string::npos : end - start );
+        if( strline.empty() ) {
+            lines.emplace_back();
+        } else {
+            const std::string wrapped = word_rewrap_pixels( strline, width );
+            size_t wstart = 0;
+            while( true ) {
+                const size_t wend = wrapped.find( '\n', wstart );
+                const std::string rawwline = wrapped.substr( wstart, wend == std::string::npos ?
+                        std::string::npos : wend - wstart );
+                std::string wline = rawwline;
+                if( !tags.empty() ) {
+                    std::string swline;
+                    for( const std::string &tag : tags ) {
+                        swline += tag;
+                    }
+                    swline += wline;
+                    wline = swline;
+                }
+                const std::vector<size_t> tags_pos = get_tag_positions( rawwline );
+                for( const size_t tag_pos : tags_pos ) {
+                    if( tag_pos + 1 < rawwline.size() && rawwline[tag_pos + 1] == '/' ) {
+                        if( !tags.empty() ) {
+                            tags.pop_back();
+                        }
+                    } else {
+                        const size_t tag_end = rawwline.find( '>', tag_pos );
+                        if( tag_end != std::string::npos ) {
+                            tags.emplace_back( rawwline.substr( tag_pos, tag_end + 1 - tag_pos ) );
+                        }
+                    }
+                }
+                if( !tags.empty() ) {
+                    std::string swline;
+                    swline += wline;
+                    for( auto it = tags.rbegin(); it != tags.rend(); ++it ) {
+                        swline += "</color>";
+                    }
+                    wline = swline;
+                }
+                lines.emplace_back( wline );
+                if( wend == std::string::npos ) {
+                    break;
+                }
+                wstart = wend + 1;
+                if( wstart >= wrapped.size() ) {
+                    lines.emplace_back();
+                    break;
+                }
+            }
+        }
+        if( end == std::string::npos ) {
+            break;
+        }
+        start = end + 1;
+        if( start >= str.size() ) {
+            lines.emplace_back();
+            break;
+        }
+    }
+    return lines;
+}
+} // namespace
+
 void cataimgui::draw_colored_text( const std::string &original_text, const nc_color &color,
                                    float wrap_width, bool *is_selected, bool *is_focused, bool *is_hovered )
 {
@@ -828,24 +1025,20 @@ void cataimgui::draw_colored_text( const std::string &original_text,
     int startColorStackCount = GImGui->ColorStack.Size;
     ImGuiID itemId = GImGui->CurrentWindow->IDStack.back();
 
-    size_t chars_per_line = size_t( wrap_width );
-    if( chars_per_line == 0 ) {
-        chars_per_line = SIZE_MAX;
+    std::vector<std::string> folded_msg;
+    if( wrap_width > 0.0f ) {
+        // 真按当前字体像素宽度折行：断点落在窗口实际可用宽度上，不再用
+        // “一行多少个字符”的估算。窗口变宽、换字号都会自动跟随。
+        folded_msg = foldstring_by_pixels( text, wrap_width );
+    } else {
+        folded_msg = foldstring( text, std::numeric_limits<int>::max() );
     }
-#ifndef TUI
-    // foldstring counts display cells (a CJK glyph is two cells), while the
-    // wrap width is in pixels.  Dividing by the space width under-counted CJK
-    // text because a space is narrower than a normal glyph, so the right side
-    // of Chinese paragraphs ran past the window.  Use a full-width reference
-    // glyph instead, and keep a small safety margin for proportional fonts.
-    const float narrow_width = ImGui::CalcTextSize( "M" ).x;
-    const float wide_width = ImGui::CalcTextSize( "国" ).x * 0.5f;
-    const float char_width = std::max( 1.0f, std::max( narrow_width, wide_width ) );
-    chars_per_line = size_t( std::max( 1.0f, wrap_width - 8.0f ) / char_width );
-#endif
-    std::vector<std::string> folded_msg = foldstring( text, chars_per_line );
 
     for( const std::string &line : folded_msg ) {
+        if( line.empty() ) {
+            ImGui::NewLine();
+            continue;
+        }
         const auto color_segments = split_by_color( line );
         if( is_selected != nullptr ) {
             ImGui::Selectable( "", is_selected );

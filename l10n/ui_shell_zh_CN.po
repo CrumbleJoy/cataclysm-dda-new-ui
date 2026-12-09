@@ -2912,10 +2912,6 @@ msgid "Reset layout"
 msgstr "重置布局"
 
 msgctxt "ui_shell"
-msgid "Hide classic sidebar"
-msgstr "隐藏原版侧边栏"
-
-msgctxt "ui_shell"
 msgid "Done"
 msgstr "完成"
 
@@ -3851,20 +3847,12 @@ msgid "Arrows"
 msgstr "箭头"
 
 msgctxt "ui_shell"
-msgid "Show screen-edge arrows"
-msgstr "显示屏幕边缘箭头"
-
-msgctxt "ui_shell"
-msgid "Visible creatures outside the view get a coloured arrow at the screen edge."
-msgstr "视野外但仍可见的生物会在屏幕边缘显示彩色箭头。"
+msgid "Visible creatures outside the view get a coloured arrow on a ring around the screen centre."
+msgstr "视野外但仍可见的生物会在屏幕中心周围的圆环上显示彩色箭头。"
 
 msgctxt "ui_shell"
 msgid "White: neutral, red: hostile, green: friendly."
 msgstr "白色：中立，红色：敌对，绿色：友好。"
-
-msgctxt "ui_shell"
-msgid "Opacity"
-msgstr "透明度"
 
 msgctxt "ui_shell"
 msgid "Width (px)"
@@ -4384,10 +4372,6 @@ msgstr "切换"
 msgctxt "ui_shell"
 msgid "Aim completion"
 msgstr "瞄准完成度"
-
-msgctxt "ui_shell"
-msgid "The classic sidebar is off while the modern UI is on. Turn the option off to get it back."
-msgstr "现代 UI 打开期间原版侧栏停用；关掉总开关即可恢复。"
 
 msgid "Nothing you are wearing or wielding fills that slot, so there is nothing to compare with."
 msgstr "你身上或手里没有占同一部位的东西，没有可比较的对象。"

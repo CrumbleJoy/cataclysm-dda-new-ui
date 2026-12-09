@@ -449,9 +449,19 @@ void draw_help_page_impl()
         load_help_topics();
     }
 
+    const ImGuiStyle &style = ImGui::GetStyle();
+    // 用窗口自身的内容宽度，而不是当前光标处的 GetContentRegionAvail()：
+    // 左栏是全高子窗，SameLine() 之后该值在截图对应的布局下明显偏小
+    // （未逐帧取证），正文于是硬折在窗口中间。窗口内容宽度不受光标历史
+    // 影响，右栏可以一直铺到窗口右缘。
+    float content_w = ImGui::GetWindowSize().x - style.WindowPadding.x * 2.0f;
+    if( ImGui::GetScrollMaxY() > 0.0f ) {
+        content_w -= style.ScrollbarSize;
+    }
+    content_w = std::max( 1.0f, content_w );
     const ImVec2 avail = ImGui::GetContentRegionAvail();
     const float gap = ImGui::GetFontSize() * 0.7f;
-    const float left_w = text_pane_width( avail.x );
+    const float left_w = text_pane_width( content_w );
 
     ImGui::BeginChild( "##help_left", ImVec2( left_w, avail.y ), false,
                        ImGuiWindowFlags_NoScrollbar );
@@ -490,8 +500,9 @@ void draw_help_page_impl()
     }
     // A zero width made the child size itself to its text, which let long
     // Chinese paragraphs escape past the right edge of the window.  Pin the
-    // detail pane to the width that is actually left after the topic column.
-    const float detail_w = std::max( 1.0f, ImGui::GetContentRegionAvail().x );
+    // detail pane to the width that is actually left after the topic column,
+    // measured from the window content edge rather than the cursor.
+    const float detail_w = std::max( 1.0f, content_w - left_w - gap );
     ImGui::BeginChild( "##help_detail", ImVec2( detail_w, avail.y ), false );
     s.reset_detail = false;
     apply_detail_scroll( s.scroll_req, s.scroll_home, s.scroll_end );
@@ -507,7 +518,7 @@ void draw_help_page_impl()
         ImGui::Dummy( ImVec2( 0.0f, ImGui::GetFontSize() * 0.2f ) );
         ImGui::PushStyleColor( ImGuiCol_Text, col4( kText ) );
         cataimgui::draw_colored_text( s.topics[s.sel].second,
-                                      std::max( 80.0f, ImGui::GetContentRegionAvail().x ) );
+                                      std::max( 1.0f, ImGui::GetContentRegionAvail().x ) );
         ImGui::PopStyleColor();
     }
     ImGui::EndChild();
