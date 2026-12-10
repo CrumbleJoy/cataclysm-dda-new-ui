@@ -71,6 +71,15 @@ const char *ui_txt( const char *msgid )
     return pgettext( "ui_shell", msgid );
 }
 
+constexpr int kRailAll = 5;
+
+// A rail entry that is not a category: Favorites, Recent, Hidden and the global
+// all-recipes view.  Their kind doubles as the special-view selector.
+bool rail_is_special( int kind )
+{
+    return kind == 0 || kind == 1 || kind == 2 || kind == kRailAll;
+}
+
 // ------------------------------------------------------------------ colours --
 constexpr ImU32 kLineStrong = IM_COL32( 120, 118, 114, 41 );  // 16 %
 constexpr ImU32 kLineWeak   = IM_COL32( 120, 118, 114, 20 );  //  8 %
@@ -308,7 +317,7 @@ struct craft_cat {
 };
 
 struct rail_entry {
-    int kind = 0;          // 0 favourites, 1 recent, 2 hidden, 3 category, 4 subcategory
+    int kind = 0;          // 0 favourites, 1 recent, 2 hidden, 3 category, 4 subcategory, 5 all
     std::string cat;
     std::string sub;
     std::string label;
@@ -333,16 +342,16 @@ struct detail_line {
     std::string text;      // markup string
     std::string tip;       // optional hover tooltip (markup lines separated by \n)
     std::string icon;      // itype id drawn before the text (item rows)
-    int action = 0;        // 0 none, 1 produce item, 2 consume item, 3 toggle material group
+    int action = 0;        // 0 none, 1 produce item, 2 consume item, 3 toggle material group, 5 provided quality view
     std::string arg;
     bool rule = false;
     bool title = false;
 };
 
 struct craft_view {
-    int kind = 0;          // 1 produce, 2 consume
+    int kind = 0;          // 1 produce, 2 consume, 3 provided tool quality
     std::string label;     // description of the view the crumb jumps to
-    std::string itype;
+    std::string itype;     // item id or quality name, depending on kind
     // Snapshot of the page before the jump, restored when the crumb is popped.
     int prev_kind = 0;
     std::string prev_itype;
@@ -369,7 +378,7 @@ struct craft_state {
     int rail_scroll = 0;
     std::string cat;
     std::string sub;
-    int special = -1;       // 0 favourites, 1 recent, 2 hidden
+    int special = -1;       // 0 favourites, 1 recent, 2 hidden, 5 all
     std::vector<craft_cat> cats;
     std::vector<rail_entry> rail;
 
@@ -411,9 +420,11 @@ struct craft_state {
     ImVec2 hover_tip_mx;
     std::string hover_icon;
 
-    // Availability is computed per recipe once per rebuild; batch changes only
-    // re-evaluate the selected recipe's details, not the whole list (§15.3).
+    // Availability is cached across list rebuilds; it only depends on the
+    // chosen crafter and their inventory, not on the filter/category/sort.
+    // Search keystrokes therefore reuse it instead of re-checking every recipe.
     std::map<const recipe *, avail_info> avail_cache;
+    bool avail_dirty = true;
     // Tileset icons are resolved lazily for visible rows and cache by itype.
     std::map<itype_id, item_icon_info> icons;
 
@@ -487,7 +498,8 @@ void store_craft_widths( float rail_w, float list_w, float detail_w, float inner
 // Recipe-chain navigation.  Each crumb stores the complete page state that was
 // visible before the jump, so "back" returns to the exact category/subcategory,
 // row, filter and scroll offset instead of the category root.
-void push_chain_view( int kind, const std::string &itype, const std::string &label )
+void push_chain_view( int kind, const std::string &itype, const std::string &label,
+                       const std::string &filter = std::string() )
 {
     craft_state &s = cs();
     craft_view v;
@@ -509,9 +521,9 @@ void push_chain_view( int kind, const std::string &itype, const std::string &lab
     v.prev_detail_scroll = s.detail_scroll;
     v.prev_item_scroll = s.item_scroll;
     s.chain.push_back( std::move( v ) );
-    // The jumped-to list starts at the top with no filter; the previous view
-    // keeps its own values in the snapshot above.
-    s.filter.clear();
+    // The jumped-to list starts at the top; the previous view keeps its own
+    // filter in the snapshot above.  A quality view supplies its own filter.
+    s.filter = filter;
     s.list_sel = 0;
     s.list_scroll = 0;
     s.detail_scroll = 0;
@@ -809,6 +821,7 @@ void choose_crafter_at( int i )
     }
     s.crafter = chara;
     s.crafter_open = false;
+    s.avail_dirty = true;
     s.dirty = true;
 }
 
@@ -891,6 +904,21 @@ void build_categories()
     }
 }
 
+bool in_all_catalog( const recipe *r )
+{
+    if( r == nullptr || r->obsolete ) {
+        return false;
+    }
+    const crafting_category_id cid( r->category.str() );
+    if( !cid.is_valid() ) {
+        return true;
+    }
+    const crafting_category &cat = cid.obj();
+    // Wildcard categories hold nested child rows; those are shown through their
+    // parent instead of as separate entries in the all-recipes view.
+    return !cat.is_hidden && !cat.is_wildcard;
+}
+
 std::vector<const recipe *> category_recipes( Character &u, const std::string &cat,
         const std::string &sub )
 {
@@ -907,7 +935,76 @@ std::vector<const recipe *> category_recipes( Character &u, const std::string &c
     return out;
 }
 
-bool matches_filter( const recipe *r, const std::string &qry )
+// Quality names are few; matching a quality once per query avoids repeating the
+// pinyin conversion for every recipe that provides or requires the same quality.
+class quality_query
+{
+    public:
+        explicit quality_query( const std::string &query, bool always_pinyin = false ) :
+            qry( query ), always_pinyin( always_pinyin ) {}
+
+        bool matches( const quality_id &id ) {
+            const auto it = cache.find( id );
+            if( it != cache.end() ) {
+                return it->second;
+            }
+            const auto &qobj = id.obj();
+            const bool hit = always_pinyin ?
+                             ( hub::search_match( qobj.name.translated(), qry ) ||
+                               hub::search_match( id.str(), qry ) ) :
+                             ( lcmatch( qobj.name, qry ) || lcmatch( id.str(), qry ) );
+            cache.emplace( id, hit );
+            return hit;
+        }
+
+    private:
+        std::string qry;
+        bool always_pinyin;
+        std::map<quality_id, bool> cache;
+};
+
+bool result_provides_quality( const recipe *r, quality_query &qq )
+{
+    if( r == nullptr || r->is_nested() ) {
+        return false;
+    }
+    const itype_id &result = r->result();
+    if( result.is_null() ) {
+        return false;
+    }
+    const itype *result_type = item::find_type( result );
+    if( result_type == nullptr ) {
+        return false;
+    }
+    for( const auto &q : result_type->qualities ) {
+        if( qq.matches( q.first ) ) {
+            return true;
+        }
+    }
+    for( const auto &q : result_type->charged_qualities ) {
+        if( qq.matches( q.first ) ) {
+            return true;
+        }
+    }
+    return false;
+}
+
+bool recipe_requires_quality( const recipe *r, quality_query &qq )
+{
+    if( r == nullptr ) {
+        return false;
+    }
+    for( const auto &group : r->simple_requirements().get_qualities() ) {
+        for( const quality_requirement &q : group ) {
+            if( qq.matches( q.type ) ) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
+bool matches_filter( const recipe *r, const std::string &qry, quality_query &qq )
 {
     if( qry.empty() ) {
         return true;
@@ -922,7 +1019,10 @@ bool matches_filter( const recipe *r, const std::string &qry )
     if( !result.is_null() && hub::search_match( result.str(), qry ) ) {
         return true;
     }
-    return false;
+    // Plain text matches the tool qualities the RESULT provides (vanilla
+    // q: / quality_result), not the qualities the recipe requires.  Searching
+    // "cutting" must find knives and saws, not every recipe that needs cutting.
+    return result_provides_quality( r, qq );
 }
 
 // Prefix filters follow the vanilla syntax (c:/t:/s:/q:/l: ...).  Plain text is
@@ -978,6 +1078,24 @@ std::vector<const recipe *> filter_rows( Character &u, const std::vector<const r
                         next.push_back( r );
                     }
                 }
+            } else if( key == 'q' ) {
+                // Products that provide the quality.  Matching is done here (not
+                // through recipe_subset::search) so each quality name is tested
+                // once and cached for the rest of the query.
+                quality_query qq( arg );
+                for( const recipe *r : current ) {
+                    if( result_provides_quality( r, qq ) ) {
+                        next.push_back( r );
+                    }
+                }
+            } else if( key == 'Q' ) {
+                // Recipes that require the quality; the separate consumer search.
+                quality_query qq( arg );
+                for( const recipe *r : current ) {
+                    if( recipe_requires_quality( r, qq ) ) {
+                        next.push_back( r );
+                    }
+                }
             } else {
                 recipe_subset::search_type type = recipe_subset::search_type::name;
                 bool known = true;
@@ -986,8 +1104,6 @@ std::vector<const recipe *> filter_rows( Character &u, const std::vector<const r
                     case 'c': type = recipe_subset::search_type::component; break;
                     case 's': type = recipe_subset::search_type::skill; break;
                     case 'p': type = recipe_subset::search_type::primary_skill; break;
-                    case 'q': type = recipe_subset::search_type::quality_result; break;
-                    case 'Q': type = recipe_subset::search_type::quality; break;
                     case 'l': type = recipe_subset::search_type::difficulty; break;
                     case 'P': type = recipe_subset::search_type::proficiency; break;
                     case 'd': type = recipe_subset::search_type::description_result; break;
@@ -1015,8 +1131,9 @@ std::vector<const recipe *> filter_rows( Character &u, const std::vector<const r
                 }
             }
         } else {
+            quality_query qq( term, true );
             for( const recipe *r : current ) {
-                if( matches_filter( r, term ) ) {
+                if( matches_filter( r, term, qq ) ) {
                     next.push_back( r );
                 }
             }
@@ -1033,6 +1150,34 @@ std::vector<const recipe *> filter_rows( Character &u, const std::vector<const r
     return out;
 }
 
+// True when a recipe, or any recipe reachable through its nested categories,
+// matches the complete filter string.  Used for nested rows so a query can find
+// a child without matching its parent's name first.
+bool recipe_matches_query( Character &u, const recipe *r, const std::string &qry )
+{
+    if( qry.empty() || r == nullptr ) {
+        return qry.empty();
+    }
+    if( !filter_rows( u, { r }, qry ).empty() ) {
+        return true;
+    }
+    if( !r->is_nested() ) {
+        return false;
+    }
+    const recipe_subset &available = u.get_group_available_recipes();
+    for( const recipe_id &child_id : r->nested_category_data ) {
+        const recipe *child = &child_id.obj();
+        if( child == nullptr || child->obsolete || is_hidden( child ) ||
+            !available.contains( child ) ) {
+            continue;
+        }
+        if( recipe_matches_query( u, child, qry ) ) {
+            return true;
+        }
+    }
+    return false;
+}
+
 std::vector<list_entry> build_rows( Character &u )
 {
     craft_state &s = cs();
@@ -1045,6 +1190,18 @@ std::vector<list_entry> build_rows( Character &u )
             base = available.recipes_that_produce( target );
         } else if( v.kind == 2 ) {
             for( const recipe *r : available.of_component( target ) ) {
+                base.push_back( r );
+            }
+        } else if( v.kind == 3 ) {
+            for( const recipe *r : available ) {
+                if( in_all_catalog( r ) ) {
+                    base.push_back( r );
+                }
+            }
+        }
+    } else if( s.special == kRailAll ) {
+        for( const recipe *r : available ) {
+            if( in_all_catalog( r ) ) {
                 base.push_back( r );
             }
         }
@@ -1071,6 +1228,17 @@ std::vector<list_entry> build_rows( Character &u )
     }
     std::vector<const recipe *> filtered = s.filter.empty() ? visible :
                                             filter_rows( u, visible, s.filter );
+    if( !s.filter.empty() ) {
+        // A nested row is a container, not a craftable recipe: include it when
+        // one of its descendants matches so the list can show that child.
+        std::set<const recipe *> present( filtered.begin(), filtered.end() );
+        for( const recipe *r : visible ) {
+            if( r->is_nested() && !present.count( r ) &&
+                recipe_matches_query( u, r, s.filter ) ) {
+                filtered.push_back( r );
+            }
+        }
+    }
 
     if( s.only_craftable ) {
         std::vector<const recipe *> keep;
@@ -1185,7 +1353,7 @@ std::vector<list_entry> build_rows( Character &u )
         // expand toggle just like a top-level nested row.
         std::function<void( const recipe *, int )> add_children =
         [&]( const recipe *parent, int depth ) {
-            if( !s.open_groups.count( parent->ident().str() ) ) {
+            if( s.filter.empty() && !s.open_groups.count( parent->ident().str() ) ) {
                 return;
             }
             for( const recipe_id &child_id : parent->nested_category_data ) {
@@ -1194,7 +1362,7 @@ std::vector<list_entry> build_rows( Character &u )
                     !available.contains( child ) ) {
                     continue;
                 }
-                if( !s.filter.empty() && !matches_filter( child, s.filter ) ) {
+                if( !s.filter.empty() && !recipe_matches_query( u, child, s.filter ) ) {
                     continue;
                 }
                 list_entry c;
@@ -1243,6 +1411,14 @@ void build_rail( Character &u )
         }
         s.rail.push_back( e );
     };
+    std::vector<const recipe *> all_available;
+    for( const recipe *r : available ) {
+        if( !in_all_catalog( r ) || is_hidden( r ) ) {
+            continue;
+        }
+        all_available.push_back( r );
+    }
+    push_special( kRailAll, ui_txt( "All" ), all_available );
     push_special( 0, ui_txt( "Favorites" ), available.favorite() );
     push_special( 1, ui_txt( "Recent" ), available.recent() );
     push_special( 2, ui_txt( "Hidden" ), available.hidden() );
@@ -1334,7 +1510,10 @@ void build_rail( Character &u )
 void rebuild( Character &u )
 {
     craft_state &s = cs();
-    s.avail_cache.clear();
+    if( s.avail_dirty ) {
+        s.avail_cache.clear();
+        s.avail_dirty = false;
+    }
     build_categories();
     build_rail( u );
     s.rows = build_rows( u );
@@ -1710,6 +1889,8 @@ std::vector<detail_line> build_detail( Character &u, const recipe *rec, int batc
                 const bool has = q.has( inv, return_true<item>, 0 );
                 d.text = color_tag( has ? c_light_green : c_light_red ) +
                          q.to_string() + "</color>";
+                d.action = 5;
+                d.arg = q.type.obj().name.translated();
                 out.push_back( d );
                 any_tool = true;
             }
@@ -1962,7 +2143,7 @@ void draw_rail( Character &u, const pane &p )
             label = "· " + label;
         }
         text( dl, ImVec2( mn.x + 8.0f + indent, y + row_h * 0.18f ), label,
-              e.kind <= 2 ? kTextL4 : ( selected ? kTextL1 : kTextL3 ), 0.95f );
+              rail_is_special( e.kind ) ? kTextL4 : ( selected ? kTextL1 : kTextL3 ), 0.95f );
         const std::string count = string_format( "%d", e.count );
         text_right( dl, mx.x - 8.0f, y + row_h * 0.18f, count, kTextDim, 0.85f );
         if( e.unread ) {
@@ -1972,7 +2153,7 @@ void draw_rail( Character &u, const pane &p )
         }
         if( rect_clicked( mn, mx ) && !popup_open() ) {
             s.rail_sel = i;
-            if( e.kind <= 2 ) {
+            if( rail_is_special( e.kind ) ) {
                 s.special = e.kind;
                 s.cat.clear();
                 s.sub.clear();
@@ -2136,7 +2317,7 @@ void draw_list( Character &u, const pane &p )
                       ImVec2( p.x + p.w - 6.0f, search_y + search_h ) ) &&
         !ImGui::GetIO().WantTextInput ) {
         const std::string tip = std::string( ui_txt( "c: component   t: tool   s: any skill   p: primary skill" ) ) +
-                                "\n" + ui_txt( "q: produced quality   Q: required quality   l: difficulty" ) +
+                                "\n" + ui_txt( "q: product provides quality   Q: recipe requires quality   l: difficulty" ) +
                                 "\n" + ui_txt( "m: memorized yes/no   r: product / byproduct   L: length" ) +
                                 "\n" + ui_txt( "P: proficiency   V: volume   M: mass   v: covers   e: layer   a: activity" );
         draw_tip( tip, s.page_x, s.page_y, s.page_w, s.page_h );
@@ -2538,6 +2719,12 @@ void activate_detail_line( int line )
         }
         return;
     }
+    if( d.action == 5 && !d.arg.empty() ) {
+        const std::string label = string_format( ui_txt( "Provides tool quality: %s" ),
+                                  d.arg );
+        push_chain_view( 3, d.arg, label, "q:" + d.arg );
+        return;
+    }
     if( d.action == 1 && !d.arg.empty() ) {
         const std::string label = string_format( ui_txt( "How to make: %s" ),
                                   item_name( itype_id( d.arg ), 1 ) );
@@ -2932,6 +3119,7 @@ void draw_crafter_menu( Character &u )
         if( !ri.asleep && rect_clicked( rmn, rmx ) && !popup_open() ) {
             s.crafter = ri.chara;
             s.crafter_open = false;
+            s.avail_dirty = true;
             s.dirty = true;
             return;
         }
@@ -3276,7 +3464,7 @@ char_input craft_input( const std::string &action )
         if( s.focus == 0 ) {
             if( s.rail_sel >= 0 && s.rail_sel < rail_total ) {
                 const rail_entry &e = s.rail[static_cast<size_t>( s.rail_sel )];
-                if( e.kind <= 2 ) {
+                if( rail_is_special( e.kind ) ) {
                     s.special = e.kind;
                     s.cat.clear();
                     s.sub.clear();
@@ -3290,6 +3478,8 @@ char_input craft_input( const std::string &action )
                     s.sub = e.sub;
                 }
                 s.chain.clear();
+                s.list_sel = 0;
+                s.list_scroll = 0;
                 s.dirty = true;
                 s.focus = 1;
             }
@@ -3345,6 +3535,7 @@ void craft_on_open()
     // Availability depends on the inventory, which changes while the page is
     // closed (the craft activity consumes components).  Keep the selection,
     // search text and batch, but rebuild the derived data on every open.
+    s.avail_dirty = true;
     s.dirty = true;
     s.icons.clear();
     load_craft_widths();

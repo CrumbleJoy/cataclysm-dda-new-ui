@@ -2378,6 +2378,10 @@ msgid "How to make: %s"
 msgstr "如何制作：%s"
 
 msgctxt "ui_shell"
+msgid "Provides tool quality: %s"
+msgstr "提供工具品质：%s"
+
+msgctxt "ui_shell"
 msgid "… and %d more"
 msgstr "另 %d 种"
 
@@ -2484,8 +2488,8 @@ msgid "c: component   t: tool   s: any skill   p: primary skill"
 msgstr "c:材料　t:工具　s:任意技能　p:主技能"
 
 msgctxt "ui_shell"
-msgid "q: produced quality   Q: required quality   l: difficulty"
-msgstr "q:产物品质　Q:所需品质　l:难度"
+msgid "q: product provides quality   Q: recipe requires quality   l: difficulty"
+msgstr "q:产物提供品质　Q:配方所需品质　l:难度"
 
 msgctxt "ui_shell"
 msgid "m: memorized yes/no   r: product / byproduct   L: length"

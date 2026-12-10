@@ -3128,6 +3128,11 @@ class shell_panel : public cataimgui::window
                 if( p == hub::page::faction ) {
                     ui_shell::faction_on_open();
                 }
+                if( p == hub::page::craft ) {
+                    // Inventory may have changed on another tab; rebuild craft
+                    // availability instead of reusing the old cache.
+                    ui_shell::craft_on_open();
+                }
                 page_ = p;
                 settings_key_pending = key_pending_change();
                 key_rows_page = -1;

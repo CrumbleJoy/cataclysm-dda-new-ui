@@ -255,6 +255,14 @@ static bool SetupRenderTarget()
     return true;
 }
 
+// A window edge usually falls inside the last font cell.  Round up so that the
+// partially visible row/column is still drawn instead of leaving a black strip
+// at the right or bottom edge.
+static int cells_covering( int pixels, int cell )
+{
+    return ( pixels + cell - 1 ) / cell;
+}
+
 //Registers, creates, and shows the Window!!
 static void WinCreate()
 {
@@ -337,8 +345,8 @@ static void WinCreate()
         || window_flags & SDL_WINDOW_MAXIMIZED ) {
         SDL_GetWindowSize( ::window.get(), &WindowWidth, &WindowHeight );
         // Ignore previous values, use the whole window, but nothing more.
-        TERMINAL_WIDTH = WindowWidth / fontwidth / scaling_factor;
-        TERMINAL_HEIGHT = WindowHeight / fontheight / scaling_factor;
+        TERMINAL_WIDTH = cells_covering( WindowWidth, fontwidth * scaling_factor );
+        TERMINAL_HEIGHT = cells_covering( WindowHeight, fontheight * scaling_factor );
     }
 #endif
     const Uint32 wformat = SDL_GetWindowPixelFormat( ::window.get() );
@@ -1280,7 +1288,7 @@ static bool draw_window( Font_Ptr &font, const catacurses::window &w, const poin
             const cursecell &cell = win->line[j].chars[i];
 
             const point draw( offset + point( i * font->width, j * font->height ) );
-            if( draw.x + font->width > WindowWidth || draw.y + font->height > WindowHeight ) {
+            if( draw.x >= WindowWidth || draw.y >= WindowHeight ) {
                 // Outside of the display area, would not render anyway
                 continue;
             }
@@ -1888,8 +1896,10 @@ bool handle_resize( int w, int h )
     WindowHeight = h;
     // A minimal window size is set during initialization, but some platforms ignore
     // the minimum size so we clamp the terminal size here for extra safety.
-    TERMINAL_WIDTH = std::max( WindowWidth / fontwidth / scaling_factor, EVEN_MINIMUM_TERM_WIDTH );
-    TERMINAL_HEIGHT = std::max( WindowHeight / fontheight / scaling_factor, EVEN_MINIMUM_TERM_HEIGHT );
+    TERMINAL_WIDTH = std::max( cells_covering( WindowWidth, fontwidth * scaling_factor ),
+                               EVEN_MINIMUM_TERM_WIDTH );
+    TERMINAL_HEIGHT = std::max( cells_covering( WindowHeight, fontheight * scaling_factor ),
+                                EVEN_MINIMUM_TERM_HEIGHT );
     need_invalidate_framebuffers = true;
     catacurses::stdscr = catacurses::newwin( TERMINAL_HEIGHT, TERMINAL_WIDTH, point::zero );
     throwErrorIf( !SetupRenderTarget(), "SetupRenderTarget failed" );

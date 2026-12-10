@@ -82,8 +82,9 @@ float S0()
 }
 
 struct hud_module {
-    ImVec2 pos;
+    ImVec2 pos;         // position currently used for drawing, clamped to the display
     ImVec2 size;
+    ImVec2 layout_pos = ImVec2( 0.0f, 0.0f );  // intended position, clamped temporarily while resizing
     // 模块底色的不透明度（0..1）。编辑态里每个模块各有一条滑条，写进 hud_probe.json。
     float bg_alpha = 0.78f;
     // 模块内部内容的开关（见 g_module_opts），同样存进 hud_probe.json；缺省为开，
@@ -305,6 +306,56 @@ void clamp_module( hud_module &m, const ImVec2 &display )
     m.pos.y = std::max( 0.0f, std::min( m.pos.y, max_y ) );
 }
 
+void place_module( hud_module &m, const ImVec2 &display )
+{
+    m.pos = m.layout_pos;
+    clamp_module( m, display );
+}
+
+// Keep a layout's relationship to the window edges when the window changes
+// size. Modules near an edge keep their pixel margin; modules in the middle
+// keep their relative centre. Module rectangles stay the same size, because
+// text should not grow or shrink with the window.  Positions are stored in
+// layout_pos so a temporary clamp on a small window cannot destroy the anchor.
+void reflow_layout( const ImVec2 &from, const ImVec2 &to )
+{
+    if( from.x <= 0.0f || from.y <= 0.0f || to.x <= 0.0f || to.y <= 0.0f ||
+        ( std::fabs( from.x - to.x ) < 0.5f && std::fabs( from.y - to.y ) < 0.5f ) ) {
+        return;
+    }
+    const float edge_x = std::max( 24.0f, from.x * 0.03f );
+    const float edge_y = std::max( 24.0f, from.y * 0.03f );
+    for( auto &it : g_modules ) {
+        hud_module &m = it.second;
+        const ImVec2 p = m.layout_pos;
+        const float right = from.x - ( p.x + m.size.x );
+        const float bottom = from.y - ( p.y + m.size.y );
+        const bool anchor_right = right <= edge_x && ( p.x < 0.0f || right < p.x );
+        const bool anchor_left = !anchor_right && p.x >= 0.0f && p.x <= edge_x;
+        const bool anchor_bottom = bottom <= edge_y && ( p.y < 0.0f || bottom < p.y );
+        const bool anchor_top = !anchor_bottom && p.y >= 0.0f && p.y <= edge_y;
+
+        float x = 0.0f;
+        if( anchor_right ) {
+            x = to.x - right - m.size.x;
+        } else if( anchor_left ) {
+            x = p.x;
+        } else {
+            x = ( p.x + m.size.x * 0.5f ) / from.x * to.x - m.size.x * 0.5f;
+        }
+        float y = 0.0f;
+        if( anchor_bottom ) {
+            y = to.y - bottom - m.size.y;
+        } else if( anchor_top ) {
+            y = p.y;
+        } else {
+            y = ( p.y + m.size.y * 0.5f ) / from.y * to.y - m.size.y * 0.5f;
+        }
+        m.layout_pos = ImVec2( x, y );
+        place_module( m, to );
+    }
+}
+
 void init_registry()
 {
     if( !g_visible.empty() ) {
@@ -359,6 +410,7 @@ void reset_layout()
     // widget 是兜底模块（渲染未归类的 mod widget），默认不占布局位置。
     g_visible["widget"] = false;
     for( auto &it : g_modules ) {
+        it.second.layout_pos = it.second.pos;
         clamp_module( it.second, d );
     }
     g_layout_ready = true;
@@ -490,8 +542,8 @@ void save_layout()
         for( const auto &it : g_modules ) {
             j.member( it.first );
             j.start_object();
-            j.member( "x", it.second.pos.x );
-            j.member( "y", it.second.pos.y );
+            j.member( "x", it.second.layout_pos.x );
+            j.member( "y", it.second.layout_pos.y );
             j.member( "w", it.second.size.x );
             j.member( "h", it.second.size.y );
             j.member( "bg", it.second.bg_alpha );
@@ -706,45 +758,18 @@ void load_layout()
                     it.second.opts[opt.name()] = opt.get_bool();
                 }
             }
-            clamp_module( it.second, ImGui::GetIO().DisplaySize );
+            it.second.layout_pos = it.second.pos;
         }
 
-        // Keep modules that were anchored to the right/bottom edge there when the
-        // window changes resolution. Old configs have no display size yet, so
-        // infer it from the rightmost/bottommost module.
+        // Rebuild positions from the saved display size so a layout survives a
+        // window that was smaller or larger when it was last written.  Old
+        // configs without display dimensions keep their coordinates unchanged.
         const ImVec2 display = ImGui::GetIO().DisplaySize;
-        float anchor_right = g_saved_display_w;
-        float anchor_bottom = g_saved_display_h;
-        if( anchor_right <= 0.0f || anchor_bottom <= 0.0f ) {
-            float inferred_right = 0.0f;
-            float inferred_bottom = 0.0f;
-            for( const auto &it : g_modules ) {
-                inferred_right = std::max( inferred_right, it.second.pos.x + it.second.size.x );
-                inferred_bottom = std::max( inferred_bottom, it.second.pos.y + it.second.size.y );
-            }
-            if( anchor_right <= 0.0f ) {
-                anchor_right = inferred_right;
-            }
-            if( anchor_bottom <= 0.0f ) {
-                anchor_bottom = inferred_bottom;
-            }
-        }
-        if( anchor_right > display.x * 0.55f && std::fabs( display.x - anchor_right ) > 1.0f ) {
-            for( auto &it : g_modules ) {
-                if( it.second.pos.x + it.second.size.x >= anchor_right - 60.0f ) {
-                    it.second.pos.x += display.x - anchor_right;
-                }
-            }
-        }
-        if( anchor_bottom > display.y * 0.55f && std::fabs( display.y - anchor_bottom ) > 1.0f ) {
-            for( auto &it : g_modules ) {
-                if( it.second.pos.y + it.second.size.y >= anchor_bottom - 60.0f ) {
-                    it.second.pos.y += display.y - anchor_bottom;
-                }
-            }
+        if( g_saved_display_w > 0.0f && g_saved_display_h > 0.0f ) {
+            reflow_layout( ImVec2( g_saved_display_w, g_saved_display_h ), display );
         }
         for( auto &it : g_modules ) {
-            clamp_module( it.second, display );
+            place_module( it.second, display );
         }
     } );
 }
@@ -885,10 +910,10 @@ bool begin_module( const char *key, bool edit, bool framed = true, bool opaque_b
     // 掉帧也不会漂移，窗口与光标同帧对齐。
     if( g_drag_owner == &m && ImGui::GetIO().MouseDown[0] ) {
         const ImVec2 mp = ImGui::GetIO().MousePos;
-        m.pos.x = mp.x - g_drag_offset.x;
-        m.pos.y = mp.y - g_drag_offset.y;
+        m.layout_pos.x = mp.x - g_drag_offset.x;
+        m.layout_pos.y = mp.y - g_drag_offset.y;
     }
-    clamp_module( m, ImGui::GetIO().DisplaySize );
+    place_module( m, ImGui::GetIO().DisplaySize );
     ImGui::SetNextWindowPos( m.pos, ImGuiCond_Always );
     ImGui::SetNextWindowSize( m.size, ImGuiCond_Always );
     // 有框的模块自己画底和描边（见 draw_module_frame），ImGui 的直角边框让位。
@@ -1024,6 +1049,7 @@ void end_module()
             if( g_resize_mode == 3 || g_resize_mode == 4 ) {
                 m.size.y = std::max( 3.0f * S(), m.size.y + delta.y );
             }
+            m.layout_pos = m.pos;
             clamp_module( m, ImGui::GetIO().DisplaySize );
             // 同上：尺寸也只改 m.size，由下一帧的 SetNextWindowSize 生效。
             // 在 Begin() 之后改尺寸会让背景/边框与内容错位。
@@ -2431,10 +2457,10 @@ void draw_needs()
                             ( bars_h > 0.0f ? sep_h + bars_h : 0.0f );
     // 条数不限、不裁切：内容高于当前矩形就往上长，底边不动。
     if( m.size.y < content_h ) {
-        const float bottom = m.pos.y + m.size.y;
+        const float bottom = m.layout_pos.y + m.size.y;
         m.size.y = content_h;
-        m.pos.y = bottom - m.size.y;
-        clamp_module( m, ImGui::GetIO().DisplaySize );
+        m.layout_pos.y = bottom - m.size.y;
+        place_module( m, ImGui::GetIO().DisplaySize );
     }
 
     if( !begin_module( "needs", g_edit ) ) {
@@ -2744,10 +2770,10 @@ void draw_vehicle()
     const float content_h = style.WindowPadding.y * 2.0f + rows.size() * row_h;
     // 右下角锚定：内容变高时底边不动，往上长。透镜不在这里加行，所以按 Space 不会再撑大。
     if( m.size.y < content_h ) {
-        const float bottom = m.pos.y + m.size.y;
+        const float bottom = m.layout_pos.y + m.size.y;
         m.size.y = content_h;
-        m.pos.y = bottom - m.size.y;
-        clamp_module( m, ImGui::GetIO().DisplaySize );
+        m.layout_pos.y = bottom - m.size.y;
+        place_module( m, ImGui::GetIO().DisplaySize );
     }
 
     if( !begin_module( "vehicle", g_edit ) ) {
@@ -5003,7 +5029,7 @@ void draw_screen_edge_arrows()
                                ImVec2( base.x - perp.x, base.y - perp.y ), col );
         dl->AddTriangle( tip, ImVec2( base.x + perp.x, base.y + perp.y ),
                          ImVec2( base.x - perp.x, base.y - perp.y ),
-                         IM_COL32( 10, 10, 10, std::min( 220, alpha + 20 ) ), 1.0f );
+                         IM_COL32( 10, 10, 10, std::min( 220, alpha ) ), 1.0f );
     }
 }
 
@@ -5057,12 +5083,26 @@ void hud_draw()
                   ImGuiWindowFlags_NoBringToFrontOnFocus );
     ImGui::End();
 
+    bool layout_loaded = false;
     if( !g_layout_ready ) {
         reset_layout();
         load_layout();
+        layout_loaded = true;
     } else if( g_modules.empty() || ImGui::GetIO().DisplaySize.x <= 0.0f ) {
         reset_layout();
+        layout_loaded = true;
     }
+    // The ImGui display size follows the drawable window, not the font grid.
+    // Track it so edge anchors can be restored after a shrink/grow cycle.
+    static ImVec2 last_display( 0.0f, 0.0f );
+    const ImVec2 display = ImGui::GetIO().DisplaySize;
+    if( !layout_loaded && last_display.x > 0.0f && last_display.y > 0.0f &&
+        ( std::fabs( display.x - last_display.x ) > 0.5f ||
+          std::fabs( display.y - last_display.y ) > 0.5f ) ) {
+        reflow_layout( last_display, display );
+        g_layout_dirty = true;
+    }
+    last_display = display;
     if( g_sidebar_pending ) {
         g_sidebar_pending = false;
         apply_sidebar( ui_shell::enabled() || g_sidebar_hidden );
