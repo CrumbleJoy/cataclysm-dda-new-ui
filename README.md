@@ -11,7 +11,7 @@ Windows x64 运行包：[Release new-ui-0.I-1](https://github.com/CrumbleJoy/cat
 
 ```text
 Cataclysm-DDA-0.I-1-NewUI-windows-x64.zip
-SHA256: CE0AE988D03872D376BA81D7526E5E52EAE2F692F15A47BB89F0E3D3CABA7D22
+SHA256: 8D61131FD8FC9B3DF5275C257633290DBB5FE0934DC66C29B9B0DF10FAB96966
 ```
 
 1. 解压到全新目录；覆盖旧目录前先删除其中的 `data/cache` 与 `cache`。
